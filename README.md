@@ -10,6 +10,21 @@ What could an observer infer about a hidden region of spacetime from the light a
 - [Wormholes and white holes](overviews/Research-brief.pdf) reviews the evidence, explains what wave measurements can distinguish and introduces a test for proposed black-to-white-hole transitions.
 - [Mass and charge of spatial bridges](overviews/Wormhole-advances.pdf) connects mass, electric charge and geometry with limits on how closely a throat can imitate a horizon.
 
+## Flagship papers
+
+The six revised papers below include standalone LaTeX sources and computational supplements. [Build and replay instructions](flagships/README.md) cover all six.
+
+| Working paper | LaTeX | Computations |
+|:---|:---|:---|
+| [A monotone family of capacities between area and conformal modulus](papers/Capacity-and-exponent.pdf) | [Source](flagships/Capacity-and-exponent/source) | [Supplement](flagships/Capacity-and-exponent/proofs) |
+| [Which wormholes share an extremal black hole's transmission probabilities?](papers/Inverse-scattering.pdf) | [Source](flagships/Inverse-scattering/source) | [Supplement](flagships/Inverse-scattering/proofs) |
+| [A sharp mass bound at fixed electric charge and harmonic capacity](papers/Mass-bound-at-fixed-charge.pdf) | [Source](flagships/Mass-bound-at-fixed-charge/source) | [Supplement](flagships/Mass-bound-at-fixed-charge/proofs) |
+| [Escape and recapture of outgoing light in a Vaidya exterior](papers/Pulse-recapture.pdf) | [Source](flagships/Pulse-recapture/source) | [Supplement](flagships/Pulse-recapture/proofs) |
+| [Five image directions can exclude a black-bounce horizon](papers/Five-image-directions.pdf) | [Source](flagships/Five-image-directions/source) | [Supplement](flagships/Five-image-directions/proofs) |
+| [When can a wormhole match a black hole's scalar transmission?](papers/Scalar-transmission.pdf) | [Source](flagships/Scalar-transmission/source) | [Supplement](flagships/Scalar-transmission/proofs) |
+
+The revised [five-image paper](papers/Five-image-directions.pdf) incorporates the [earlier resolution study](papers/Five-image-resolution.pdf) as Appendix A. The original remains available for citations.
+
 ## Paper index
 
 Each title opens a standalone PDF. The six studies from *Technical notes* and the five studies from *Research papers* appear individually below. The collection includes shorter treatments, extended analyses and companion papers that share some results.
@@ -27,7 +42,7 @@ Each title opens a standalone PDF. The six studies from *Technical notes* and th
 |:---|---:|
 | [How much defocusing does a reversal of null expansion require?](papers/Light-ray-defocusing.pdf) | 7 |
 | [Null energy at a black bounce with a fixed exterior](papers/Finite-null-smearing.pdf) | 20 |
-| [Escape and recapture of outgoing light in a Vaidya exterior](papers/Pulse-recapture.pdf) | 29 |
+| [Escape and recapture of outgoing light in a Vaidya exterior](papers/Pulse-recapture.pdf) | 31 |
 | [Can a complete null integral distinguish a passage from a regular center?](papers/Complete-rays.pdf) | 19 |
 | [How many waves reveal a minimum sphere in a changing spacetime?](papers/Dynamic-boundary.pdf) | 54 |
 | [Detecting a minimum of areal radius with two controlled waves](papers/Controlled-waves.pdf) | 28 |
@@ -38,7 +53,7 @@ Each title opens a standalone PDF. The six studies from *Technical notes* and th
 |:---|---:|
 | [Identifying a black bounce from lens images and delays](papers/Two-image-lensing.pdf) | 23 |
 | [How far apart can the images of a charged black bounce be?](papers/Three-image-bounds.pdf) | 14 |
-| [Five image directions can exclude a black-bounce horizon](papers/Five-image-directions.pdf) | 25 |
+| [Five image directions can exclude a black-bounce horizon](papers/Five-image-directions.pdf) | 33 |
 | [How far apart can five horizon-excluding images be?](papers/Five-image-resolution.pdf) | 6 |
 | [Can five measurements distinguish a wormhole from a black hole?](papers/Five-measurements.pdf) | 46 |
 | [Four adaptive measurements of a charged black bounce](papers/Known-charge.pdf) | 24 |
@@ -50,8 +65,8 @@ Each title opens a standalone PDF. The six studies from *Technical notes* and th
 
 | Paper | Pages |
 |:---|---:|
-| [Which wormholes share an extremal black hole's transmission probabilities?](papers/Inverse-scattering.pdf) | 32 |
-| [When can a wormhole match a black hole's scalar transmission?](papers/Scalar-transmission.pdf) | 12 |
+| [Which wormholes share an extremal black hole's transmission probabilities?](papers/Inverse-scattering.pdf) | 33 |
+| [When can a wormhole match a black hole's scalar transmission?](papers/Scalar-transmission.pdf) | 13 |
 | [What exact electromagnetic mimicry costs a wormhole](papers/Null-energy-and-frequency.pdf) | 10 |
 | [Two frequency scales in scalar scattering by a wormhole](papers/Phase-and-power.pdf) | 7 |
 | [The first logarithmic corrections to scalar transmission](papers/Threshold-expansions.pdf) | 13 |
@@ -78,7 +93,7 @@ Each title opens a standalone PDF. The six studies from *Technical notes* and th
 
 | Paper | Pages |
 |:---|---:|
-| [A sharp mass bound at fixed electric charge and harmonic capacity](papers/Mass-bound-at-fixed-charge.pdf) | 7 |
+| [A sharp mass bound at fixed electric charge and harmonic capacity](papers/Mass-bound-at-fixed-charge.pdf) | 8 |
 | [A sharp inequality for ADM mass, electric charge and harmonic capacity](papers/Mass-charge-and-harmonic-capacity.pdf) | 175 |
 | [How topology changes the mass bound for a charged bridge](papers/Mass-charge-capacity.pdf) | 42 |
 | [An exponential mass bound for charged bridges](papers/Exponential-bound.pdf) | 32 |
@@ -88,7 +103,7 @@ Each title opens a standalone PDF. The six studies from *Technical notes* and th
 | [Proper energy and the areas of harmonic levels](papers/Area-and-energy.pdf) | 22 |
 | [Unbounded harmonic level areas outside a unique apparent horizon](papers/Horizon-exteriors.pdf) | 32 |
 | [Mean radius, charge and conformal capacity between two ends](papers/Mean-radius.pdf) | 27 |
-| [A monotone family of capacities between area and conformal modulus](papers/Capacity-and-exponent.pdf) | 36 |
+| [A monotone family of capacities between area and conformal modulus](papers/Capacity-and-exponent.pdf) | 37 |
 
 ## Radiation, vacuum data and spectral estimates
 
@@ -106,6 +121,6 @@ Each title opens a standalone PDF. The six studies from *Technical notes* and th
 
 These working papers have not undergone independent peer review. Their conclusions depend on the assumptions stated in each paper. The models and numerical examples do not establish that traversable wormholes or white holes exist in nature. AI tools assisted with derivations, drafting and verification.
 
-This edition contains the papers and overviews. References to scripts, data or analysis archives in the manuscripts describe the original calculations. Those materials are separate from this PDF collection.
+The [flagship papers](#flagship-papers) include the code and supporting files for their calculations. The other papers and the two overviews are available as PDFs. The bundled Source Serif 4 fonts carry the [SIL Open Font License 1.1](flagships/Capacity-and-exponent/source/fonts/LICENSE.md).
 
-[SHA-256 checksums](SHA256SUMS) cover every PDF in this edition.
+[SHA-256 checksums](SHA256SUMS) cover the 51 papers, both overviews and every file in the flagship folders.

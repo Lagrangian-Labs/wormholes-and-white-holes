@@ -1,0 +1,5 @@
+eps 1/2500 pieces 22 certified monotonicity windows [[Fraction(161, 160), Fraction(81, 80), 1], [Fraction(27, 20), Fraction(11, 8), -1]]
+Changes on grid [(8, -1, 1), (338, 1, -1)] minimum certificate margin 1.6268645322415268e-10
+eps 1/100 pieces 20 certified monotonicity windows [[Fraction(21, 20), Fraction(43, 40), 1], [Fraction(13, 10), Fraction(53, 40), -1]]
+Changes on grid [(63, -1, 1), (304, 1, -1)] minimum certificate margin 2.6760997545035072e-08
+Two distinct simple crossings at each amplitude on common escape.

@@ -1,0 +1,19 @@
+Input four_parameters.csv, mpmath 1.3.0, 38 decimal digits
+Residual = limiting transmitted-power ratio minus one
+eta     field     ell   W degree 29          W degree 40
+0.001   scalar    0     3.337801647435e-16    3.337801647418e-16
+0.001   scalar    1     1.024950326655e-15    1.024950326655e-15
+0.001   Maxwell   1     1.103621247849e-15    1.103621247847e-15
+0.001   Maxwell   2     9.043587067545e-17    9.043587067426e-17
+0.005   scalar    0     4.181799383924e-16    4.181799383885e-16
+0.005   scalar    1     -1.938481278069e-16   -1.938481278082e-16
+0.005   Maxwell   1     -1.33449189036e-15    -1.334491890365e-15
+0.005   Maxwell   2     -9.025182566091e-16   -9.025182566119e-16
+0.01    scalar    0     -5.783673013072e-16   -5.78367301313e-16
+0.01    scalar    1     9.561564610674e-16    9.561564610655e-16
+0.01    Maxwell   1     -2.557951581394e-15   -2.5579515814e-15
+0.01    Maxwell   2     -1.236877895075e-15   -1.236877895079e-15
+12 matches checked
+Maximum absolute residual at degree 40 2.5579515814004e-15
+Maximum change between Taylor degrees 6.788976295e-27
+Numerical convergence check only. No interval enclosure or finite-frequency accuracy is implied.

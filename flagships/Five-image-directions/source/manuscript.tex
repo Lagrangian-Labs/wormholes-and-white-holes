@@ -1,0 +1,2612 @@
+\documentclass[11pt]{article}
+\def\shorttitle{Five image directions can exclude a black-bounce horizon}
+\def\runningtitle{IMAGE DIRECTIONS}
+\def\paperdate{31 December 2026}
+\input{format}
+\newcommand{\arth}{\operatorname{arctanh}}
+\newcommand{\arsh}{\operatorname{arsinh}}
+\newcommand{\qcrit}{q_*}
+\newcommand{\zph}{R_{\rm ph}}
+\newcommand{\spht}{\mathcal H}
+\newcommand{\OmD}{\Omega_{\rm D}}
+\newcommand{\OmR}{\Omega_{\rm R}}
+\newcommand{\Op}{\mathcal O}
+\newcommand{\ei}{\varepsilon}
+\begin{document}
+\startpage{}{Five image directions can exclude\\a black-bounce horizon}{Exact lensing tests with unknown observer velocity and missing images}
+
+\section*{Abstract}
+We give a finite test for a horizon in the static charged black-bounce
+family, including Schwarzschild and Reissner--Nordstr\"om.
+Five distinct nonradial rays in one orbital plane arrive at one event
+from a single point source on the same exterior side.
+Every horizon candidate must place at least one endpoint at or
+outside the outer photon radius. The image orders, radial branches,
+lens center and observer velocity may all be unknown.
+
+On each quartet form the three products of half-angle sines
+from disjoint pairs. Let $\spht$ be the smallest ratio of the
+least to the greatest product over the five quartets.
+A horizon or null minimum sphere implies $\spht<1/4$, even
+for a source moving at fixed radius with local speed at most
+$0.1$. A traversable example passes the exclusion test for all
+relative errors up to $7.54\%$ in the individual half-angle sines when
+the true directions are concyclic. We also determine the sharp
+uniform error threshold for certifying the statistic.
+Four directions cannot suffice in this setting. Every concyclic
+quadruple has a horizon fit when the observer frame and source
+azimuth are free.
+
+For a stationary source, strict throats can realize every
+concyclic configuration of up to eight directions, or seven
+at fixed charge fraction. These counts are sharp for exact
+realization with unbounded winding orders. For a distant
+static observer and a static source, $\spht>1/4$ forces at least
+one pair closer than $0.020$ times the sine of the critical
+angular radius, measured in radians. The conclusions rely
+on the specified global continuation and on correct association
+of the images.
+
+\section{Introduction}\label{sec:dirsetup}
+\subsection{What is measured}
+
+Use units $G=c=1$ and fix the metric
+\begin{equation}\label{eq:dmetric}
+ g=-F(R)\dd t_{\rm coord}^2+\frac{\dd r^2}{F(R)}+R^2\dd\Omega^2,\qquad
+ R=\sqrt{r^2+B},\qquad F(R)=1-\frac{2M}{R}+\frac{Z}{R^2},
+\end{equation}
+where $M>0$, $B\ge0$ and $0\le Z=Q^2\le M^2$. Write
+\[
+ R_+=M+\sqrt{M^2-Z},\qquad
+ \zph=\frac{3M+\sqrt{9M^2-8Z}}{2}.
+\]
+For $\sqrt B<R_+$ the outer region ends inward at a horizon.
+Equality places a null surface at the minimum sphere.
+For $\sqrt B>R_+$ the specified continuation to both signs of $r$
+allows radial causal signals to cross the minimum sphere in either
+direction. We call that case a traversable throat. The outer
+photon radius $\zph$ is a formal radius if $\sqrt B>\zph$.
+For a horizon or a null minimum sphere it always lies in the static
+exterior.
+
+\subsection{The data model}
+
+Take a fixed source position and one observer event at finite
+radii in the connected outer static region on the $r>0$ side,
+where $R>R_+$. The source may emit at different times. The
+observer's local frame is arbitrary. We initially take all
+rays to have one rotation sense and remove this restriction in
+Section~\ref{sec:dsense}. All selected rays stay in this
+connected exterior on this side, lie in one orbital plane
+and have nonzero angular momenta with one common sign. Their
+positive, unwrapped angular advances $\Omega_i$ therefore agree
+modulo $2\pi$. This also specifies the assignment at axial
+alignment, where otherwise one could choose different orbital
+planes. Away from alignment, the two endpoint positions and
+the center determine that plane. Every horizon or null-sphere
+candidate we test must have at least one endpoint at or above
+$\zph$, except in Section~\ref{sec:dinner}. This condition is an
+external restriction on the model class. A set of sky directions
+alone cannot certify it.
+
+Only distinct arrival directions counted as an unordered set
+are supplied. A missing image carries no information.
+These are geometric rays in the absence of obstruction. Absorption,
+occultation or inadequate contrast can remove a ray from the data.
+The exclusion applies to correctly identified surviving rays. There is
+no bound on the number of unreported full turns between rays.
+A \emph{direct} ray has monotone radial coordinate, even if it
+makes many full turns. A \emph{returning} ray has a radial minimum
+on the outer scattering branch. A tangent ray at a shared
+endpoint of these two branches can be assigned to either one,
+once only. For traversable fits with both endpoints below $\zph$
+we also allow an inner radial maximum. No time, flux, velocity,
+charge, distance or direction to the lens center is given.
+
+Let $\delta_{ij}$ be the angular separation on the observer's
+sky of directions $i,j$, in radians. Write
+\[
+ d_{ij}=\sin(\delta_{ij}/2),\qquad
+ \mathscr P(I)=\{d_{ij}d_{kl},d_{ik}d_{jl},d_{il}d_{jk}\}
+                     \quad (I=\{i,j,k,l\}),
+\qquad
+ H(I)=\frac{\min\mathscr P(I)}{\max\mathscr P(I)} .
+\]
+For five directions put $\spht=\min_{|I|=4}H(I)$. If the null
+wavevectors are $k_i$ and the measured frequencies are $\omega_i$,
+then $g(k_i,k_j)=-2\omega_i\omega_jd_{ij}^2$. Each pairing
+product for a fixed quartet acquires the common factor
+$\big(\prod_{i\in I}(\omega_i/\widetilde\omega_i)\big)^{1/2}$ under
+a change of frame from $\omega_i$ to $\widetilde\omega_i$.
+Thus $H(I)$ and $\spht$ are invariant. The formula is well conditioned with
+respect to small \emph{relative} errors in the $d_{ij}$, even
+when the angular separations themselves are very small.
+
+The sky directions are concyclic. In a static frame they lie on
+a great circle. Proper orthochronous Lorentz transformations
+act by all M\"obius maps on the stereographic sphere, hence take
+circles to circles. On a chosen sky circle use a stereographic
+coordinate $Y$, with the circle mapped to the real projective line.
+If $Y_1<Y_2<Y_3<Y_4$, put
+\begin{equation}\label{eq:dcr}
+ C=\frac{d_{12}d_{34}}{d_{13}d_{24}}
+  =\frac{(Y_2-Y_1)(Y_4-Y_3)}{(Y_3-Y_1)(Y_4-Y_2)},\qquad
+                H=\min\{C,1-C\}.
+\end{equation}
+The same formulas hold for reversed order. Indeed stereographic
+half-chords are $|Y_i-Y_j|/\sqrt{(1+Y_i^2)(1+Y_j^2)}$ on a
+great circle, and the three products of coordinate differences
+give \eqref{eq:dcr} algebraically. A M\"obius transformation
+can send any ordered triple of distinct points to any other.
+The cross ratio then determines a fourth point uniquely. Real
+projective transformations on a circle, including those that
+reverse its orientation, can be induced by complex M\"obius
+transformations.
+
+\begin{theorem}[Unknown radial branches]\label{thm:dfive}
+For a fixed source and one common sense, every horizon
+and null minimum sphere in the data model obeys
+$\spht<0.09$. The number $0.09$ is a sufficient cutoff.
+The count of five directions is sharp. Fix any horizon or
+null minimum sphere and any finite $R_O>R_S>\zph$.
+Every distinct concyclic quadruple is realizable by varying
+only the source azimuth and observer frame, with one direct
+ray and three returning rays of one sense. Strict traversable throats admit
+five-direction records with $\spht>0.379$.
+\end{theorem}
+
+The sharp four-direction comparison for an identified branch
+is Theorem~\ref{thm:dpure}. Section~\ref{sec:dmixed} proves
+the mixed radial-branch exclusion and four-direction obstruction.
+Theorem~\ref{thm:dsense} treats the two rotation senses together.
+Section~\ref{sec:drealize} gives the exact converse up to eight
+directions. Section~\ref{sec:dinner} shows what can fail for
+two inner endpoints. Section~\ref{sec:dmotion} treats a moving
+source. Section~\ref{sec:dcheck} supplies finite
+examples, error bounds and computational checks.
+Appendix~\ref{app:resolution} treats angular resolution and
+the fluxes of six synthetic configurations.
+
+\subsection{Relation to earlier work}
+
+The metric and continuation are due to
+Franzin, Liberati, Mazza, Simpson and Visser~\cite{1}
+following Simpson and Visser~\cite{2}. The angular
+integrals below belong to standard exact spherical lensing.
+See \href{https://arxiv.org/pdf/gr-qc/0307072\#page=3}{Perlick, Sections II--III}~\cite{3}. For strong deflection and related
+black-bounce calculations see Bozza~\cite{4},
+Tsukamoto~\cite{5}, and
+Guo and Miao~\cite{6}. We use full turns between
+same-sense rays. Orders defined using half turns have different
+exponential factors.
+
+Tsukamoto, Harada and Yajima~\cite{7} distinguished
+Schwarzschild and Ellis models using the radii of ordinary and
+relativistic Einstein rings at a specified lens configuration.
+\href{https://arxiv.org/pdf/2402.14733\#page=8}{Aratore, Tsupko and Perlick}~\cite{8}
+computed a relative gap for neighboring higher-order photon
+rings of a thin disk in the strong-deflection approximation.
+\href{https://arxiv.org/pdf/2307.15120\#page=10}{Broderick, Salehi and Georgiev}~\cite{9}
+used three ring radii to extract an instability exponent.
+The Lorentz action on sky directions
+is classical, as in
+\href{https://arxiv.org/pdf/1508.00920\#page=46}{Oblak}~\cite{10} and
+Minguzzi~\cite{11}. For observer degeneracies of black
+hole shadows see \href{https://arxiv.org/pdf/1710.02402\#page=8}{Mars, Paganini and Oancea}~\cite{12}. Cross ratios of four celestial
+directions occur, for instance, in
+\href{https://arxiv.org/pdf/2204.02505\#page=4}{Mizera and
+Pasterski}~\cite{13} in scattering theory.
+
+Lobo, Mesquita and Dias da Silva~\cite{14} describe how the
+critical impact can remain unchanged while the instability varies.
+Their degeneracy law includes the quartic throat that gives the
+inverse fourth-root divergence used in Section~\ref{sec:dmotion}.
+The metric in \href{https://arxiv.org/pdf/2612.33554\#page=4}{Pereira et al.,
+Eq.~(10)}~\cite{15} agrees with \eqref{eq:dmetric} under
+$M=(1+\alpha_{\rm MOG})M_{\rm MOG}$,
+$Z=\alpha_{\rm MOG}(1+\alpha_{\rm MOG})M_{\rm MOG}^2$ and
+$B=a_{\rm MOG}^2$. Their Eqs.~(47)--(48) compare the outermost
+relativistic image with the limiting angle and the remaining
+flux in a strong-deflection approximation. The same metric can
+therefore have distinct physical interpretations.
+
+We study exact constraints on a single set of point-source
+directions, allowing missing orders and both rotation senses.
+The proposed contributions are uniform exclusion over a parameter
+class, minimal image counts and exact or dense realization of
+specified sky configurations. The sky invariance, critical orbit
+and strong-deflection scalings are background results.
+Our earlier three-image analysis in a calibrated static
+frame~\cite{16} shares the outer kernel and derivative
+bound. We give the necessary derivations here. This treatment
+combines the direction and resolution working papers~\cite{17,18}.
+
+\section{Methods}\label{sec:dangular}
+\subsection{The angular map}
+
+Set
+\begin{gather*}
+ \xi=M/\zph,\quad \alpha=2-3\xi,\quad b=B/\zph^2,\quad z=\zph/R,\\
+ F_0(z)=1-2\xi z+\frac{1-\alpha}{2}z^2,
+ \qquad F_c=F_0(1)=\frac{1+\alpha}{6}.
+\end{gather*}
+Here $1/2\le\alpha\le1$ and $Z/M^2=9(1-\alpha)/(2(2-\alpha)^2)$.
+Write
+\[
+  r_h=R_+/\zph=\xi+\sqrt{\xi^2-(1-\alpha)/2},\qquad
+  \alpha=\frac{6r_h^2-8r_h+3}{3-4r_h}.
+\]
+The ratio $r_h$ increases from $1/2$ to $2/3$ with $\alpha$.
+The class to be excluded has $0\le b\le r_h^2\le4/9$.
+
+Let $t=(E/|J_{\rm ang}|)\zph/\sqrt{F_c}$ be normalized reciprocal
+impact, where $E>0$ and $J_{\rm ang}\ne0$ are conserved energy and
+angular momentum. Define
+\[
+ u=z\sqrt{F_0(z)/F_c},\qquad
+ L=1-(1-\alpha)z,\quad D=(1-z)L,\quad G=1-bz^2.
+\]
+On an outer leg $0<z<1$ we have $\dd u/\dd z=D/\sqrt{F_cF_0}>0$
+and define
+\begin{equation}\label{eq:dg}
+  g_0(u)=\frac{1}{\sqrt{F_c G}}\frac{\dd z}{\dd u}
+        =\frac{\sqrt{F_0(z)}}{D\sqrt G}.
+\end{equation}
+If $b>1$ restrict this branch to $z<1/\sqrt b$.
+The notation $g_0$ refers to the angular kernel, distinct from
+the metric $g$. In the static frame, an endpoint at $z_e$ has
+$u_e=u(z_e)$ and the angular radius at the observer obeys
+$\sin\vartheta=u_O/t$ by projection of the angular momentum.
+Measure $\vartheta$ from the inward radial direction on the sky.
+For outgoing arrivals, $\vartheta\le\pi/2$, and the projective
+coordinate on that half-circle is
+\begin{equation}\label{eq:dy}
+     Y(t)=\tan(\pi/4-\vartheta/2)=\sqrt{\frac{t-u_O}{t+u_O}} .
+\end{equation}
+Inward arrivals use the negative square root in the same coordinate.
+
+For an affine parameter $\tau$ along the null ray,
+$(\dd r/\dd\tau)^2=E^2-J_{\rm ang}^2 F/R^2$.
+Changing the radial variable from $r$ to $z$ gives the positive
+angular element
+\begin{equation}\label{eq:dang}
+  \frac{|\dd z|}{\sqrt{F_cG}\sqrt{t^2-u(z)^2}}
+               =\frac{g_0(u)|\dd u|}{\sqrt{t^2-u^2}}
+                      \quad\text{on the outer branch}.
+\end{equation}
+For $0\le p<t$ on this branch, write
+\[
+ J(t,p)=\int_p^t\frac{g_0(u)\dd u}{\sqrt{t^2-u^2}}
+     =\int_{p/t}^1\frac{g_0(tv)\dd v}{\sqrt{1-v^2}},
+       \qquad \Phi(t)=J(t,0).
+\]
+The returning advance is $\OmR(t)=J(t,u_O)+J(t,u_S)$,
+with $J(t,t)=0$ at tangency. Here $t<1$, or $t<u(1/\sqrt b)$
+if $b>1$. The kernel $g_0$ increases strictly. Indeed if
+$F_0=(1-r_h z)(1-r_- z)$ then $r_-=(M-\sqrt{M^2-Z})/\zph$
+is nonnegative. Both factors in
+$D/\sqrt{F_0}=\sqrt{F_0}\{1+zF_0'/(2F_0)\}$ are positive and
+decreasing. It follows that $\OmR$ increases strictly in $t$,
+with positive derivative in the open interval. The tails
+$J(t,p_1)-J(t,p_2)$ decrease strictly for $0\le p_1<p_2<t$
+by the first integral.
+
+For a horizon candidate the second zero of $D$ (if present)
+is at or beyond the horizon in inverse radius. Indeed
+$1-\alpha\le 1/2\le r_h$. Thus $u^2$ increases up to $z=1$
+and decreases from there to the horizon. For two outer
+endpoints a same-side connecting ray is direct or has a single
+outer turn. A ray crossing $z=1$ has no turn, since reaching
+the maximum at $t=1$ from a distinct radius takes infinite
+affine time. These facts also rule out multiple radial
+excursions on a single connecting ray.
+
+For $b<1$ define
+\[
+  a=\frac{1}{2\sqrt{\alpha(1-b)}},\quad
+  K_*=\min_{1/2\le r\le2/3}
+        \frac{(6r^2-8r+3)(1-r^2)}{3-4r},\quad
+  a_*=\frac1{2\sqrt{K_*}},\quad \qcrit=\exp(-\pi/a_*).
+\]
+Thus $a\le a_*$ on the horizon and null cases. Differentiating
+the objective gives twice the quartic
+$36r^4-68r^3+30r^2+9r-6$ divided by $(3-4r)^2$.
+The quartic changes sign once. Its derivative decreases to one
+on the indicated interval, since the second derivative
+$432r^2-408r+60$ is negative there.
+Rational enclosures in Section~\ref{sec:dcheck} give
+\[
+        1/\sqrt2<a_*<5/6,\qquad
+         0.02283619180<\qcrit<0.02283619181 .
+\]
+
+As $u,t\uparrow1$ with $b<1$ fixed,
+\begin{equation}\label{eq:dlog}
+     g_0(u)=\frac{\sqrt2 a}{\sqrt{1-u}}+O(1),\qquad
+     \Phi(t)=-a\log(1-t)+c_0+o(1).
+\end{equation}
+Indeed $1-u\sim\alpha(1-z)^2/(2F_c)$ and $z$ is analytic in
+$\sqrt{1-u}$ near zero. In $\Phi$ put $v=\cos\theta$.
+Replacing $1-t\cos\theta$ in the singular term by
+$1-t+t\theta^2/2$ changes the answer by a quantity with a finite
+limit by domination by a constant times
+$\theta^4/(1-t+\theta^2)^{3/2}$ near zero. The elementary integral
+gives the stated logarithm. Fixed lower cutoffs $p<1$ affect
+only its finite part.
+
+\begin{lemma}[Uniform outer bound]\label{lem:dg}
+For every horizon and null minimum sphere,
+\[
+    g_0'(u)\le\frac{a_*}{\sqrt2(1-u)^{3/2}},
+       \qquad g_0(u)<\frac{\sqrt2a_*}{\sqrt{1-u}}
+                         \le\frac{2a_*}{\sqrt{1-u^2}} .
+\]
+\end{lemma}
+\begin{proof}
+The second assertion follows by integration from $g_0(0)=1$.
+For the first, $\partial_b g_0=g_0 z^2/(2G)$ has positive
+$u$-derivative, so take $b=r_h^2$. Put
+\[
+ K=\frac{F_c-z^2F_0}{(1-z)^2}
+   =F_c(1+2z)-\frac{1-\alpha}{2}z^2,\qquad
+ J_0=DG F_0'-2D'G F_0+2bzF_0 D,
+\]
+where primes on $F_0,D$ differentiate in $z$. Then
+\[
+     g_0'=\frac{\sqrt{F_c}J_0}{2D^3G^{3/2}},\qquad
+     1-u=\frac{(1-z)^2K}{F_c(1+u)} .
+\]
+For $v=z^2 F_0/F_c=u^2$ put
+$\lambda_0=z(2-z-\frac{2\alpha-1}{1+\alpha}(1-z)^2)\le u$.
+Indeed $\lambda_0\ge0$ and
+\[
+ u^2-\lambda_0^2=
+ \frac{z^2(2\alpha-1)(1-z)^3(3+(2\alpha-1)z)}{(1+\alpha)^2}\ge0 .
+\]
+To prove the derivative
+bound with $a$ in place of $a_*$ at this $b$, square the
+positive quantities and use
+$(1+u)^3\ge1+3v+\lambda_0(3+v)$. It suffices that
+\begin{equation}\label{eq:dpoly}
+ P=F_c^2 L^6G^3\{1+3v+\lambda_0(3+v)\}
+                        -2\alpha(1-b)J_0^2 K^3\ge0 .
+\end{equation}
+Section~\ref{sec:dcheck} supplies a finite positive-coefficient
+certificate on the whole closed rectangle in $r_h,z$.
+\end{proof}
+
+\section{Results}\label{sec:dpure}
+\subsection{A sharp bound on one radial branch}
+
+\begin{theorem}[Four images]\label{thm:dpure}
+Assume a fixed source and one rotation sense. Both endpoints
+are outside $\zph$ and the four rays are either all direct
+or all returning. Order them by increasing
+advance, writing $m\ge1$ for the number of full turns between
+the middle two. Every horizon or null minimum sphere satisfies
+\begin{equation}\label{eq:dpure}
+                    H=C<\qcrit^m ,
+\end{equation}
+where $C$ uses this order in \eqref{eq:dcr}. For each branch
+separately and each $m$ the constant is the supremum over
+strict horizons. The two other order gaps can vary.
+\end{theorem}
+
+\subsection{A comparison for the observer's position}
+
+The following algebra applies twice. For ordered positive
+$t_i$ put $Y_i=\sqrt{(t_i-v)/(t_i+v)}$, $0<v<\min_i t_i$.
+Then $C$ increases with $v$ at fixed $t_i$. Differentiating
+the logarithms of the four differences and using
+$4v\,\partial_v Y_i=Y_i^3-1/Y_i$ gives
+\begin{align*}
+ 4v\,\partial_v\log C={}&(Y_4-Y_1)(Y_3-Y_2)\\
+       &+(Y_4^{-1}-Y_1^{-1})(Y_3^{-1}-Y_2^{-1})>0 .
+\end{align*}
+The sign holds in either monotone order. Also $C$ increases
+as the last coordinate moves farther from the third in the
+direction of the ordering.
+
+\subsection{Four returning rays}
+
+Write $p=t_1<t_2<t_3<t_4<1$. Since $u_S,u_O\le p$,
+subtracting $2J(t,p)$ from $\OmR(t)$ leaves two nonincreasing
+tails. Thus $\OmR'(t)/2\le J_t(t,p)$ for $t>p$ and
+$2J(t_2,p)\ge\OmR(t_2)-\OmR(p)\ge2\pi$.
+Put
+\[
+              z_0=\sqrt{\frac{t-p}{1-p}},\qquad w=z_0^2 .
+\]
+Throughout this argument $z_0$ is an auxiliary variable, separate
+from the inverse radius $z$. Lemma~\ref{lem:dg} implies
+\[
+      J(t,p)<2a_*\sqrt{\frac{2}{t+p}}\,\arth z_0
+                     \le 2\sqrt2 a_*\,\frac{\arth z_0}{z_0}.
+\]
+Use $u+t\ge p+t$ in the first integral for $J$.
+We record a stronger implication useful also when the rays
+can have opposite senses,
+\begin{equation}\label{eq:d56}
+       J(t,p)\ge\pi\quad\Longrightarrow\quad
+                       \frac{t-p}{1-p}>\frac56 .
+\end{equation}
+Indeed, with $w=(t-p)/(1-p)$, substitution of
+$y=(1-u)/(1-p)$ in the kernel bound gives
+\[
+ J(t,p)<\sqrt2a_*\int_{1-w}^1
+   \frac{\dd y}{\sqrt{y(y-1+w)}
+               \sqrt{2-(1-p)(y+1-w)}}.
+\]
+At fixed $w$ the upper integral is largest at $p=0$, when
+the right side becomes
+$\sqrt2a_*\int_0^{\pi/2}(1-w\cos\theta)^{-1/2}\dd\theta$.
+For $w\le5/6$ use $1-\cos\theta\ge4\theta^2/\pi^2$ on this
+interval, by concavity of $\sin(\theta/2)$ compared with its
+chord. At $w=5/6$ this gives the bound
+$\pi\sqrt{5/12}\,\arsh\sqrt5<\pi$. This proves
+\eqref{eq:d56}, in particular $z_0>3/4$ for all $t\ge t_2$.
+
+We need a sharper derivative estimate. At fixed $p$,
+\begin{align}
+ \frac{(1-t)J_t(t,p)}{a_*}
+ &\le \sqrt{\frac{1-(p/t)^2}{2(1-t)+t(1-(p/t)^2)}}
+       +\frac{\sqrt2(1-t)p}{t\sqrt{t^2-p^2}\sqrt{1-p}}\notag\\
+ &= z_0 A+\frac{1-w}{z_0}B_0,\quad
+ A^2=\frac{t+p}{2t^2-tw(t-p)},\qquad
+ B_0^2=\frac{2p^2}{t^2(t+p)} .\label{eq:dder}
+\end{align}
+For the first term differentiate under the integral with lower
+limit $p/t$ and use the derivative bound on $g_0$. With
+$x=\sqrt{1-v^2}$ and $X=\sqrt{1-(p/t)^2}$, use
+$\sqrt{1-x^2}\le1-x^2/2$ and evaluate
+\[
+ \frac{1-t}{\sqrt 2}\int_0^X(1-t+t x^2/2)^{-3/2}\dd x
+    =\frac{X}{\sqrt{2(1-t)+tX^2}} .
+\]
+The second term bounds the moving lower limit. Both $A,B_0$
+are positive. With $r=p/(1-p)$
+and $t=(r+w)/(1+r)$, direct expansion gives
+\[
+ 1-w A^2-(1-w)B_0^2
+   =\frac{(1-w)\{w^4+5rw^3+4r^2 w(3w-1)+r^3(2w^2+6w-4)\}}
+          {(2r+w)(r+w)^2(2r+2w-w^2)}.
+\]
+All coefficients in braces are positive for $w\ge9/16$.
+Thus $w A+(1-w)B_0<1$ by Cauchy--Schwarz. In particular,
+\begin{equation}\label{eq:dreturn}
+     \frac{\OmR'(t)}{2a_*}<\frac1{(1-t)z_0}
+                              \qquad(t\ge t_2).
+\end{equation}
+
+Increase the observer cutoff to $p$ and $t_4$ to one
+in the algebraic comparison, keeping the other frequencies
+fixed. These replacements only bound $C$ and need not be
+simultaneous physical fits. Since $Y_1=0$ in the limit,
+\[
+ C\le\frac{D_0(t_3)}{D_0(t_2)},\qquad
+ D_0(t)=\sqrt{\frac{t+p}{t-p}}-\sqrt{\frac{1+p}{1-p}} .
+\]
+A differentiation gives
+\[
+  -(1-t)(\log D_0)'(t)
+     =\frac{1+z_0\sqrt{(1+p)/(t+p)}}{2z_0^2}\ge\frac1{z_0}.
+\]
+Integrate \eqref{eq:dreturn} from $t_2$ to $t_3$, using the
+advance $2\pi m$, to obtain \eqref{eq:dpure}.
+
+\subsection{Four direct rays}
+
+Put $p=\max(u_S,u_O)$, $h=\min(u_S,u_O)/p$ and $w=p/t$.
+The direct advance increases strictly in $w\in(0,1]$ since
+\begin{equation}\label{eq:ddirect}
+ \OmD(w)=\int_h^1\frac{w g_0(px)\dd x}{\sqrt{1-w^2x^2}},
+ \qquad
+ \OmD'(w)=\int_h^1\frac{g_0(px)\dd x}{(1-w^2x^2)^{3/2}} .
+\end{equation}
+The derivative is used only for $w<1$. Put $s=\sqrt{1-w^2}$.
+Using $g_0(px)\le g_0(x)<2a_*/\sqrt{1-x^2}$ gives
+\begin{equation}\label{eq:delliptic}
+        \OmD(w)<2a_*w\,\mathsf K(w),\qquad
+        \OmD'(w)<\frac{2a_*\mathsf E(w)}{1-w^2} ,
+\end{equation}
+where $\mathsf K,\mathsf E$ are the complete elliptic integrals
+of the first and second kinds with modulus $w$.
+For the derivative use $x=\sin\theta$ and integrate the
+derivative of $\sin\theta\cos\theta/\sqrt{1-w^2\sin^2\theta}$
+over $[0,\pi/2]$.
+
+We record two elementary estimates. In the tangent variable
+$\mathsf K$ is the integral over the positive half-line of
+$((1+x^2)(1+s^2x^2))^{-1/2}$. Split at $x=1/\sqrt s$ and
+use the substitution $x\mapsto1/(sx)$ on the second half. Then
+\begin{equation}\label{eq:dkbound}
+    \mathsf K(w)\le 2\arsh(1/\sqrt s)<3.75
+                                 \quad\text{if } w\le0.995 .
+\end{equation}
+Consequently $w_2>0.995$, since $\OmD(w_2)>2\pi$.
+For $s\le1/4$,
+\[
+ \mathsf E(w)-1
+  \le s^2+\frac{s^2}{2}\big(\log(2/s)-1+s^2/2\big)<s/2.
+\]
+To see this subtract the integral for $\mathsf E(1)$ and
+write $x=\sin\theta$. Bound
+$\sqrt{1-x^2+s^2x^2}-\sqrt{1-x^2}$ by
+$s^2x^2/(2\sqrt{1-x^2})$ up to $x=1-s^2/2$, and by $sx$
+above this cutoff. Integrate with weight $(1-x^2)^{-1/2}$.
+The final inequality follows by monotonicity of
+$s(1+\log(2/s)+s^2/2)$ up to $1/4$.
+
+Up to a common reflection the sky coordinates now decrease as
+$Y=\sqrt{(1-cw)/(1+cw)}$, $c=u_O/p\le1$. The comparison
+from Section~\ref{sec:dpure}, with $t_i$ replaced by $1/w_i$, increases
+$c$ to one and $w_4$ to one. Thus, with $Y=\sqrt{(1-w)/(1+w)}$,
+\begin{equation}\label{eq:ddirD}
+  C\le\frac{D_1(w_3)}{D_1(w_2)},\quad
+  D_1(w)=\frac{Y(w)}{Y(w_1)-Y(w)},\quad
+  -(\log D_1)'=\frac{Y(w_1)}{(1-w^2)(Y(w_1)-Y(w))}.
+\end{equation}
+For $w\in[w_2,w_3]$ this derivative with the minus sign is at
+least $1/((1-w^2)(1-Y))>\mathsf E(w)/(1-w^2)$ since
+$Y=s/(1+w)\ge s/2$. Integration proves \eqref{eq:dpure}.
+
+\subsection{Sharpness}
+
+Fix a strict horizon and positive order gaps $n,m,k$. For
+returning rays hold both endpoints fixed and let $t_1\uparrow1$.
+By \eqref{eq:dlog} the successive ratios of the deficits $1-t_i$
+tend to $q^n,q^m,q^k$ with $q=\exp(-\pi/a)$. The sky map has
+nonzero finite derivative at one. Hence
+\begin{equation}\label{eq:dqlimit}
+         C\longrightarrow
+      q^m\frac{(1-q^n)(1-q^k)}
+          {(1-q^{n+m})(1-q^{m+k})}.
+\end{equation}
+For direct rays let the observer be nearer the photon sphere,
+so $c=1$. First take $p\uparrow1$ with the source cutoff fixed
+and $w<1$ fixed. The limiting integral in \eqref{eq:ddirect}
+replaces $g_0(px)$ by $g_0(x)$ and the lower cutoff by the
+source cutoff. Dominated convergence holds on compact subintervals
+of $w<1$ by \eqref{eq:dlog}. Its singularity as $w\uparrow1$
+is $-a\log(1-w)$ plus a constant and $o(1)$. Indeed near
+$x=1$ replace the singular part of the integrand by
+$a/\sqrt{(1-x)(1-w+1-x)}$. The difference has a finite integral
+limit by \eqref{eq:dlog} and domination by a constant times
+$(1-x)^{-1/2}$. Thus the limiting direct rays have successive
+ratios of $Y=\sqrt{(1-w)/(1+w)}$ tending to $q^n,q^m,q^k$.
+Indeed an advance increment of $2\pi n$ multiplies $1-w$
+asymptotically by $\exp(-2\pi n/a)$, and $Y$ takes its square
+root up to an asymptotically constant factor. This gives
+\eqref{eq:dqlimit}. For each fixed four-tuple of limiting
+values below one, bracket the four roots strictly by
+monotonicity. Convergence at the bracket ends gives
+approximating rays at $p<1$ with the same advances.
+
+Now let $n,k\to\infty$ and $a\uparrow a_*$ through strict
+horizons. This proves the sharpness in Theorem~\ref{thm:dpure}.
+Three distinct directions alone give no exclusion with a free
+frame, by transitivity on ordered triples and the existence
+of triples on each of these two branches.
+
+\section{Five images with unknown branch assignments}\label{sec:dmixed}
+
+We prove the exclusion in Theorem~\ref{thm:dfive}. First take
+both endpoints outside $\zph$. If at least four rays belong
+to a common branch, Theorem~\ref{thm:dpure} suffices.
+Otherwise the possible assignments are two direct and three
+returning rays, or three direct and two returning rays. A tangent
+ray belongs to both closures. If assigning it to either branch
+gives a quartet, that case is already settled. The remaining mixed
+cases require distinct endpoint radii. Write
+$p=\max(u_S,u_O)$, $v=u_O$ and $p_f=\min(u_S,u_O)$.
+The common advance at tangency is
+$\Omega_0=J(p,p_f)$. A returning ray has advance above this
+value, and the deficit for a direct ray of frequency $t\ge p$ is
+\[
+  \Delta(t)=\Omega_0-\OmD(p/t)
+     =\int_{p_f}^p g_0(u)
+           \left(\frac1{\sqrt{p^2-u^2}}-\frac1{\sqrt{t^2-u^2}}\right)
+                 \dd u .
+\]
+In the mixed cases there are at least two direct rays of one
+sense, so the larger deficit is at least $2\pi$. By
+$\Omega_0\le\Phi(p)\le 2a_*\mathsf K(p)$ and
+\eqref{eq:dkbound} we must have $p>0.995$.
+
+\begin{lemma}[Separation from the returning interval]\label{lem:dfar}
+In these mixed cases, a direct ray with $\Delta(t)\ge6$ has
+$t>t_0=1+180(1-p)$. For the unsigned coordinate $Y$ in
+\eqref{eq:dy},
+\begin{equation}\label{eq:dfar}
+      B_1=\frac{Y(1)-Y(p)}{Y(t_0)-Y(p)}<0.09 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The bound $g_0(u)<2a_*/\sqrt{1-u^2}$ in the positive difference
+kernel gives
+\[
+   \Delta(1)\le 2a_*\{\mathsf K(p)-\arth p\}<2a_*\cdot0.75.
+\]
+In fact, with $s=\sqrt{1-p^2}<0.1$, the expression in braces is
+at most $\log((1+\sqrt{1+s})^2/(1+p))$ by \eqref{eq:dkbound}.
+Put $\lambda_1=t_0^2-1$, $y_p=\arth p$.
+For the remaining difference use $u=\tanh y$ to obtain
+\begin{align*}
+  \frac{\Delta(t_0)-\Delta(1)}{2a_*}
+    &\le\int_0^{y_p}
+          \left(1-\frac1{\sqrt{1+\lambda_1\cosh^2 y}}\right)\dd y\\
+    &\le\log\frac{1+\sqrt{1+4\lambda_1/(1-p^2)}}{2}<2.82 .
+\end{align*}
+The second line uses
+$\cosh y/\cosh y_p\le2\exp(y-y_p)$ and extends the resulting
+nonnegative integral to $-\infty$. For the last comparison,
+$\lambda_1/(1-p^2)=180(2+180(1-p))/(1+p)<262$.
+Thus $\Delta(t_0)<(5/3)(0.75+2.82)<6$.
+
+Rationalize both differences in \eqref{eq:dfar} and use
+$(Y(t_0)+Y(p))/(Y(1)+Y(p))\le Y(t_0)/Y(1)$. It follows that
+\[
+ B_1\le\frac1{181}\sqrt{\frac{t_0^2-v^2}{1-v^2}}
+    \le\sqrt{\frac{1+180(1-p)/(1+p)}{181}}<0.09 ,
+\]
+since $v\le p$. This proves the lemma.
+\end{proof}
+
+Call a direct direction with deficit at least six \emph{separated}
+for this proof. The unit is radians. If two direct directions
+are separated, choose them and any two returning directions.
+When the observer is farther from the photon sphere, all coordinates
+use the positive sign in \eqref{eq:dy}. The two returning points
+lie in $[Y(p),Y(1)]$ and both direct points are above $Y(t_0)$.
+In \eqref{eq:dcr} the factor
+$(Y_2-Y_1)/(Y_3-Y_1)$ is at most $B_1$ and the other factor
+is below one. When the observer is nearer, $v=p$. The direct
+points are now below $-Y(t_0)$ and the returning points lie in
+$[0,Y(1)]$. The factor $(Y_4-Y_3)/(Y_4-Y_2)$ is at most
+$Y(1)/Y(t_0)=B_1$. This proves the test whenever there are
+three direct rays, since successive deficits then differ by at
+least $2\pi$ and at least two are separated.
+
+It remains to handle three returning rays and exactly one
+separated direct ray. Let $t_1<t_2<t_3$ be the returning
+frequencies and $R_i=Y(t_i)$. Define
+\[
+    z_i=\sqrt{\frac{t_i-p}{1-p}},\qquad x_i=\arth z_i .
+\]
+The first returning excess $\OmR(t_1)-\Omega_0$ exceeds
+$2\pi-6>0.27$ by comparison with the direct ray whose deficit is
+less than six. In \eqref{eq:dder}, $A^2\le1/t\le1/p$ and
+$B_0^2\le1/p$ for all $0<w<1$. Consequently, with
+$x=\arth\sqrt{(t-p)/(1-p)}$ and
+$\dd t/\dd x=2(1-t)\tanh x$,
+\[
+         \frac{\dd\OmR}{\dd x}\le \frac{4a_*}{\sqrt p}.
+\]
+Here we used $\OmR'\le2J_t(t,p)$ by the decreasing tails.
+The same upper estimate applies at the lower endpoint by
+integration from positive $x$ and continuity. Thus $z_1>0.08$,
+since $(4a_*/\sqrt p)\arth(0.08)<0.27$. Further,
+$x_2-x_1\ge\pi\sqrt p/(2a_*)>1.87$.
+The map $Y(t)$ is increasing and concave, with derivative
+$v/((t+v)^{3/2}\sqrt{t-v})$. Hence
+\begin{equation}\label{eq:dtriple}
+ \frac{R_3-R_2}{R_3-R_1}
+ \le \frac{t_3-t_2}{t_3-t_1}
+ \le\frac{1-t_2}{1-t_1}
+ =\frac{\cosh^2 x_1}{\cosh^2 x_2}
+ <\frac1{(\cosh(1.87)+0.08\sinh(1.87))^2}<\frac1{3.5^2}.
+\end{equation}
+If the separated point $D_{\rm sky}$ is to the left, the
+first ratio in \eqref{eq:dtriple} bounds $C$ from above.
+If it is to the right, use
+\[
+  1-C=\frac{R_3-R_2}{R_3-R_1}
+               \frac{D_{\rm sky}-R_1}{D_{\rm sky}-R_2}
+       < \frac1{3.5^2(1-B_1)}<0.09 .
+\]
+In the second case $D_{\rm sky}\ge Y(t_0)$ and
+$(R_2-R_1)/(D_{\rm sky}-R_1)\le B_1$, which bounds the second
+factor by $1/(1-B_1)$. This proves the assertion for two outer
+endpoints.
+
+\subsection{Endpoints on opposite sides of the photon sphere}
+
+Suppose now one radius is at or below $\zph$ and the other
+at or above it. If both equal $\zph$, a circular ray gives
+at most one direction of a common sense. Otherwise every
+connecting ray is radially monotone with $w=1/t<1$. Indeed the
+angular potential $u^2$ has a strict maximum at $z=1$ and is
+strictly monotone on either side between infinity and the outer
+horizon. A double turning point at the maximum cannot be
+reached from a distinct radius in finite affine time.
+
+With $z_h=1/r_h\in[3/2,2]$, use the entire static exterior in
+the derivative integral. Since $b\le 1/z_h^2$,
+\begin{equation}\label{eq:dcross}
+ \Omega'(w)\le\frac1{\sqrt{F_c}}
+      \int_0^{z_h}\frac{\dd z}
+       {\sqrt{1-z^2/z_h^2}\,(1-w^2 u(z)^2)^{3/2}}.
+\end{equation}
+To bound this integral near the photon sphere, let $\mu$
+be the measure $\dd z/\sqrt{F_c(1-z^2/z_h^2)}$.
+First we claim
+\begin{equation}\label{eq:dlinear}
+             \mu\{|z-1|\le d\}\le7.2\,d\qquad (0\le d\le1).
+\end{equation}
+For $d>0$ the mass divided by $d$ increases up to $d=z_h-1$
+by convexity, since the mass divided by $d$ is the integral
+from zero to one of the sum of the densities at $1\pm sd$
+with respect to $s$. It decreases thereafter because the
+integral over $[1-d,z_h]$ exceeds $d$ times its density at
+$1-d$. The maximum is
+$2\arcsin\sqrt y/(y\sqrt{F_c})$ with
+$y=(z_h-1)/z_h=1-r_h$. On $[1/3,1/2]$ the function
+$\arcsin\sqrt y/y$ decreases since
+$\sqrt{y/(1-y)}<2\arcsin\sqrt y$.
+For $r_h\le3/5$ use $y\ge2/5$ and $F_c\ge1/4$.
+For $r_h\ge3/5$ use $y\ge1/3$ and $F_c\ge4/15$.
+The two estimates give \eqref{eq:dlinear}.
+
+Put $x=\sqrt{1-u^2}$. On $0\le z\le z_h$,
+\[
+ x^2=(1-z)^2\left(1+2z-\frac{3(1-\alpha)}{1+\alpha}z^2\right)
+       \ge (1-z)^2\{2-(1-z)^2\}.
+\]
+Thus $|1-z|\le x/\sqrt{1+\sqrt{1-x^2}}$.
+The function $(1+\sqrt{1-y})^{-1/2}$ is convex on $[0,1]$,
+so its chord bounds it above. The cumulative mass in $x$ is
+therefore bounded by
+\[
+            7.2\left(\frac{x}{\sqrt2}
+                       +(1-1/\sqrt2)x^3\right).
+\]
+Integrate the positive decreasing kernel
+$(1-w^2+w^2x^2)^{-3/2}$ against the derivative of this upper
+bound, justified by integration by parts. The zeroth and
+second moments of this kernel on $[0,1]$ are
+$1/(1-w^2)$ and $(\arth w-w)/w^3$, respectively. We obtain
+\[
+ (1-w^2)\Omega'(w)
+ \le\frac{7.2}{\sqrt2}\{1+(\sqrt2-1)Q_1(w)\},\qquad
+ Q_1(w)=3(1-w^2)\frac{\arth w-w}{w^3}.
+\]
+Coefficientwise comparison gives $Q_1(w)\le(6/5)\sqrt{1-w^2}$.
+Indeed $3/(2j+3)$ divided by $\binom{2j}{j}/4^j$ equals one at
+$j=0$, equals $6/5$ at $j=1$ and decreases thereafter, by
+taking ratios of consecutive terms.
+
+Order the five directions by increasing $w$ and select indices
+$1,2,4,5$. Their middle angular increment is at least $4\pi$.
+The observer has $\sin\vartheta=u_O w$ with a common sign choice
+in the sky coordinate. Use \eqref{eq:ddirD} with last frequency
+raised to one and $Y=\sqrt{(1-w)/(1+w)}$. Since
+$\sqrt{1-w^2}=(1+w)Y\le2Y$ and $(12/5)(\sqrt2-1)<1$,
+\[
+        \Omega'(w)\le \frac{7.2}{\sqrt2}
+             \frac{1}{(1-w^2)(1-Y)}
+        \le\frac{7.2}{\sqrt2}\big(-(\log D_1)'(w)\big).
+\]
+Integration yields
+$C<\exp(-4\pi\sqrt2/7.2)<0.09$. This proves the five-image
+exclusion for every endpoint arrangement in the data model.
+
+\subsection{Four arbitrary directions at fixed exterior radii}
+
+Fix any horizon or null minimum sphere and any two finite
+outer radii with $R_O>R_S>\zph$. Thus $0<v=u_O<p=u_S<1$.
+For $p<t<1$ write
+\[
+       \Omega_\pm(t)=J(t,v)\pm J(t,p).
+\]
+The returning advance $\Omega_+$ increases and the direct
+advance $\Omega_-$ decreases strictly. Both start at
+$\Omega_0=J(p,v)$. By the logarithmic divergence and strict
+increase of $J(t,p)$, there are unique $s_j$ with $J(s_j,p)=j\pi$
+for every positive integer $j$. Put $\delta_j=\Omega_0-\Omega_-(s_j)$.
+For $s=\sqrt{1-p^2}$ the positive difference kernel and
+the split integral for $\mathsf K$ give
+\begin{align*}
+ 0<\delta_1<\delta_2<\delta_3
+ &< \Delta(1)\le 2a_*\{\mathsf K(p)-\arth p\}\\
+ &\le 2a_*\log\frac{(1+\sqrt{1+s})^2}{1+p}
+ \le \frac{10}{3}\log(1+\sqrt2)<3 .
+\end{align*}
+Here $\mathsf K(p)\le2\arsh(1/\sqrt s)$ holds for all $0<p<1$.
+Also $\delta_3<\Omega_0$ since $\Omega_-(s_3)>0$.
+
+Let $\delta$ vary between $\delta_2$ and $\delta_3$. Select
+a direct ray of advance $\Omega_0-\delta$ and three returning
+rays of advances $\Omega_0-\delta+2\pi j$ for $j=1,2,3$.
+The direct frequency $t_{\rm D}$ increases with $\delta$ and
+each returning frequency $t_j$ decreases. At $\delta_j$ the
+two coincide at $s_j$, so on the open interval the ordering is
+\[
+                     t_1<t_2<t_{\rm D}<t_3 .
+\]
+Both types of rays arrive on the outgoing leg at the farther
+observer. As $\delta$ approaches $\delta_2$ from above the middle
+two points coincide in the limit, so $C\to1$. As $\delta$ approaches
+$\delta_3$ from below the last two meet in the limit, so $C\to0$.
+The cross ratio varies continuously between these limits. Hence
+every cross ratio between zero and one
+is realized without using a coincidence. A common Lorentz
+transformation maps the four directions to any prescribed
+concyclic quadruple with that ratio. This proves the lower
+count in Theorem~\ref{thm:dfive}. In particular the sky order
+does not determine the winding order.
+
+A returning ray in this construction cannot hit the same
+point emitter on its way back out. At the second crossing
+of the source radius its advance is $2J(t_j,p)$. A second
+intersection with the emitter would require $t_j=s_k$ for
+some positive integer $k$, hence
+$\delta=\delta_k+2\pi(j-k)$. Since all $\delta_k$ lie between
+zero and three, this forces $k=j$ and $\delta=\delta_j$,
+excluded by the open interval. A finite source may still
+obscure an image.
+
+\section{Five images without a choice of rotation sense}
+\label{sec:dsense}
+
+There is a second test when no direction can be assigned to
+one side of the lens. It keeps the common plane and single
+source position. In particular it does not combine arbitrary
+points of one or several Einstein rings at exact axial alignment.
+
+\begin{theorem}[Either sense of rotation]\label{thm:dsense}
+Allow both signs of angular momentum among the five rays.
+Keep the other assumptions of Section~\ref{sec:dirsetup}.
+Every horizon and null minimum sphere then satisfies
+\[
+                             \spht<\tfrac14 .
+\]
+The threshold is sufficient. The count five is minimal and
+the excluded region contains strict traversable fits.
+\end{theorem}
+
+The lower count follows from the four-direction construction,
+and the second and third examples of Section~\ref{sec:dcheck}
+give the fits. If all five senses agree we already have the
+stronger bound $0.09$. We prove the remaining cases.
+
+\subsection{Two useful inequalities for opposite signs}
+
+Use signed static stereographic coordinates $\pm X$ along the
+great circle, measured from the inward radial sky direction.
+The unsigned magnitude is $X=\tan(\vartheta/2)>0$.
+Put $f(s)=s/(1+\sqrt{1-s^2})$. Then $X=f(s)$ for an outgoing
+arrival and $X=1/f(s)$ for an inward one, with $s=\sin\vartheta$.
+Common inversion exchanges the two formulas and preserves
+the two signs.
+
+For three positive positions $0<a<b'<c$ and any opposite
+position $-u<0$, equation~\eqref{eq:dcr} and inversion give
+\begin{equation}\label{eq:dopposite}
+ H\le\frac{c-b'}{c-a},\qquad
+ H\le\frac{1/a-1/b'}{1/a-1/c}.
+\end{equation}
+Indeed the first right side is multiplied by
+$(u+a)/(u+b')<1$ in $C$ for the ordered four points.
+For two positive positions $0<a<b'$ and two opposite
+positions $-d<-c<0$, the same equation gives
+\begin{equation}\label{eq:dopair}
+ H\le\frac{(d-c)(b'-a)}{(d+a)(c+b')}<\frac{b'-a}{b'}.
+\end{equation}
+Thus two points of one sign with ratio of magnitudes at most
+$4/3$, together with two opposite points, suffice.
+
+For fixed $0<w_1<w_2<w_3\le1$ the ratio
+\[
+  \frac{f(cw_3)-f(cw_2)}{f(cw_3)-f(cw_1)}
+\]
+increases with $c\in(0,1]$. For $X=f(cw)$ the field
+$c\,\partial_c X=X(1+X^2)/(1-X^2)$ is strictly convex in
+$0<X<1$. The logarithmic derivative of the ratio with respect
+to $\log c$ is a difference of secant slopes with the same
+right endpoint. Also $f(cw_2)/f(cw_1)$ increases in $c$
+by the strict increase of $(1+X^2)/(1-X^2)$.
+At $c=1$ write $A_i=\arth w_i$. Since
+$f(w_i)=\tanh(A_i/2)$, the gap ratio is at most
+\begin{equation}\label{eq:dati}
+      \frac{1-f(w_2)}{1-f(w_1)}
+       =\frac{1+\exp A_1}{1+\exp A_2}
+       \le\frac{2}{1+\exp(A_2-A_1)} .
+\end{equation}
+A possible terminal equality $w_3=1$ is taken by continuity.
+
+\subsection{Two outer endpoints}
+
+Suppose first there are three returning rays of one sign with
+$t_1<t_2<t_3$, their magnitudes satisfy $X_3<X_2<X_1$.
+The function $1/X=(t+\sqrt{t^2-v^2})/v$ is increasing and
+concave, with $v=u_O$. By the second inequality in
+\eqref{eq:dopposite}, any opposite point gives
+\[
+      H\le\frac{t_3-t_2}{t_3-t_1}<1/6 .
+\]
+Here $J(t_2,t_1)\ge\pi$ gives $(t_2-t_1)/(1-t_1)>5/6$
+by \eqref{eq:d56}. If there are three direct rays of one
+sign, apply the first inequality in \eqref{eq:dopposite}
+after inversion if needed. In \eqref{eq:delliptic} use
+$\mathsf E(w)\le\pi/2$ to get
+$A_2-A_1\ge2/a_*>2$. Equation~\eqref{eq:dati} yields
+$H\le 2/(1+\exp 2)<1/4$.
+
+Suppose the counts of the two signs are four and one.
+The only remaining case is two direct and two returning
+rays of the same sign. Use the direct direction of larger
+deficit, both returning points and the opposite point.
+In the coordinate $Y=(1-X)/(1+X)$ on the majority side,
+let $R_1<R_2$ be the two returning points, $D_{\rm sky}$
+the selected direct point and $P$ the opposite one, using the
+signed extension of $X$ in this coordinate. We have $|P|\ge1$
+because its signed $X$ has the other sign.
+By Lemma~\ref{lem:dfar},
+\[
+ H\le\frac{R_2-R_1}{|D_{\rm sky}-R_1|}
+            \frac{|P-D_{\rm sky}|}{|P-R_2|}.
+\]
+If the observer is farther, $P\ge1>D_{\rm sky}>R_2$
+and the two factors are bounded by $B_1$ and one.
+If nearer, $v=p$, the direct point is below $-Y(t_0)$,
+and $R_2\le Y(1)<0.051$ since $p>0.995$.
+The first factor is still at most $B_1$, the second at most
+$2/(1-0.051)$. The product is below $1/4$. Infinite coordinates
+are understood by limits.
+
+Suppose now the counts are three and two. If the larger group
+contains two direct rays, its later direct ray has
+$w_2>0.995$ and $p>0.995$ by \eqref{eq:dkbound} and the bound
+$\Omega_0\le 2a_*\mathsf K(p)$.
+The sines for that ray and the returning ray lie in
+$[0.995c,c]$, where $c=v/p$. For the farther observer
+the ratio of their larger to smaller unsigned coordinates
+is at most $1/f(0.995)$ by the monotonicity above.
+For the nearer observer $c=1$ and the bound is
+$1/f(0.995)^2<4/3$. Equation~\eqref{eq:dopair} applies.
+
+In the last case of three and two the larger group contains
+one direct and two returning rays. The first returning
+frequency $t$ has $\OmR(t)>2\pi$ by comparison with the direct
+ray. Hence $\Phi(t)>\pi$ and $t>5/6$ by \eqref{eq:d56}.
+We show that $X(t)/X(1)<4/3$. Otherwise, writing
+$s=\sqrt{t^2-v^2}$, the identity
+\[
+   \frac{X(t)}{X(1)}
+     =\exp\{\operatorname{arcosh}(1/v)-\operatorname{arcosh}(t/v)\}
+\]
+gives $1\ge (25t+7s)/24$ by the hyperbolic addition formula.
+Thus $t\le24/25$, $s\le(24-25t)/7$ and $v>2/3$.
+Since $(24-25t)^2/(1-t)$ decreases from $t=5/6$ to $24/25$,
+\[
+ \frac{t-v}{1-t}=\frac{s^2}{(t+v)(1-t)}
+        \le (19/21)^2.
+\]
+Bound $\Phi(t)$ by $2a_*\mathsf K(t)$ using \eqref{eq:dkbound},
+and use $t+v>3/2$ in the first estimate for $J$ in
+Section~\ref{sec:dpure}. This gives the contradiction
+\[
+  2\pi<\OmR(t)\le\Phi(t)+J(t,v)
+    <\frac{10}{3}\arsh\sqrt{25/7}
+          +\frac{5}{3}\sqrt{4/3}\,\arsh(19/21)<2\pi .
+\]
+The two returning magnitudes therefore have ratio below
+$4/3$, and the opposite pair again gives \eqref{eq:dopair}.
+
+\subsection{Endpoints straddling the photon sphere}
+
+We use one additional estimate with the notation of
+\eqref{eq:dcross}. The cumulative mass in $x=\sqrt{1-u^2}$
+obeys $\mu\{x\le x_0\}\le 2\pi x_0$. Indeed put
+$d=\sqrt{1-\sqrt{1-x_0^2}}$, so $x_0=d\sqrt{2-d^2}$.
+All the indicated $z$ satisfy $|1-z|\le d$.
+For $d\le0.8$ use $7.2d\le2\pi x_0$ in \eqref{eq:dlinear}.
+For $d>0.8$ the mass is bounded by
+\[
+ 2\left\{ z_h\arcsin\big(\min(1,(1+d)/z_h)\big)-(1-d)\right\}
+         \le 2\pi-(\pi+2)(1-d) .
+\]
+The maximum over $z_h$ occurs at $1+d$ by monotonicity
+of $\arcsin y/y$. Since $1-x_0\le(1-d^2)^2\le0.8(1-d)$,
+the bound follows. Integration as before gives
+$\Omega'(w)\le2\pi/(1-w^2)$, hence $\Omega(w)\le2\pi\arth w$.
+
+For four rays of one sense and one of the other, use the first,
+third and fourth of the majority sense. After inversion if
+needed the magnitudes are $f(cw)$ with $c=u_O\le1$. The first
+selected increment in $\arth w$ is at least two, so
+\eqref{eq:dopposite} and \eqref{eq:dati} give $H<1/4$.
+
+For three and two take the last two from each sense.
+The sum of the earlier advances of the two selected pairs
+is at least $4\pi$. Indeed the two source phases sum to a
+full turn, or both first advances are at least one full
+turn. At least one image has already been omitted from the larger
+group. Normalize magnitudes by $f(c)$. In each pair the smaller
+one, $a_i=f(cw_i)/f(c)$, is at least $f(w_i)=\tanh(A_i/2)$ by
+monotonicity. Increase both larger normalized magnitudes to
+one in the first bound of \eqref{eq:dopair}, which only enlarges
+the right side. Then
+\[
+        H\le\frac{1-a_1}{1+a_1}\frac{1-a_2}{1+a_2}
+          \le\exp(-A_1-A_2)\le \exp(-2)<1/4 .
+\]
+This proves Theorem~\ref{thm:dsense}.
+
+\section{Exact realization by traversable throats}\label{sec:drealize}
+
+The exclusion raises a converse question. Given directions
+that fail a necessary horizon inequality, can the family
+realize the data at all? The next result answers this for
+up to eight directions. There is no bound on how many
+unreported orders the construction may need.
+
+\begin{theorem}[Exact image counts]\label{thm:deight}
+Every set of at most eight distinct concyclic directions
+is realized by a strict traversable throat with finite
+exterior endpoints and returning rays. One may choose
+the charge fraction in any prescribed open subinterval
+of $[0,1]$ of positive length, and $b<1$ arbitrarily close
+to one. With any fixed charge fraction, even zero, the
+corresponding assertion holds for up to seven directions.
+
+These counts are sharp for universal exact realization
+in the data model. With one further direction, the set
+of realizations has measure zero in the space of concyclic
+configurations modulo observer frame. For every fixed
+finite count and every fixed charge fraction, the realizable
+sets from strict throats are nevertheless dense in that space.
+\end{theorem}
+
+\subsection{Why an additional ray is difficult}
+
+The observer can move three points freely along a sky
+circle. The two endpoint radii and the throat size supply
+three more continuous parameters. Matching seven directions
+requires six independent angle differences, since the first
+advance can fix the source position. We construct a limiting
+experiment in which these six parameters give an invertible
+derivative and the required differences lie on an increasingly
+fine integer grid.
+
+For the eighth direction the extra parameter is the charge.
+It disappears from the leading scaled integral. Its first
+correction is usually too small to sweep out even one step of
+the grid. We put the last ray closer to the critical orbit,
+where its angular sensitivity amplifies that correction. The
+same construction leaves the other seven rays in a regular
+parameter range.
+
+\subsection{A scaled angular integral}\label{sec:dscale}
+
+Let $h=\sqrt{1-u}$ and write $d_z=1-z$. Expanding
+\[
+  2h^2-h^4=d_z^2\left(\frac{\alpha}{F_c}
+       -\frac{4(2\alpha-1)}{1+\alpha}d_z
+       -\frac{3(1-\alpha)}{1+\alpha}d_z^2\right)
+\]
+on the outer branch yields
+\[
+   1-z=k h+l h^2+O(h^3),\qquad
+   k^2=2F_c/\alpha,\quad k>0,\quad
+   l=\frac{2\alpha-1}{1+\alpha}k^4 .
+\]
+This follows from the factorization of $1-u^2$ in
+Section~\ref{sec:dmixed}. The inverse is analytic in $h$
+near zero, locally uniformly in $\alpha$. At $b=1$,
+\begin{equation}\label{eq:dgscale}
+ g_0(u)=\frac{\sqrt k}{2\sqrt{2F_c}} h^{-3/2}
+     \left(1+\left(\frac{3l}{2k}+\frac k4\right)h+O(h^2)\right).
+\end{equation}
+For a small positive parameter $\ei$ set
+\begin{gather}
+  \lambda=\frac1{128\alpha F_c},\qquad
+  b=1-\frac{\ei^2\beta}{4\alpha},\qquad
+  u=1-\lambda\ei^4 y,\qquad t=1-\lambda\ei^4 x,\notag\\
+  u_S=1-\lambda\ei^4 S,\qquad u_O=1-\lambda\ei^4 O .
+                                                     \label{eq:dscaled}
+\end{gather}
+The endpoint parameters will have $0<O<S$.
+For a prescribed positive real coordinate $r$ on a sky circle
+take $Y=\ei^2\sqrt{\lambda/2}\,r$ in \eqref{eq:dy}.
+Here $r$ is a projective coordinate, separate from the radial
+coordinate in \eqref{eq:dmetric}. The exact relation is
+\begin{equation}\label{eq:dxr}
+          x=\frac{O-r^2}{1-\lambda\ei^4 r^2/2}.
+\end{equation}
+A common positive rescaling in this coordinate is a possible
+change of frame. In physical fits $0<x<O$ and $\beta>0$.
+
+Write $\mathcal A_\ei=\ei\OmR$ for the scaled advance.
+In each leg $|\dd u|/\sqrt{t^2-u^2}$ becomes
+$\sqrt\lambda\,\ei^2\dd y/\sqrt{(t+u)(y-x)}$.
+Substitution in \eqref{eq:dang} therefore puts each leg
+in the form
+\begin{equation}\label{eq:dW}
+    \int_x^A \frac{y^{-3/4}}{\sqrt{y-x}}\,
+          W\left(\alpha,\ei^2\sqrt y,\frac{\beta}{\sqrt y},
+                           \frac xy\right)\dd y ,
+              \qquad A=S,O .
+\end{equation}
+The function $W(\alpha,q,v,\eta)$ is analytic near $q=v=0$
+uniformly for $0\le\eta\le1$ and compact charge ranges. Indeed
+$h=\sqrt\lambda q$, $1-b=qv/(4\alpha)$ and
+$t+u=2-\lambda q^2(1+\eta)$. In the denominator of $g_0$,
+\[
+  \frac{1-bz^2}{q}=2k\sqrt\lambda+\frac{v}{4\alpha}+O(q)
+                      =\frac{1+v}{4\alpha}+O(q).
+\]
+The factors after removing their leading powers are analytic
+and positive in a neighborhood of the indicated set.
+From \eqref{eq:dgscale} and the choice of $\lambda$,
+\begin{align}
+ W(\alpha,0,v,\eta)&=(1+v)^{-1/2},\notag\\
+ \partial_q W(\alpha,0,0,\eta)
+   &=\sqrt\lambda\left(\frac{3l}{2k}+\frac k4\right)
+     =c(\alpha)=\frac{5\alpha-2}{32\alpha^2}.
+                                          \label{eq:dchargecorr}
+\end{align}
+In particular $c'(\alpha)=(4-5\alpha)/(32\alpha^3)$ has only
+one zero on the charge interval.
+
+For the rest of the proof write
+\[
+ I_p(x)=\sum_{A=S,O}\int_x^A\frac{y^{-p}}{\sqrt{y-x}}\,\dd y,
+                  \qquad \mathcal F(x)=I_{3/4}(x).
+\]
+At $\ei=\beta=0$, the scaled advance is $\mathcal F(x)$,
+its $\beta$ derivative is $-I_{5/4}(x)/2$ and the coefficient
+of $\ei^2$ at $\beta=0$ is $c(\alpha)I_{1/4}(x)$.
+For regular rays with $x$ on a compact subinterval of $(0,O)$
+all these expansions hold with parameter derivatives by
+$y=x+(A-x)s^2$ on each leg. The $\alpha$ dependence in
+\eqref{eq:dxr} enters only at order $\ei^4$. For the implicit
+function theorem at the regular rays, one may allow a small
+neighborhood of $\beta=0$ on both sides since the integrands
+remain positive on those legs.
+
+\subsection{Two full-rank derivatives on seven points}\label{sec:drank}
+
+Fix $0<O<S$ and initially set $\beta=0$. A real M\"obius motion
+of the projective coordinate has infinitesimal displacement
+$P(r)$ for an arbitrary polynomial of degree at most two.
+For instance the local family $(r+a+br)/(1-dr)$ gives the
+three directions $1,r,r^2$ at zero. Together with $O,S,\beta$
+we thus have six local parameters, denoted jointly by $\sigma$.
+At $\ei=0$ write $x=O-r^2$.
+
+\begin{lemma}[Regular and constrained ranks]\label{lem:drank}
+The six infinitesimal derivatives of the limiting advance
+at $\beta=0$, the constant function and $I_{1/4}(x)$ are
+linearly independent as functions of $r\in(0,\sqrt O)$.
+\end{lemma}
+\begin{proof}
+Up to nonzero factors the functions are
+\[
+ \begin{gathered}
+  -2rP(r)\mathcal F_x,\qquad
+  \mathcal F_x+\frac{O^{-3/4}}{\sqrt{O-x}},\quad
+  \frac{S^{-3/4}}{\sqrt{S-x}},\quad I_{5/4}(x),\quad
+  1,\quad I_{1/4}(x).
+ \end{gathered}
+\]
+For $p=3/4,5/4,1/4$ one has
+$I_p(x)=C_p x^{1/2-p}+$ a function analytic at $x=0$,
+with $C_p\ne0$. For $p>1/2$ scale $y=xv$, extend to infinity
+and subtract the two analytic tails above $S,O$ in the
+original variable. In this case $C_p>0$.
+For $p=1/4$ integrate the derivative of
+$2\sqrt{y-x}\,y^{-1/4}$ to obtain
+\[
+     I_{1/4}=4\sum_{A=S,O}\sqrt{A-x}\,A^{-1/4}-x I_{5/4}.
+\]
+Thus $C_{1/4}=-C_{5/4}\ne0$.
+
+Since $r=\sqrt{O-x}$ is analytic near zero, the terms from
+$\mathcal F_x$ have possible noninteger powers $-5/4+j$,
+$j$ a nonnegative integer. The powers $-3/4$ and $1/4$
+from $I_{5/4}$ and $I_{1/4}$ are distinct from these and
+from each other. Their two coefficients must vanish separately.
+The analytic multiplier of $\mathcal F_x$ must then vanish
+identically. This requires $-2rP(r)+\delta O=0$ for an interval
+of $r$, forcing $P=0$ and $\delta O=0$. The remaining constant
+and $(S-x)^{-1/2}$ are independent.
+\end{proof}
+
+Use two seven-tuples from the lemma. The first consists of
+the constant function and the six derivative columns. In the
+second restrict the infinitesimal parameters by the one equation
+\begin{equation}\label{eq:dcon}
+       \delta O-2\sqrt O\,P(\sqrt O)=0 ,
+\end{equation}
+and use a basis of the five remaining directions, the constant
+and the correction column $I_{1/4}$. Both seven-tuples are
+analytic and independent. Their Wronskians are simultaneously
+nonzero at some $r_0\in(0,\sqrt O)$. Indeed an independent analytic
+tuple has nonzero Wronskian somewhere, as follows by eliminating
+its Taylor series to distinct leading orders and inspecting
+the Vandermonde determinant of these orders. The zeros of
+a nonzero analytic Wronskian are isolated in the interval.
+
+Choose any prescribed cyclic set of eight points. Put the
+eighth at infinity, with finite ordered coordinates
+$v_1<\cdots<v_7$ for the other seven. Apply the common
+projective transformation
+\[
+              r(v)=\sqrt O-\frac{\sqrt O-r_0}{1+\eta v}
+\]
+for sufficiently small $\eta>0$. Its pole lies to the left
+of $v_1$. The first seven points approach $r_0$ and the
+eighth is at $\sqrt O$. Both evaluation determinants at these
+seven points are nonzero. Dividing each by the Vandermonde
+product of the $r_i$ gives a nonzero limit equal to the
+Wronskian divided by $\prod_{j=0}^{6}j!$, by Taylor expansion.
+
+Regard the images $r_i$ as the base for the three local
+projective parameters above. Denote this base parameter vector
+by $\sigma_0$ and put
+\[
+       L_8(\sigma)=O-r_8^2,\qquad
+       G_\ei(\sigma,\alpha)=
+             (\mathcal A_{\ei,i}-\mathcal A_{\ei,1})_{2\le i\le7}.
+\]
+At zero $G_0$ is independent of $\alpha$ by \eqref{eq:dchargecorr}.
+The first determinant, after subtracting the first row,
+shows that $M_0=D_\sigma G_0(\sigma_0)$ is invertible.
+The second determinant shows that
+\begin{equation}\label{eq:dtrans}
+ D L_8\, M_0^{-1} U\ne0,\qquad
+ U=\big(I_{1/4}(x_i)-I_{1/4}(x_1)\big)_{2\le i\le7}
+                     \quad\text{at } \sigma_0,\ \ei=0 .
+\end{equation}
+In fact \eqref{eq:dcon} is precisely $D L_8=0$ on variations.
+If the left side of \eqref{eq:dtrans} vanished the correction
+column after differencing would be in the restricted span.
+
+\subsection{Seven exact directions at fixed charge}
+
+For a fixed $\alpha$, use the first determinant with the eighth
+point omitted. By continuity take a small fixed positive
+$\beta$ at the base. By the inverse function theorem
+$G_\ei$ maps a neighborhood of this base onto a set containing
+a fixed ball about the limiting differences for every sufficiently
+small $\ei$. Round the center to the grid
+$2\pi\ei\mathbb Z^6$ and invert. These exact grid differences
+give integer full turns. The first advance fixes the source
+position modulo $2\pi$. The advances are strictly ordered because
+$\mathcal F_x<0$ and $x=O-r^2$ decreases with $r$. To see this
+sign, translate the variable in each leg to $y-x$. The positive
+integrand then decreases in $x$ and the upper endpoint decreases.
+The sign persists for small perturbations. All seven rays have
+strictly exterior turning spheres and $r_h^2<b<1$.
+Every shorter list extends to one of seven.
+
+For an arbitrary finite list, place the pole of a projective
+coordinate in a gap of the list and use a translation and
+positive dilation to put all $r_i$ in the interior of a
+compact interval in $(0,\sqrt O)$. Keep the parameters fixed at
+a small positive $\beta$ and fix the charge fraction.
+The derivative with respect to $r$ is bounded below on that
+interval for small $\ei$. Round the advances, in scaled units,
+to distinct successive grid levels nearest the prescribed
+values, allowing missing levels. Changes of $O(\ei)$ in the
+individual coordinates realize these levels exactly. Pull back
+by the fixed projective transformation on the $r$ coordinates.
+This proves density at fixed charge.
+
+\subsection{The eighth direction by changing charge}\label{sec:dlast}
+
+Fix a closed interval of $\alpha$ of positive length inside
+$(1/2,1)$ where $c'(\alpha)$ is bounded away from zero.
+Such a choice is possible in any prescribed open interval of
+charge fractions. Use the base $\sigma_0$ again, with
+$L_8=\beta=0$. Choose a vector $v$ of parameter displacements
+for which $D L_8\,v=D\beta\,v=1$. These conditions are independent.
+For a sufficiently large fixed constant $R_0$ let $T_\ei$ be
+a nearest point of the grid $2\pi\ei\mathbb Z^6$ to
+$G_0(\sigma_0+R_0\ei v)$.
+
+For every charge on the interval solve
+$G_\ei(\sigma,\alpha)=T_\ei$ by the implicit function theorem.
+Uniformly there the solution $\sigma_\ei(\alpha)$ satisfies
+\begin{align}
+ \sigma_\ei&=\sigma_0+R_0\ei v+O(\ei),\notag\\
+ \sigma_\ei'&=-\ei^2 c'(\alpha)M_0^{-1}U+O(\ei^3).
+                                              \label{eq:dsigma}
+\end{align}
+For the first estimate, the derivative of the inverse has a
+common bound near the base, the rounding distance is at most
+$\pi\sqrt6\,\ei$ and $G_\ei-G_0=O(\ei^2)$ with parameter
+derivatives on a regular neighborhood. One can take a single
+local inverse over the charge interval by restricting to a
+ball on which $\|I-M_0^{-1}D_\sigma G_\ei\|<1/2$ and using
+the contraction with linear part $M_0^{-1}$. Hence the remainder
+constant in the first line can be chosen independently of
+$R_0$ once $\ei$ is small enough for the trial point to stay
+in that ball. Choose $R_0$ so both $L_8$ and $\beta$ lie between
+two strictly positive multiples of $\ei$. For the second line
+differentiate the implicit equation at fixed grid labels.
+Equation~\eqref{eq:dchargecorr} gives
+$\partial_\alpha G_\ei=\ei^2 c'(\alpha)U+O(\ei^3)$
+there, since $\beta=O(\ei)$ and only regular rays enter.
+The inverse derivative equals $M_0^{-1}+O(\ei)$.
+
+For the last ray, by \eqref{eq:dxr} and \eqref{eq:dtrans},
+\begin{equation}\label{eq:dx8}
+ x_8\asymp\ei,\qquad
+ x_8'=-\ei^2 c'(\alpha)D L_8\,M_0^{-1}U+O(\ei^3).
+\end{equation}
+In particular the derivative has fixed sign and magnitude
+bounded below by a positive constant times $\ei^2$.
+Here and below $\asymp$ denotes upper and lower positive
+constant bounds on a ratio.
+
+We verify the sensitivity of this last ray directly from
+\eqref{eq:dW}. Treat $x,S,O,\beta$ as independent variables
+in that integral, with $x=x_8\asymp\ei$ for the estimates.
+Now $\ei^2\sqrt y=O(\ei^2)$ and $\beta/\sqrt y=O(\sqrt\ei)$.
+Uniformly on the charge interval,
+\begin{equation}\label{eq:dsens}
+ \begin{gathered}
+ \partial_\alpha \mathcal A_\ei=O(\ei^2),\qquad
+ \partial_S \mathcal A_\ei,\partial_O \mathcal A_\ei=O(1),\qquad
+ \partial_\beta \mathcal A_\ei=O(x^{-3/4}),\\
+ \partial_x \mathcal A_\ei=-\tfrac14 C_{3/4} x^{-5/4}(1+o(1)).
+ \end{gathered}
+\end{equation}
+For the first estimate, $\partial_\alpha W=O(\ei^2\sqrt y)$
+because $W(\alpha,0,v,\eta)$ is independent of $\alpha$.
+The resulting integral is bounded by a constant times
+$\ei^2 I_{1/4}(x)$. The next two estimates follow at the
+upper endpoints and from $I_{5/4}(x)$ respectively.
+For the last estimate put $y=xv$. Each leg equals
+$x^{-1/4}$ times the integral from $1$ to $A/x$ of
+\[
+     v^{-3/4}(v-1)^{-1/2}
+        W\left(\alpha,\ei^2\sqrt{xv},
+                    \frac{\beta}{\sqrt{xv}},1/v\right).
+\]
+The sum of these integral factors approaches $C_{3/4}>0$.
+Multiplying their $x$ derivatives by $x$ gives $o(1)$.
+Indeed the derivatives inside the integrals then have a
+factor $O(\ei^2+\sqrt\ei)$ times an integrable majorant, and
+the moving upper boundaries contribute only $O(x^{1/4})$.
+
+It follows from \eqref{eq:dsigma}--\eqref{eq:dsens} that
+the physical last difference
+$(\mathcal A_{\ei,8}-\mathcal A_{\ei,1})/\ei$ has derivative of fixed sign and
+magnitude at least a positive constant times $\ei^{-1/4}$
+on the whole charge interval. The $\beta$ variation contributes
+only $O(\ei^{1/4})$ after division by $\ei$, and all other terms
+apart from $\partial_x \mathcal A_\ei\,x_8'/\ei$ are $O(\ei)$.
+This difference therefore attains a multiple of $2\pi$ for
+all sufficiently small $\ei$. It is positive and larger than
+the preceding differences because $\mathcal A_{\ei,8}\to\infty$.
+The fit has $b<1$ and $1-b\asymp\ei^3$.
+All angles agree with the prescribed positions after a
+common choice of observer frame.
+
+\subsection{The upper counts}
+
+This count is for a stationary source. Modulo observer
+frame, an ordered set of $N\ge3$ distinct concyclic directions
+has $N-3$ real local coordinates, by fixing the first three
+projective points. The common mass scale cancels. For fixed
+charge the intrinsic parameters are $b,z_S,z_O$ and the source
+phase. Varying the charge adds one. Each list of integer orders,
+branch assignments and endpoint orderings gives smooth local
+maps from these parameters
+into the configuration space. For direct rays differentiate
+the fixed radial interval in \eqref{eq:dang} with respect to
+$1/t$. For returning rays the strictly positive derivative of
+$\OmR(t)$ gives the implicit maps. For $b>1$ this holds for a
+turn strictly before the throat cutoff by \eqref{eq:dg}.
+A limiting orbit at the throat cannot be reached from a
+different radius and left again in finite time. When at least
+one endpoint is at or outside $\zph$, the preceding branches
+exhaust the same-side paths, apart from endpoint tangencies
+and a circular ray at $\zph$.
+
+A traversable candidate with $r_h^2<b<1$ can also have
+\emph{both} endpoints inside $\zph$. We include it in this
+upper count. A ray not on the direct branch can then turn at a
+radial maximum. On $1<z<1/\sqrt b$, $u$ decreases strictly, so
+the corresponding advance is
+\[
+ A_{\rm in}(t)=\sum_{e=S,O}\int_{u_e}^{t}
+      \frac{\sqrt{F_0(z(u))}}{|D(z(u))|\sqrt{G(z(u))}}\,
+      \frac{\dd u}{\sqrt{t^2-u^2}},
+   \qquad \max_e u_e<t<1 .
+\]
+For each fixed set of parameters this is real analytic on that
+interval, as seen by setting $u=t-(t-u_e)s^2$ on each leg.
+The same substitution gives joint smoothness in the other
+parameters locally. The inner kernel has the same leading
+$(1-u)^{-1/2}$ singularity as in \eqref{eq:dlog}, hence
+$A_{\rm in}(t)\to\infty$ as $t\uparrow1$. Therefore
+$A_{\rm in}(t)-\Omega_{\rm target}$ has finite multiplicity
+at every root. On the set where that multiplicity is $j$, solve
+the equation obtained by differentiating $j-1$ times in $t$.
+Its $t$ derivative is nonzero, so the implicit function theorem
+places all nearby roots of multiplicity $j$ on one smooth graph.
+Taking the union over positive integers $j$ and countably many
+such charts suffices. This argument needs no monotonicity of
+the inner advance.
+
+At an endpoint tangency the frequency is fixed by that
+endpoint. Handle it separately, assigning that ray its
+tangent value if tangent at the observer or the ordinary
+projected coordinate if tangent at the source. Dropping the
+angular equality for that ray in this dimension count can
+only enlarge the image. A ray tangent at both ends on the
+same monotone radial leg cannot connect two distinct radii
+on one branch. Equal endpoint radii give no nonconstant direct
+ray. If both equal $\zph$, a circular ray contributes at most
+one direction per sign and cannot supply the required list. Boundaries of the parameter domain can be
+covered by the same local maps or their restrictions.
+Allowing the two senses only adds finitely many sign choices.
+The source phase changes sign modulo a full turn for the
+opposite sense. The countably many choices of branches and
+integers and a countable cover by smooth charts therefore give
+measure zero whenever $N-3$ exceeds the parameter dimension.
+Indeed each smooth image is locally Lipschitz on compact
+coordinate boxes and hence null in the higher dimension.
+Taking the finite union over possible labelings changes no
+measure-zero conclusion.
+This proves the upper counts of Theorem~\ref{thm:deight}.
+
+\section{When both endpoints are inside the photon sphere}
+\label{sec:dinner}
+
+The restriction to at least one outer endpoint cannot simply
+be removed. Even the closure of the horizon data changes.
+
+\begin{proposition}\label{prop:dinner}
+Allow both endpoint radii strictly between the horizon and
+the photon sphere. With unrestricted local frame and missed
+orders, strict horizons approximate every finite set of
+distinct concyclic directions. No nonempty relatively open
+region of such configurations can then exclude all horizons.
+\end{proposition}
+
+\begin{proof}
+First work at $Z=M^2$, $B=M^2$, a null minimum sphere.
+Then $u=z(2-z)$ and on the inner branch
+$z=1+\sqrt{1-u}$. The positive angular kernel from
+\eqref{eq:dang} is
+\[
+     g_{\rm in}(u)=
+       \frac1{\sqrt{1-u}\sqrt{1-(1+\sqrt{1-u})^2/4}}
+                       \sim\sqrt{2/u}\quad(u\downarrow0).
+\]
+For $\delta>0$ small, take the same inner cutoff
+$u_S=u_O=\delta^2$ at both endpoints and choose
+$t=\delta x$ with $x$ on a compact subinterval of
+$(0,\infty)$. An outward emission reaches an outer radial
+turn at $u=t$ inside the photon sphere and returns inward
+to the observer. Its positive advance is
+\[
+ 2\int_{\delta/x}^{1}\frac{g_{\rm in}(\delta xv)}
+                         {\sqrt{1-v^2}}\dd v
+  =\delta^{-1/2}
+    \left(\frac{2\sqrt2}{\sqrt x}\int_0^1
+                \frac{\dd v}{\sqrt v\sqrt{1-v^2}}+o(1)\right).
+\]
+The error is uniform by the small-$u$ expansion and the integrable
+majorant. The difference of advances at the endpoints of any
+fixed interval of positive length thus exceeds arbitrarily
+many full turns in magnitude.
+
+Send the target directions to distinct positive real
+coordinates by a M\"obius map, and denote these numbers by
+$1/x_i$. Choose disjoint small intervals about the $x_i$.
+Fix any common source phase and then take $\delta$ small
+enough for a distinct level of this phase modulo $2\pi$ to
+be strictly bracketed on each interval. For this fixed
+$\delta$, all the strict brackets persist for $B<M^2$
+sufficiently close to its limiting value. The rays stay
+outside $R_+$, and continuity of the angular integral gives
+a solution on each interval. One can also perturb the charge
+to a nearby subextremal value with the same strict brackets.
+
+Use a stereographic coordinate vanishing at the outward radial
+sky direction. Relative to this pole, $\sin\vartheta=\delta/x$ at arrival, so the
+coordinate is $\delta/(2x)+O(\delta^3)$ uniformly. A common
+radial boost rescales by $2/\delta$. Passing back by the
+fixed projective change of coordinates gives directions
+arbitrarily close to the original targets.
+\end{proof}
+
+This construction requires no horizon crossing. The allowed
+observer velocities, windings and proximity to the horizon
+are essential to the scope of the statement. It establishes
+density without asserting exact coincidence at every noiseless
+record.
+
+\section{A source moving at fixed radius}\label{sec:dmotion}
+
+The fixed-position assumption has different effects on the
+exclusion and on the converse. For context on higher images of
+orbiting hotspots see
+Kocherlakota, Rezzolla, Roy and Wielgus~\cite{19}.
+Here we bound the motion of one emitting point without prescribing
+a circular geodesic or a constant angular speed.
+
+\begin{theorem}[Bounded angular motion]\label{thm:dmotion}
+In the horizon and null cases let the source move on a circle
+of fixed radius $R_S$ in the common orbital plane. Suppose its
+speed relative to the local static frame never exceeds $1/10$
+between the earliest and latest emissions. Keep the remaining
+hypotheses of Section~\ref{sec:dirsetup}, allowing either sign
+of angular momentum. Then
+\[
+     \spht<0.25,\qquad
+     \spht<0.14\quad\text{if all rays have the same sense}.
+\]
+Five is still the minimal count. An uncharged traversable
+example with a circular geodesic emitter at speed $1/10$
+gives $\spht>0.354$ in Section~\ref{sec:dcheck}.
+\end{theorem}
+
+\subsection{How travel time limits phase drift}
+
+At fixed endpoint radii the coordinate travel time $T$ is a
+continuous function of the positive unwrapped advance $\Omega$,
+independent of its sense. For two outer endpoints the direct
+and returning branches meet at tangency, in increasing order
+of advance, if the endpoint radii differ. Equal outer radii
+give only the returning branch. For straddling endpoints
+there is one branch.
+The case of two endpoints at the photon radius cannot give
+five directions. Write $\ell=|J_{\rm ang}|/E$ and
+$\ell_S=R_S/\sqrt{F(R_S)}$. The geodesic integrals give
+\[
+ T-\ell\Omega=\int
+       \sqrt{1-\ell^2 F/R^2}\,\frac{|\dd r|}{F},\qquad
+                 \frac{\dd T}{\dd\Omega}=\ell\le\ell_S .
+\]
+Indeed differentiating the integral over all radial legs in
+$\ell$ gives $-\Omega$. At a simple turning point the integrand
+vanishes and its derivative is integrable. This proves the
+second formula on each open branch. The bound across tangency
+follows by continuity.
+
+Take a continuous lift $\phi_S$ of the source azimuth and put
+$\psi_i=\phi_O-\phi_S(t_O-T_i)$ at the observation time $t_O$.
+The speed assumption with general bound $V<1$ gives
+\[
+ |\psi_i-\psi_j|\le V|T_i-T_j|/\ell_S
+                \le V|\Omega_i-\Omega_j|,\qquad
+ \Omega_i=2\pi n_i+\sigma_i\psi_i,\qquad \sigma_i=\pm1 .
+\]
+For distinct rays of the same sign, increasing $\Omega_i$
+therefore forces increasing $n_i$. The advance increment is
+at least $2\pi$ times the integer increment divided by $1+V$.
+For opposite signs,
+$|(\Omega_i+\Omega_j)-2\pi(n_i+n_j)|\le V|\Omega_i-\Omega_j|
+ <\Omega_i+\Omega_j$.
+Hence $n_i+n_j\ge1$ and
+$\Omega_i+\Omega_j\ge2\pi(n_i+n_j)/(1+V)$.
+In particular, with $V\le1/10$ we can replace each full-turn
+lower bound by
+\[
+                  A=20\pi/11>5.71 .
+\]
+If a pair of opposite signs uses a later member of one group,
+its advance sum is at least $2A$.
+
+\subsection{Rechecking the exclusion constants}
+
+We give the changes to Sections~\ref{sec:dpure}--\ref{sec:dsense}.
+First, the proof of \eqref{eq:d56} shows, for $w=(t-p)/(1-p)$,
+\[
+ J(t,p)<P(w)=\frac{5\pi}{6\sqrt{2w}}
+                  \arsh\sqrt{\frac{w}{1-w}} .
+\]
+This bound is increasing by the integral comparison using
+$1-\cos\theta\ge4\theta^2/\pi^2$. Since $P(0.76)<A/2$,
+the hypothesis $J(t,p)\ge A/2$ implies $w>0.76>9/16$,
+sufficient for \eqref{eq:dreturn}. Also
+$2a_*\mathsf K(0.99)<A$ by the first inequality in
+\eqref{eq:dkbound}. Thus $w_2>0.99$ for direct rays and
+$p>0.99$ whenever there are two direct rays of one sign.
+The pure four-ray proof gives $H<\exp(-A/(2a_*))<0.04$.
+
+For mixed branches of one sign use a deficit cutoff of $5.4$
+and $t_0=1+75(1-p)$ in Lemma~\ref{lem:dfar}.
+The two logarithms are bounded by $0.77$ and $2.38$ respectively
+since $\lambda_1/(1-p^2)<104$. Thus $\Delta(t_0)<5.4$ and
+\[
+             B_1\le\sqrt{\frac{1+75(1-p)/(1+p)}{76}}<0.135 .
+\]
+If exactly one of two direct rays is separated, the first
+returning excess exceeds $A-5.4>0.31$. In \eqref{eq:dtriple}
+now $z_1>0.09$, $x_2-x_1>1.70$ and
+$\cosh(1.70)+0.09\sinh(1.70)>3$. Hence the bound becomes
+$1/(9(1-B_1))<0.14$. The case of two separated rays uses
+$B_1$ alone. For straddling endpoints use
+$\exp(-2A\sqrt2/7.2)<0.14$.
+
+For mixed signs at outer endpoints, three returning rays of the
+same sign give $H<1-0.76$. For three direct rays the increment
+of $\arth w$ exceeds $A/(\pi a_*)>2$ as required.
+In the four-to-one case with two direct and two returning
+rays of the majority sign, only the nearer observer estimate
+needs refinement. Here $Y(1)<0.071$. Retain the actual
+distance $|D_{\rm sky}|$ of the separated direct point.
+Using $|P|\ge1$ for the opposite point as in
+Section~\ref{sec:dsense} gives
+\[
+     H\le \frac{Y(1)}{|D_{\rm sky}|}
+             \frac{1+|D_{\rm sky}|}{1-Y(1)}
+       \le\frac{B_1+Y(1)}{1-Y(1)}<\tfrac14.
+\]
+For three to two with two direct rays in the majority, use
+$1/f(0.99)^2<4/3$ in \eqref{eq:dopair}.
+
+For a majority of one direct and two returning rays the first
+returning frequency has $t>0.76$ and $\OmR(t)>A$. If
+$X(t)/X(1)\ge4/3$, then $t\le0.96$ and
+$\sqrt{t^2-v^2}\le s(t)=(24-25t)/7$ as before. Set
+\[
+  V_0(t)=\sqrt{t^2-s(t)^2},\qquad
+  J_0(t)=\frac53\sqrt{\frac2{t+V_0(t)}}\,
+     \arsh\frac{s(t)}{\sqrt{(t+V_0(t))(1-t)}}.
+\]
+The bound for $J(t,v)$ in Section~\ref{sec:dpure} gives
+$J(t,v)\le J_0(t)$ since $v\ge V_0(t)$. The function $J_0$
+decreases because $s(t)^2/(1-t)$ decreases. Bound
+$\Phi(t)+J(t,v)$ on each interval $[l,h]$ by $P(h)+J_0(l)$.
+For successive endpoints $0.76,0.79,0.86,0.96$ the respective
+upper bounds are below $5.67,5.34,5.60$, all less than $A$.
+This contradiction gives the same $4/3$ comparison.
+
+Finally, for straddling endpoints with three rays of one sense
+and two of the other use $\exp(-20/11)<1/4$ from the advance
+sum. For a four-to-one split use the first, third and fourth
+majority rays. In \eqref{eq:dati} their first increment in
+$\arth w$ is at least $20/11$. If $A_1\ge0.4$, the middle
+expression in \eqref{eq:dati} is at most
+$(1+\exp(0.4))/(1+\exp(0.4+20/11))<1/4$.
+Otherwise retain the factor $(u+a)/(u+b')$ from
+\eqref{eq:dopposite}. With the common inversion used there
+$u\le f(c)$, $a/f(c)\le w_1<0.4$ and
+$b'/f(c)\ge\tanh(10/11)>0.7$. This improves the upper bound
+to $(14/17)\,2/(1+\exp(20/11))<1/4$.
+This proves Theorem~\ref{thm:dmotion}. The four-direction
+obstruction already holds for a stationary source.
+
+The link between emission events matters. If each ray can
+originate at an unrelated point on an arbitrarily short arc,
+a Schwarzschild lens can realize any finite concyclic list.
+Take unequal outer radii and a small open subinterval of the
+direct branch. A common projective map can put all prescribed
+points in that interval. Their individual source azimuths
+then differ arbitrarily little by continuity of the advance.
+
+\subsection{Exact fits from arbitrarily little motion}
+
+\begin{theorem}[Loss of the finite count under motion]\label{thm:dmotionfit}
+Fix $M,Z$, both areal radii strictly greater than $\zph$,
+an initial azimuth and any positive bounds on total azimuthal
+variation and local speed. At $b=1$ every finite concyclic
+list of distinct directions has an exact fit by returning rays of
+one sense, with a smooth source trajectory satisfying those bounds.
+The motion can be monotone in azimuth. The assertion also holds
+for $b<1$ sufficiently close to one, with the required proximity
+depending on the data and bounds. At $b=1$ even a fixed source
+at the given azimuth gives a dense set of fits.
+\end{theorem}
+
+\begin{proof}
+The case $b=1$ is a strict traversable throat.
+Tsukamoto~\cite{5} obtained the nonlogarithmic divergence at
+this value in the uncharged case. See also the general
+degeneracy law of Lobo et al.~\cite{14}. For the present
+finite endpoints we need the existence of a finite constant
+after the leading term. With $\delta=1-t$ and fixed $p<1$,
+\eqref{eq:dgscale} gives
+\[
+ J(t,p)=K_0\delta^{-1/4}+C(p)+o(1),
+ \qquad K_0>0 .
+\]
+Indeed set $y=1-u$ and subtract a positive constant times
+$y^{-3/4}/\sqrt{y-\delta}$ from the integrand on
+$[\delta,1-p]$. By the expansion and $t+u=2-\delta-y$ the
+remainder is bounded by a constant times
+$y^{-1/4}/\sqrt{y-\delta}$. After translating $y$ by $\delta$
+there is an integrable majorant independent of $\delta$.
+For the subtracted term, extension to infinity gives an exact
+multiple of $\delta^{-1/4}$ and the tail has a finite limit.
+
+Send all prescribed directions to distinct positive coordinates
+$x_i$ by one projective transformation. For an integer $n$
+tending to infinity and a common shift $\rho>0$, impose
+\[
+ Y_i=Y(1)-Y'(1)n^{-4}(x_i+\rho).
+\]
+This is a second projective transformation. The sky map
+\eqref{eq:dy} is regular with $Y'(1)>0$ at these fixed outer
+endpoints. Thus $1-t_i=n^{-4}(x_i+\rho)+O(n^{-8})$ and
+\[
+       \Omega_i= n\,2K_0 (x_i+\rho)^{-1/4}+C+o(1),
+            \qquad C=C(u_S)+C(u_O).
+\]
+All differences in advance grow in magnitude linearly in $n$.
+So do the travel time differences since $\ell$ tends to the
+positive critical value and $\dd T/\dd\Omega=\ell$.
+
+Choose $\rho$ so that $1$ and all the numbers
+$K_0(x_i+\rho)^{-1/4}/\pi$ are linearly independent over
+the rationals. Each nontrivial integer relation defines a
+nonzero analytic function of $\rho$. Indeed if an identity
+held, approaching $-\min x_i$ from above would force its
+first coefficient to vanish. Repeat by analytic continuation
+for the remaining terms. Excluding countably many discrete
+zero sets suffices. The vectors of angles $\Omega_i$ modulo
+$2\pi$ are then dense on the full torus, visiting every open
+box infinitely often. To see this, every nonconstant integer
+Fourier mode has vanishing Ces\`aro average by the geometric
+series and the $o(1)$ error. Trigonometric polynomial
+approximation gives the same average as uniform measure for
+all continuous functions.
+
+Choose an arbitrarily short azimuthal interval just beyond
+the prescribed initial azimuth. Use disjoint smaller intervals
+in the order of emission, which is fixed for large $n$.
+For arbitrarily large $n$, the required source azimuths
+$\phi_O-\Omega_i$ modulo $2\pi$ lie in these respective
+intervals. Interpolate at the emission times $t_O-T_i$
+by a smooth increasing step on each gap with all derivatives
+zero at its ends. Start from the initial azimuth sufficiently
+early and hold the last position thereafter. Total variation
+is bounded by the chosen interval length including the initial
+point. The largest angular rate tends to zero because the
+gaps grow, so the local speed bound holds. All prescribed
+directions are matched exactly. For fixed such $n$ the
+strict intervals and speed margins persist under sufficiently
+small changes of $b$, with the source interpolation adjusted.
+
+For a stationary source instead, vary each $x_i$ separately
+in an arbitrarily small fixed interval about its target.
+The advances at the ends of that interval differ by a quantity
+growing linearly in $n$. For all large $n$ each interval
+therefore contains the desired fixed phase modulo a full turn.
+Undo the common projective maps to obtain density.
+\end{proof}
+
+The fixed-source measure-zero conclusion of
+Theorem~\ref{thm:deight} thus depends on an exact restriction
+on the emitter. The motion allowed here is freely chosen
+and may require acceleration. The construction assumes
+unbounded winding orders, source lifetime and observer boosts.
+It gives no finite exposure, brightness or resolution guarantee.
+
+\section{Finite examples and reproducible checks}\label{sec:dcheck}
+
+\subsection{A test with bounded errors}
+
+Suppose the measured half-angle sines $\widehat d_{ij}$
+satisfy $|\widehat d_{ij}/d_{ij}-1|\le\eta<1$. No independence
+assumption is needed. Form $\widehat{\spht}$ by exactly the
+same rule even if the measured directions do not lie perfectly
+on a circle. With $q_\eta=(1-\eta)/(1+\eta)$ the ratio of
+any two products changes by a factor between $q_\eta^2$ and
+$q_\eta^{-2}$. Thus
+\[
+     q_\eta^2\widehat{\spht}\le\spht
+                         \le q_\eta^{-2}\widehat{\spht}.
+\]
+For a common rotation sense, $q_\eta^2\widehat{\spht}\ge0.09$ excludes
+every horizon and null minimum sphere. If a true throat has
+$\spht q_\eta^4>0.09$ this test succeeds for every perturbation
+within the allowance. The same statements hold with cutoff
+$0.25$ when both senses are allowed. A positional error of at most $\Delta$
+radians for each direction changes each $d_{ij}$ by at most
+$\Delta$ by the spherical triangle inequality. Detectability
+in a particular frame therefore depends on the smallest
+half-angle sine.
+
+The true sky circle supplies extra information even when
+measurement error displaces the points from it.
+
+\begin{corollary}[A stronger test for concyclic rays]\label{cor:dcircle}
+For each quartet let $P_1\le P_2\le P_3$ be its three true
+products, and let $\widehat P_1\le\widehat P_2\le\widehat P_3$
+be the measured products, sorted independently. Put
+\[
+ L_\eta=\min_{|I|=4}\max\left\{
+   q_\eta^2\frac{\widehat P_1}{\widehat P_3},
+   \frac{q_\eta^2\widehat P_1}{q_\eta^2\widehat P_1+\widehat P_2}
+                                  \right\}.
+\]
+If the true directions are concyclic and the individual
+$d_{ij}$ have the relative error bound above, then
+\[
+  \frac{q_\eta^4\spht}{q_\eta^4\spht+1-\spht}
+          \ \le\ L_\eta\ \le\ \spht.
+\]
+Thus $L_\eta$ computed from the measurements can be compared
+directly with the applicable cutoff. The left-hand side gives
+a guarantee from true data for \emph{every} allowed perturbation.
+\end{corollary}
+
+\begin{proof}
+For concyclic points $P_3=P_1+P_2$ by \eqref{eq:dcr}.
+The inequalities $(1-\eta)^2P_j\le\widehat P_j\le(1+\eta)^2P_j$
+survive sorting because each order statistic is nondecreasing in
+each input. In particular, writing $s=P_1/P_2$, we have
+\[
+   q_\eta^4s\le q_\eta^2\widehat P_1/\widehat P_2\le s .
+\]
+Apply the increasing function $x\mapsto x/(1+x)$ and use
+$H(I)=s/(1+s)$. This gives both bounds for the second expression
+inside the maximum, quartet by quartet. The first expression is
+also bounded above by $H(I)$ by the original error estimate.
+The minimum preserves the bounds.
+\end{proof}
+
+\begin{theorem}[Sharp worst-case guarantee on a circle]\label{thm:dminimax}
+Let $0<h\le(3-\sqrt5)/2$ and put
+$F_\eta(h)=q_\eta^4h/(1-h+q_\eta^4h)$.
+If $F_\eta(h)>h^2$, the worst-case lower guarantee
+$F_\eta(h)$ in Corollary~\ref{cor:dcircle} is optimal at
+$\spht=h$, even for concyclic measurements. One measured set
+is consistent with true sets of values $h$ and $F_\eta(h)$.
+
+For $h>1/4$, a test sound for every concyclic true set can
+certify $\spht>1/4$ for every measurement arising from
+$\spht\ge h$ exactly when
+\[
+ \eta<\eta_*(h)=\frac{1-\gamma}{1+\gamma},
+ \qquad \gamma=\left(\frac{1-h}{3h}\right)^{1/4}.
+\]
+For certification of $\spht\ge1/4$ the endpoint is included.
+This optimality concerns the statistic alone. A value below
+the cutoff need not admit a horizon fit.
+\end{theorem}
+
+\begin{proof}
+Take five points of azimuths $-b,-a,0,a,b$ on a circle of
+Euclidean radius $R\le1$ on the unit sky. Fix
+$\lambda=(1-h)/(1+h)$ and take $0<a<b\le\pi/2$ with
+$\sin a=\lambda\sin b$. The ten half-chords have values
+\[
+ S=R\sin((b-a)/2),\quad D=R\sin b,\quad \lambda D,\quad
+ P=R\sin((b+a)/2),\quad R\sin(a/2),\quad R\sin(b/2).
+\]
+Write $r=S/P$. In the projective coordinate $\tan(\phi/2)$
+the five points are $-B,-A,0,A,B$ with $r=(B-A)/(B+A)$.
+By \eqref{eq:dcr}, omitting $0$, either $\pm A$, or either
+$\pm B$ gives respectively $r^2$, $\min(r,1-r)$ and
+$r/(1+r)$ for $H(I)$ when $r^2\le h$. Their minimum is
+$r^2$ since $r^2+r\le1$.
+
+Indeed $P^2=S^2+\lambda D^2$ and
+$S/D=(1-\lambda)/(2\cos((a+b)/2))$. Thus $r^2$ increases
+from the limit $h^2$ to $h$ as $b$ increases to $\pi/2$.
+Each half-chord divided by $D$ is nondecreasing and each
+divided by $S$ is nonincreasing. For the last two half-chords
+the ratios to $D$ are $\lambda/(2\cos(a/2))$ and
+$1/(2\cos(b/2))$. Dividing these by $S/D$ gives decreasing
+ratios since both $a,b$ increase.
+
+Choose three such configurations with
+$r^2/(1-r^2)$ equal to $h/(1-h)$ times $1,q_\eta^2,q_\eta^4$.
+Scale their $D$ values in proportion to $1,1+\eta,1/q_\eta$,
+small enough that all radii are at most one. Since
+$r^2/(1-r^2)=S^2/(\lambda D^2)$, their $S$ values are in
+proportion to $1,1-\eta,q_\eta$. By the two monotonicities,
+every middle half-chord divided by its counterpart in either
+extreme lies in $[1-\eta,1+\eta]$. Hence any valid lower
+bound on the middle measurements is at most $F_\eta(h)$.
+
+Solving $F_\eta(h)>1/4$ gives the stated strict cutoff.
+At equality $F_\eta(h)=1/4>h^2$, so the construction applies
+there and for slightly larger errors. Larger error allowances
+contain these same ambiguous measurements. Sufficiency in
+both cases follows from the corollary and monotonicity in $h$.
+\end{proof}
+
+\begin{example}[Three finite uncharged lenses]\label{ex:dtable}
+Set $Z=0$ and $b=999/1000$ in \eqref{eq:dmetric}, so
+$\sqrt B=3M\sqrt{999/1000}>2M$.
+Use equal finite radii $R_e=3M/(1-e)$ for the static observer
+and source at distinct positions. Take returning trajectories
+of total advances $2\pi(n+d)$ as indicated. For each row the
+last two lower bounds on the true data are strict and the
+test for one rotation sense succeeds at the stated relative allowance.
+\[
+ \begin{array}{ccrccc}
+ \toprule
+  e &d&n\ \text{in order}&\spht\text{ exceeds}
+               &\min d_{ij}\text{ exceeds}&\eta\\
+ \midrule
+  0.001&0.25&(0,1,2,3,4)&0.102&9\cdot10^{-5}&1\%\\
+  0.01 &0.9 &(1,6,7,8,12)&0.379&5\cdot10^{-5}&15\%\\
+  0.95 &0.9 &(0,8,9,10,14)&0.355&2\cdot10^{-7}&15\%\\
+ \bottomrule
+ \end{array}
+\]
+\end{example}
+
+The first row uses the first five orders for its phase. The
+second is close to the largest possible $\spht$ on a circle.
+The third has both endpoints at $60M$ and requires much smaller
+absolute errors. With both senses allowed, rows two and three
+still pass the original test at $5\%$ and $4\%$ relative error,
+respectively. Corollary~\ref{cor:dcircle} raises the respective
+guarantees to $7\%$ and $6\%$, giving $L_\eta>0.258$ and
+$L_\eta>0.253$. More precisely,
+$0.07545<\eta_*(0.379)<0.07546$ by direct fourth-power comparisons
+in \texttt{code/directions\_optimal.py}. Thus $7.54\%$ is safe for
+row two using its stated lower bound alone. The exact limit for
+that particular sky may be higher. We have no flux calculation
+for these examples.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/directions.pdf}
+\figtext{1}{The five points of each example after a common
+projective transformation sending the first, third and fifth to
+fixed positions on each row. Labels under the points identify the full-turn
+indices. The right panel shows rigorous lower bounds on $\spht$.
+Dashed lines mark the $0.09$ and $0.25$ cutoffs.
+The transformed spacing only compares shapes.}
+\end{figure}
+
+For five distinct concyclic points the largest possible value
+of $\spht$ is $(3-\sqrt5)/2=0.381966\ldots$. For five cyclically ordered
+points let $C_i$ be the cross ratio \eqref{eq:dcr} of the four
+successive points starting at $i$, using indices modulo five.
+Put $T_i=1-C_i$.
+Then $1-T_i=T_{i-1}T_{i+1}$ since
+\[
+ T_i=\frac{d_{i,i+3}d_{i+1,i+2}}{d_{i,i+2}d_{i+1,i+3}}
+\]
+and cancellation gives $T_{i-1}T_{i+1}=C_i$. If every
+$H(I)$ exceeded $(3-\sqrt5)/2$, then every $T_i$ would be
+below $(\sqrt5-1)/2$, contradicting that identity. A regular
+pentagon gives equality. Theorem~\ref{thm:deight} gives an
+exact throat fit even for this maximal value. Concyclicity
+is essential. For both poles and an equilateral triangle on the
+equator the minimum over the five quartets is $1/\sqrt3$,
+as one sees using half-chords $1,1/\sqrt2,\sqrt3/2$.
+
+\subsection{Certifying the examples}
+
+In the uncharged case let $q=1-3M/R_{\rm turn}$.
+The source and observer cutoffs are $p=(1-e)\sqrt{1+2e}$ and
+$t=(1-q)\sqrt{1+2q}$ is the normalized turning frequency for
+$0<q<e$. Set
+\[
+     L_e^2=\frac{e-q}{1-q},\quad y=1-L_e^2v^2,\quad
+     G_e=1-b(1-q)^2 y^2,\qquad
+     H_e=3(1+y)-2(1-q)(1+y+y^2).
+\]
+Using the radial integration variable $z=(1-q)y$ gives the
+single leg
+\[
+              J(t,p)=2\sqrt3 L_e\int_0^1
+                              \frac{\dd v}{\sqrt{G_e H_e}}.
+\]
+It decreases strictly in $q$ and is to equal $\pi(n+d)$.
+The script \texttt{code/directions\_witness.py} supplies two
+rational trial values for each of the fifteen roots, with
+common denominator $10^{11}$. On each equal panel in $v$ use
+the endpoints to bound $G_e$. As a function of $y$, $H_e$ is
+concave. Its lower bound is the smaller endpoint value and its
+upper bound is the larger plus $(1-q)(\Delta y)^2/2$ by
+linear interpolation. The panel counts are $2^{15},2^{16},2^{17}$
+in table order. The script rounds square roots outwards with
+denominator $10^{24}$ using integer square roots.
+Each pair of angle bounds strictly brackets its target.
+Enclose the projected $Y$ using
+$Y=\sqrt{(1-p/t)/(1+p/t)}$ and monotonicity.
+Take the lower endpoints of the two numerator gaps in each
+of $C,1-C$ and the upper endpoints of the denominator gaps.
+The minimum sine bound follows from consecutive $Y$ gaps
+divided by an upper bound on $1+Y_{i+1}^2$.
+
+\subsection{A moving emitter on a circular geodesic}
+
+For the same uncharged throat let both radii be $102M$,
+so $e=33/34$. Take a circular geodesic source
+counter-rotating relative to the selected rays. Its coordinate
+angular speed in magnitude is
+$\omega=\sqrt{M/R_S^3}$ by the radial geodesic equation
+$2R_S \omega^2=F'(R_S)$. Hence its local speed
+$\omega R_S/\sqrt{F(R_S)}$ equals $1/10$. Choose the
+observer minus source azimuth at coordinate time $t_O$ to be
+$2\pi d$ modulo a full turn, with $d=0.9$. Then
+\[
+    \OmR+\omega T=2\pi(n+d),\qquad n=0,8,9,10,14.
+\]
+For each leg the angle integrand used above is multiplied by
+\[
+   1+\frac{t}{34^{3/2}u^2},\qquad
+     z=(1-q)y,\qquad u^2=z^2(3-2z).
+\]
+Indeed the coordinate time per unit advance equals
+$R^2/(F\ell)=3\sqrt3 M t/u^2$. Travel time and advance increase
+together, so the modified integral is still strictly decreasing
+in $q$. Bound its multiplier between the panel endpoints by
+monotonicity, rounding outwards as before. With $2^{17}$
+panels the same script gives
+\[
+              \spht>0.354,\qquad \min d_{ij}>10^{-7}.
+\]
+Thus the moving-source test with unknown senses succeeds for
+every perturbation of relative size $4\%$ in the half-angle sines.
+Corollary~\ref{cor:dcircle} gives $L_\eta>0.253$ even at $6\%$.
+For known common sense the $0.14$ test succeeds at $10\%$.
+This synthetic example uses a geodesic track, independent of the
+freely chosen interpolation of Theorem~\ref{thm:dmotionfit}.
+
+\subsection{An arbitrarily distant observer}
+
+Keep that emitter and move the static observer to any finite
+$R_O\ge102M$. Define the same source phase at $t_O-T_{\rm rad}$
+where $T_{\rm rad}$ is the radial outward travel time from
+$102M$ to the observer. This amounts to choosing the observation
+time for each radius. The lens equation now uses
+$\OmR+\omega(T-T_{\rm rad})$. With $v=u_O$ the following
+bounds hold uniformly,
+\[
+ \spht>0.335,\qquad
+ 5.39\cdot10^{-6}v < \min_{i<j}\delta_{ij}
+                               <5.60\cdot10^{-6}v .
+\]
+The angles here are in radians and $v$ is the sine of the
+critical sky angle. Relative errors of $3\%$ in every half-angle
+sine still allow the test with unknown senses. For example,
+an angular error of $8\cdot10^{-8}v$ per position suffices.
+Corollary~\ref{cor:dcircle} gives $L_\eta>0.252$ at $5\%$,
+allowing $1.3\cdot10^{-7}v$ per position since
+$\min d_{ij}>5.39\cdot10^{-6}v/2$ as shown below.
+This small absolute tolerance is a practical limitation.
+
+To verify the bounds, append the radial interval from $102M$
+to $R_O$ to the outgoing leg. Per unit angular advance the
+extra time above the radial baseline is
+$\ell/(1+\sqrt{1-u^2/t^2})\le\ell$ by subtraction. For
+$t\ge0.84$ the entire additional phase lies between zero and
+\[
+ \left(1+\frac{1}{34^{3/2}\cdot0.84}\right)
+ \frac{\sqrt3/34}{\sqrt{1-1/34^2}\sqrt{0.84^2-u_S^2}}<0.065
+\]
+by \eqref{eq:dang}. Retain the previous lower brackets in $q$.
+The script verifies upper brackets
+$0.348,\allowbreak 0.004141,\allowbreak 0.003313,\allowbreak 0.002700,\allowbreak 0.001357$ even with
+$0.065$ added to the full advance. These imply $t>0.84$.
+
+For each quadruple, Section~\ref{sec:dpure} bounds $C$ below
+by its limit at $v=0$ and $1-C$ below by its value at $v=u_S$
+for fixed frequencies. At zero the gaps in the cross ratio
+are simply differences of $1/t$ by expansion of \eqref{eq:dy}.
+Enclose the two ratios with the verified frequency brackets.
+For adjacent indices $i,j$ in increasing $t$, write
+$h_{ij}=1/t_i-1/t_j$. Then
+\[
+  2d_{ij}\ge v h_{ij},\qquad
+  v h_{ij}\le\delta_{ij}
+        \le v h_{ij}/\sqrt{1-u_S^2/0.84^2}
+\]
+by subtraction of sines and the derivative of arcsine.
+The same interval calculation bounds the minimum of
+$h_{ij}$ below by $5.39\cdot10^{-6}$. This gives both the
+angular estimates and the lower bound for $\min d_{ij}$.
+
+\subsection{Outer kernel certificate}
+
+The remaining script \texttt{code/directions\_verify.py} checks
+the following finite signs. For \eqref{eq:dpoly}, cancel
+$(1-z)^2$ exactly in $P$ and expand in $(z,\alpha,b)$.
+The polynomial has degrees $(17,8,3)$. Make the substitutions
+\[
+ z=\frac{w}{1+w},\quad
+ A=\frac12+\frac23t,\quad T=1+t,\quad
+ r_h=A/T,\quad b=r_h^2,\quad
+ \alpha=\frac{6A^2-8AT+3T^2}{T(3T-4A)} .
+\]
+Multiply by $(1+w)^{17}\,[T(3T-4A)]^8 T^6$.
+All $18\cdot23=414$ coefficients in $w^i t^j$,
+$0\le i\le17$, $0\le j\le22$, are strictly positive.
+The substitutions cover both intervals, including the
+endpoints by limits. The quadratic expansion in \eqref{eq:dder},
+the rational sign following it and the coefficient
+\eqref{eq:dchargecorr} are also checked symbolically.
+
+For $\qcrit$, bisect the quartic on $[1/2,2/3]$ for 72 steps.
+Use monotonicity of $\alpha(r)$ and $1-r^2$ separately to
+bound $K_*$. Both scripts bound $\pi$ by
+$16\arctan(1/5)-4\arctan(1/239)$ using fourteen terms of the
+alternating series and the first omitted term. For $0<x<4$
+the exponential through degree 40 has tail less than
+$2x^{41}/41!$. The script includes the loose constants used
+in the mixed cases, using
+$\arcsin\sqrt{2/5}<0.7$ and
+$\arcsin(1/\sqrt3)<0.618$ from $\sin x\ge x-x^3/6$.
+For the moving cutoffs the script bounds $\arsh x$ by checking
+$\exp y>x+\sqrt{1+x^2}$ for trial upper bounds $y$.
+No floating-point result is used to accept a proof inequality.
+
+\subsection{A numerical stress test for eight directions}
+
+The numerical conditioning of Theorem~\ref{thm:deight} matters
+to its interpretation. Consider prescribed real coordinates
+\[
+         0.12,\ 0.23,\ 0.38,\ 0.56,\ 0.71,\ 0.86,\ 0.96,\ 1 .
+\]
+At $S=2$, $O=1$ and $\beta=0$, numerical evaluation gives
+$\det M_0\simeq8.87\cdot10^{-7}$, condition number in the
+maximum norm about $1.70\cdot10^7$ and
+$D L_8\,M_0^{-1}U\simeq-0.00036631$. The columns used are
+the displacements $1,r,r^2$ followed by $O,S,\beta$.
+The script \texttt{code/directions\_scale.py} differentiates
+the physical integrals by complex steps, holding the six
+regular differences fixed to first order, and compares the
+last sensitivity to \eqref{eq:dsens}. Let $D_8$ denote the
+derivative in $\alpha$ of the last unscaled difference under
+these constraints. With $O=1+\ei$, $\beta=\ei$, $S=2$,
+$\alpha=0.65$ and $x_8/\ei\to1$, the limiting
+value of $\ei^{1/4}D_8$ predicted by the leading term is
+about $-8.19721\cdot10^{-5}$. The ratio of the numerical
+estimate to that prediction converges slowly,
+\[
+  \begin{array}{c|rrrrr}
+  \ei&10^{-2}&10^{-4}&10^{-8}&10^{-12}&10^{-16}\\
+  \midrule
+  \text{ratio}&-0.05860&0.54162&0.99439&0.999944&0.99999944 .
+  \end{array}
+\]
+The sign at the first scale even differs from the limiting sign.
+
+For a separate inverse experiment
+\texttt{code/directions\_eight.py} takes $\ei=10^{-28}$.
+It evaluates $I_p$ by incomplete beta functions, expands
+$(1+\beta/\sqrt y)^{-1/2}$ through degree three for the
+regular rays and degree six for the last, and includes the
+explicit charge correction. After rounding the six regular
+differences, the final integer among these six is adjusted
+to bring $x_8$ close to $\ei$. Fixed-derivative iterations
+and a scalar secant solve give
+$\alpha\simeq0.6492250770$,
+$\beta\simeq9.6560\cdot10^{-25}$ and $x_8/\ei\simeq0.76410$.
+We then integrate the unexpanded angular kernel using
+$y=x\cosh^2 s$ and Gauss--Legendre quadrature at 105 decimal
+digits. The maximum absolute residual among all seven angular
+differences, in radians, falls from approximately
+$2.2\cdot10^{-8}$ at 160 nodes per leg to $4.8\cdot10^{-30}$
+at 240 nodes and $8.5\cdot10^{-36}$ at 320 nodes.
+
+These are floating-point diagnostics, separate from the
+integer certificates and the existence proof. This particular
+fit requires about $1.79\cdot10^{35}$ extra full turns for
+the last ray. The count theorem concerns mathematical
+realizability with unlimited missing orders. Neither this
+fit nor the proof implies that a realistic source will
+produce resolvable images at such orders.
+
+\section{Discussion}
+The exclusion test applies to rays from one point emitter
+arriving at a common observer event in the specified metric
+family. It depends on the one-sided propagation, the exterior
+endpoint condition for horizon candidates and a common orbital
+plane. Exterior directions alone do not determine an arbitrary
+interior topology. Even a valid fit with a traversable throat
+does not show that a signal crossed it.
+
+The five-image count concerns the information in a set of
+directions. A prior on winding orders, endpoint radii or the
+observer velocity changes the inference problem. The unrestricted
+orders in the converse theorems can produce extreme delays and
+small fluxes. Appendix~\ref{app:resolution} bounds the required
+angular resolution in a static frame and illustrates the
+separate role of contrast. Finite source size, disk emission,
+radial motion and departures from spherical symmetry require
+additional modeling.
+
+\subsection{Data and code}
+All examples are synthetic. Paths beginning with
+\texttt{code/} are relative to the accompanying
+\texttt{proofs/} directory. The integer and rational checks
+verify finite inequalities. The floating-point calculations
+illustrate conditioning and relative flux. Neither substitutes
+for the analytic arguments about branch coverage and simultaneous
+fits.
+
+\notestatus
+
+\appendix
+\section{Resolution and brightness for a distant static observer}\label{app:resolution}
+
+The statistic $\spht$ is invariant under observer motion, while
+the smallest separation depends on the frame. Here we restrict
+the observer to be static. Use the metric \eqref{eq:dmetric}
+and the exterior source region of Section~\ref{sec:dirsetup}.
+Both strict throats and horizon candidates are allowed.
+
+\subsection{The critical scale}
+In the notation of Section~\ref{sec:dangular}, abbreviate
+$F_0(z)$ by $F(z)$ and put $c=\min(1,1/\sqrt b)$, taking
+$1/\sqrt b=+\infty$ if $b=0$. Thus
+\[
+ \xi=M/\zph,\quad \alpha=2-3\xi\in[1/2,1],\quad
+ F(z)=1-2\xi z+(1-\alpha)z^2/2,\qquad
+ u(z)=z\sqrt{F(z)/F(1)} .
+\]
+Here $c$ locates the maximum of $F/R^2$ seen from infinity.
+For $b>1$ the critical orbit is at the throat and $\zph$ is
+only a formal radius. Normalize impact $\ell=|J_{\rm ang}|/E$
+by $\ell_c=\zph/[c\sqrt{F(c)}]$ and set $\rho=\ell/\ell_c$.
+At a static observer with $0<z_O<c$ put
+\[
+ v=u(z_O)/u(c)=\sin\theta_c,\qquad
+ \sin\theta=v\rho,\qquad G_{\rm sky}=\min_{i<j}\delta_{ij}/v,
+\]
+where $\theta$ is angular distance from the inward radial
+direction, $\theta_c$ is the critical angle and separations
+are in radians. Neither the center nor $v$ is needed for the
+exclusion test itself.
+
+Five distinct nonradial rays in one orbital plane reach one
+event from a point source at fixed $r_S>0$. The source is static
+or stays in the plane with speed at most $0.1$ relative to the
+local static frame between emissions. Both signs and missing
+orders are allowed. All paths stay on one side.
+
+\begin{theorem}[Resolution bound]\label{thm:resolution}
+If $\spht>1/4$ and $v\le0.05$, at least four rays have
+the same angular momentum sign. The closest selected pair has
+$G_{\rm sky}<0.020$ for a static emitter and
+$G_{\rm sky}<0.028$ with the bounded motion above.
+For five rays of one sign, $G_{\rm sky}<0.012$ in either case.
+\end{theorem}
+
+\subsection{Three benchmarks}
+The examples below have a static point emitter and use both signs.
+The first two numerical columns give rigorous lower bounds throughout $0<v\le10^{-5}$.
+The last is a numerical estimate for a steady isotropic source as $v\to0$.
+
+\begin{center}
+\par\noindent\begin{minipage}{\linewidth}\captionof{table}{Angular separation and brightness for the benchmark configurations}\label{tab:bench}\centering\fontsize{9bp}{11.5bp}\selectfont
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Case & Distinguishing feature & $\spht$ & $10^6G_{\rm sky}$ & Faintest / brightest \\
+\midrule
+A & Largest selected gap here & $>.290$ & $>4180$ & $0.0244\%$ \\
+C & Consecutive positive orders & $>.282$ & $>1020$ & $1.31\%$ \\
+E & Zero charge & $>.322$ & $>835$ & $0.172\%$ \\
+\bottomrule
+\end{tabular}\end{minipage}\par
+\end{center}
+
+The lower bound on $G_{\rm sky}$ in A exceeds the upper bound
+in the orbiting-source example of Section~\ref{sec:dcheck} by
+a factor of more than 740. This changes the geometry, emitter
+and orders. In C the faintest selected ray is brighter relative
+to the strongest, and all higher positive orders fit inside one
+admissible interval. We make no optimality or instrument
+sensitivity claim.
+
+\subsection{Angular bands}
+All paths stay on one side. The positive unwrapped advance $\Omega$ increases
+with $\rho$ on the direct family and with turning inverse radius on the
+returning family. The branches join at endpoint tangency if both are present.
+
+The travel-time derivative $\dd T/\dd\Omega=\ell$ and its
+upper bound $R_S/\sqrt{F(z_S)}$ from Section~\ref{sec:dmotion}
+apply on these branches as well. Distinct directions of a given
+sign correspond to distinct advances, so successive advances
+of that sign differ by at least $A=2\pi$ for a static source
+or $A=20\pi/11$ with the specified bounded motion.
+
+\begin{center}
+\par\noindent\begin{minipage}{\linewidth}\captionof{table}{Impact bounds by source location and angular advance}\label{tab:bands}\centering\fontsize{9bp}{11.5bp}\selectfont
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Advance at least & Outer source $z_S\le c$ & Inner source $1\le z_S$, $b<1$\\
+\midrule
+$A$ & $.930<\rho<1.235$ & $.755<\rho<1$\\
+$2A$, static & $.994<\rho<1.0199$ & $.990<\rho<1$\\
+$2A$, bounded motion & $.992<\rho<1.027$ & $.980<\rho<1$\\
+$3A$ & $.997<\rho<1.008$ & $.997<\rho<1$\\
+\bottomrule
+\end{tabular}\end{minipage}\par
+\end{center}
+
+These sufficient bands follow from the integral bounds derived below.
+All rays satisfying the first row arrive outward for $v\le.05$.
+
+\subsection{Uniform bounds for the exact lens integral}
+The null first integrals give the positive angular element
+\[
+ \dd\Omega=\frac{\rho\,|\dd z|}
+ {c\sqrt{F(c)}\sqrt{1-bz^2}\sqrt{1-\rho^2u(z)^2/u(c)^2}} .
+\]
+For $0\le y\le1$ one has
+$y\le u(cy)/u(c)\le y(2-y)$. Indeed $F$ decreases and
+$-zF'(z)/F(z)$ increases on $[0,1]$ by factoring $F$ as
+$(1-R_+z/\zph)(1-R_-z/\zph)$, $R_\pm=M\pm\sqrt{M^2-Q^2}$.
+Thus the ratio increases with $c$. It decreases with $\alpha$ since
+$\partial_\alpha\log F(z)=z(4-3z)/(6F(z))$ increases up to $z=1$.
+The mixed derivative $\partial_z\partial_\alpha\log F(z)$ is
+$(1-z)(2-z)/(3F(z)^2)$. The upper comparison uses $c=1$,
+$\alpha=1/2$.
+
+\subsection{Below the critical impact}
+A ray with $\rho<1$ reaching the observer has no intervening turn.
+For an outer source extend the path to $0\le z\le c$,
+put $z=c\sin t$ and use $bc^2\le1$, $F(c)\ge 1/4$. Then
+\[
+ \Omega\le J(1,\rho),\qquad
+ J(p,\rho)=2p\rho\int_0^{\pi/2}
+ \frac{\dd t}{\sqrt{1-\rho^2 [p\sin t(2-p\sin t)]^2}} .
+\]
+Here $J$ denotes the displayed comparison integral throughout
+this appendix. An inner source requires $\rho<1$. Extend the path
+to $p=\min(\zph/R_+,1/\sqrt b)\in[1,2]$ and use $z=p\sin t$.
+Now $\Omega\le J(p,\rho)$ because
+$u(z)^2\le z^2(2-z)^2$ on this interval. In fact
+$\partial_\alpha\log F(z)$ decreases on $(1,p)$, so
+$F(z)/F(1)$ is again largest at $\alpha=1/2$. Both comparisons increase
+with $\rho$.
+
+The branch description follows from
+$(z^2F)'=2z(1-z)[1-(1-\alpha)z]$. The second zero, when present,
+lies at or beyond the outer horizon in inverse radius.
+An inner source must cross or leave $z=1$ and cannot do so in finite time
+at critical impact. An initially inward ray below critical impact
+cannot turn on this side.
+
+\subsection{Above the critical impact}
+For $\rho>1$ let $z_t=ck$ solve $\rho^2 k^2 F(ck)=F(c)$, $0<k<1$.
+Each leg from infinity to its turn, with $y=z/z_t=\sin t$, has advance
+\[
+ \Phi=\int_0^{\pi/2}\frac{\dd t}{\sqrt{(1-bz_t^2 y^2)P_\alpha(z_t,y)}},
+ \qquad
+ P_\alpha(z,y)=1-2\xi z\frac{1+y+y^2}{1+y}
+                  +\frac{1-\alpha}{2}z^2(1+y^2).
+\]
+Here $P_\alpha=[F(z)-y^2F(zy)]/(1-y^2)$ with the continuous
+value at $y=1$. On the outer unit square it is nonincreasing
+in $z,y$ and nondecreasing in $\alpha$. To check the $z$
+derivative use $2(1+y+y^2)/(1+y)\ge1+y^2$ and
+$\xi\ge1-\alpha$. For the $y$ derivative use
+$(2+y)/(1+y)^2\ge3/4$. For the charge derivative use
+\[
+ 4(1+y+y^2)-3(1+y)(1+y^2)=(1-y)(3y^2+2y+1)\ge0.
+\]
+A finite leg starts at $t=\arcsin(z_{\rm end}/z_t)$, proving strict
+increase with $z_t$ for returning rays. The direct monotonicity follows
+from the angular element. Any path has $\Omega\le2\Phi$.
+Replacing $bz_t^2$ by $k^2$ gives an upper bound. Both $k$ and $z_t$
+decrease with $\rho$ and increase with $\alpha$. As $c$ increases,
+$k$ decreases and $z_t$ increases, by the ratio comparison and
+$u(z_t)=u(c)/\rho$.
+
+\subsection{From bands to an unavoidable close pair}
+\lead{Finite proof of the bands.}The script \texttt{code/resolution\_bounds.py}
+uses rational outward bounds. In the order of Table~\ref{tab:bands}, the three integrals
+at the candidate cutoffs are bounded above as follows. The last column
+is one leg, so twice its entry must be below the required advance.
+\begin{center}
+\par\noindent\begin{minipage}{\linewidth}\captionof{table}{Integral bounds for the minimum advance}\label{tab:bounds}\centering\fontsize{9bp}{11.5bp}\selectfont
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Minimum advance & $J(1,\rho_{\rm low})$ & $\sup_p J(p,\rho_{\rm low})$ &
+$\sup \Phi(\rho_{\rm high})$ \\
+\midrule
+$A$ & 5.577 & 5.643 & 2.845\\
+$2A$, static & 12.064 & 12.420 & 6.261\\
+$2A$, bounded motion & 11.112 & 11.073 & 5.677\\
+$3A$ & 14.647 & 16.991 & 8.341\\
+\bottomrule
+\end{tabular}\end{minipage}\par
+\end{center}
+Use uniform panels of $s=\tan(t/2)$, $y=2s/(1+s^2)$. For outer paths
+bound the increasing kernel at right endpoints and $2/(1+s^2)$ at left
+endpoints, with 256 panels for $J$ and 192 for $\Phi$.
+For the latter split $\alpha,c$ into $10\times128$ equal cells.
+Use upper $\alpha$ for the turning equation, lower $c$ for $k$, upper $c$
+for $z_t$, and lower $\alpha$ for $P$. At $c=0$ use $k=1/\rho$.
+Round the monotone polynomial root upward by bisection to units of $10^{-11}$.
+For inner paths split $p,s$ into $160\times160$ cells. Use upper $p$ in
+the prefactor, the value of $py$ closest to one in its interval in the
+kernel and $\Delta t\le 2\Delta s/(1+s_Ls_R)$.
+Integer square roots enclose radicals in units of $10^{-18}$.
+
+\lead{Arrival direction.}An inward or tangent arrival requires a direct path from
+farther out. The largest advance is bounded by the full leg tangent at
+$z_O$, where $k=z_O/c\le v$. Here $P\ge1-3\xi z_O\ge.925$,
+so $\Omega\le\pi/(2\sqrt{.925(1-.05^2)})<1.65<A$.
+
+\lead{Sign count.}In a $3+2$ split, the last two of the three by advance
+arrive outward and obey the first band. Their positive stereographic
+coordinates $a<b'$ satisfy
+\[
+ b'/a\le \frac{\rho_{\rm high}}{\rho_{\rm low}}\,
+ \frac{2}{1+\sqrt{1-(.05\rho_{\rm high})^2}}<4/3 .
+\]
+Here the first band means the common enclosure
+$.755<\rho<1$ for an inner source or $.930<\rho<1.235$
+for an outer one. The opposite pair has coordinates $-d<-e<0$.
+Half-angle sines reduce
+to coordinate differences after common factors cancel. Thus
+$\spht\le(b'-a)(d-e)/[(a+d)(b'+e)]<1-a/b'<1/4$.
+
+\lead{Gap.}Among four rays of one sign the third and fourth
+obey rows $2A,3A$. If $\rho_3\ge1$, the fourth remains at or
+above one by branch order. Thus their impact difference is
+less than $.0199$ or $.027$ for static or moving sources,
+respectively. For an outer source with $\rho_3<1$, the same
+rows bound the difference by $.006+.008$ or $.008+.008$.
+For an inner source it is below $.010$ or $.020$. With five
+of one sign the last two both obey row $3A$, giving $.011$.
+Multiplication by $1/\sqrt{1-(.05\cdot1.235)^2}$ bounds
+$G_{\rm sky}$ by the derivative of arcsine and proves
+Theorem~\ref{thm:resolution}.
+
+\subsection{Five disjoint intervals suffice}
+Choose $b=1/c^2>1$, $x=\sqrt B/R_S$ and fixed phase $d$ in turns.
+Use positive advances $2\pi(n+d)$ at $n=0,1,2,m$ and one negative-sense
+ray of advance $2\pi(1-d)$. Both order-zero rays are direct, the others
+return. Charge satisfies $Q^2/M^2=9(1-\alpha)/[2(2-\alpha)^2]$.
+The emitter is externally supported. The table holds for every
+$0<v\le10^{-5}$. The last six numerical columns give lower bounds or
+allowed padding, with gaps and padding in millionths of $v$.
+
+\begin{center}
+\small
+\par\noindent\begin{minipage}{\linewidth}\captionof{table}{Parameters and angular gaps for the selected intervals}\label{tab:intervals}\centering\fontsize{9bp}{11.5bp}\selectfont
+\begin{tabular}{@{}crrrrrrrrrrr@{}}
+\toprule
+& $\alpha$ & $c$ & $x$ & $d$ & $m$ & $\spht$ & $10^6G_{\rm sky}$ &
+$\spht_{\rm tail}$ & Pad & $\spht_{\rm box}$ & $10^6 G_{\rm sky,box}$ \\
+\midrule
+A & .5 & .96 & .85  & .520 & 6 & .290 & 4180 & .290 & 265 & .269 & 4020 \\
+B & .5 & .96 & .90  & .660 & 5 & .319 & 2920 & .319 & 285 & .279 & 2780 \\
+C & .5 & .96 & .95  & .942 & 3 & .282 & 1020 & .282 &  50 & .256 & 980 \\
+D & .6 & .98 & .95  & .966 & 4 & .357 & 1110 & .302 &  65 & .269 & 1070 \\
+E & 1  & .98 & .96  & .880 & 4 & .322 &  835 & .322 &  80 & .276 & 800 \\
+F & 1  & .98 & .965 & .930 & 5 & .359 &  837 & .341 & 100 & .295 & 810 \\
+\bottomrule
+\end{tabular}\end{minipage}\par
+\end{center}
+
+\lead{Interval test.}Take five disjoint arcs on a known sky circle.
+Choose a projective coordinate with pole outside the arcs. On each quartet
+write the ordered coordinates as $a<b'<e<f$. Then
+\[
+ C=\frac{(b'-a)(f-e)}{(e-a)(f-b')},\qquad
+ H_4=\min(C,1-C).
+\]
+With the other three coordinates fixed, $C$ is fractional linear without
+poles in each interval. Both extremes occur among endpoint choices.
+At most $5\cdot16$ corner evaluations therefore certify all possible
+choices. Each arc must contain a genuine associated direction.
+
+\lead{Tail and padding.}In increasing signed sky order the sequence is
+$-0,+0,+m,+2,+1$. Every positive order $n\ge m$ lies between the
+critical direction and $+m$ by monotonicity and the divergent
+limit at $k=1$. Indeed, $P_\alpha(c,1)>0$ since $c<1$, while
+the factor $(1-k^2\sin^2 t)^{-1/2}$ produces a logarithmic
+divergence at $\pi/2$ as $k$ tends to one. The tail column
+allows any choice in this entire interval.
+For nominal parameters expand all five intervals on both sides by the
+listed padding times $10^{-6}v$. Even then $\spht>1/4$. This is a total
+allowance for interval enlargement. An unresolved centroid alone does
+not certify containment of a ray.
+
+\lead{Joint variations.}The box columns allow independent changes in
+$c,x$ by $\pm.001$ each and $d$ by $\pm.0025$ in A and B. Elsewhere
+the changes are $\pm.0003$ each and $\pm.001$ in $d$. Hold $\alpha$
+fixed. The box test allows the whole tail for $\spht$, uses the selected
+five for $G_{\rm sky}$, and excludes the separate padding allowance.
+
+\lead{Verification.}In \texttt{code/resolution\_rays.py} bracket each direct
+$\rho$ or return $k$ by rational trials using $32768$ panels per integral.
+For direct rays use the angular element derived above at $z=c\sin t$ from
+$z_O/c\in[0,v]$ to $x$ in $\sin t$. This increases with $c,\rho,x$ at
+fixed lower bound. The return sum increases with $c,k$ and decreases
+with $x,z_O/c$. Bound $\rho$ at the corresponding corners. The coordinate
+$X=2\tan(\theta_{\rm signed}/2)/v$ differs from signed $\rho$
+by less than $10^{-9}$ since $|\rho|<1.1$. Its derivative
+in $\theta_{\rm signed}/v$ is $1+(vX/2)^2<1.001$ for $|X|<1.2$.
+The bound holds throughout the padded intervals by continuity,
+as even the largest padding can change $X$ by at most
+$1.001\cdot285\cdot10^{-6}$ before reaching that boundary.
+Signed impact gaps bound angular gaps in units of $v$ from below.
+
+\subsection{What a telescope would have to distinguish}
+\begin{figure}[!htbp]
+\centering \includegraphics[width=\linewidth]{figures/resolution.pdf}
+\figtext{2}{At left, circles mark the smallest selected gap, diamonds the
+gap from $+m$ to the first omitted higher order $+(m+1)$. At right,
+brightness ratios compare only the five selected rays. All plotted values
+are numerical estimates as $v\to0$ at the nominal parameters.}
+\end{figure}
+
+\subsubsection{Unselected images}
+In A the separation from $+6$ to $+7$ is about $67$ millionths of $v$.
+Positive orders 3 to 5 are also missing from the selected set.
+In C the next separation is about $421$ millionths of $v$ and there are
+no intervening positive orders. A single interval may contain the entire
+higher-order group in either case, provided it is known to contain an
+associated image. Other negative orders, source size and unrelated emission
+still require a forward model.
+
+For illustration, take $v=10^{-10}$ and wavelength $1.3$ mm.
+Case C's selected gap is then about $1.03\times10^{-13}$ radians.
+The simple fringe scale $\lambda/\delta$~\cite{20} corresponds to a projected
+baseline of about $1.26\times10^{10}$ m. This is an angular scale estimate.
+It assumes no particular object or instrument and gives no detection forecast.
+
+\subsubsection{Ideal relative brightness}
+For a static isotropic point emitter off the caustic, use
+\href{https://arxiv.org/pdf/gr-qc/0307072\#page=5}{Perlick,
+Eqs.~(22)--(26)}~\cite{3}. In these variables,
+$\sin\psi_i=\rho_i x\sqrt{F(cx)/F(c)}$ at emission. The absolute
+angular diameter distance squared is
+$R_S^2|\cos\psi_i\,(\dd\Omega/\dd\theta)_i \sin\Omega_i/\sin\theta_i|$.
+All rays share redshift and $|\sin\Omega_i|$, so relative bolometric flux
+is proportional to
+\[
+ \frac{\rho_i\,|\dd\rho_i/\dd\Omega_i|}
+ {\sqrt{1-v^2\rho_i^2}\,|\cos\psi_i|}.
+\]
+The script \texttt{code/resolution\_study.py} differentiates the integrals and
+compares 64- and 128-node Gauss--Legendre results. These estimates enter
+no exclusion proof. The emitter must remain active across the delays.
+Occultation, variability, scattering, lens rotation, finite source structure,
+supporting matter and its stability lie outside this calculation.
+
+
+% Numeric references in order of first use.
+
+\begin{thebibliography}{99}
+
+\bibitem{1} Edgardo Franzin, Stefano Liberati, Jacopo Mazza, Alex Simpson and Matt Visser. Charged black-bounce spacetimes (2021). \href{https://arxiv.org/abs/2104.11376}{arXiv:\nolinkurl{2104.11376}}.
+
+\bibitem{2} Alex Simpson and Matt Visser. Black-bounce to traversable wormhole (2018). \href{https://arxiv.org/abs/1812.07114}{arXiv:\nolinkurl{1812.07114}}.
+
+\bibitem{3} Volker Perlick. On the exact gravitational lens equation in spherically symmetric and static spacetimes (2003). \href{https://arxiv.org/abs/gr-qc/0307072}{arXiv:\nolinkurl{gr-qc/0307072}}.
+
+\bibitem{4} V. Bozza. Gravitational lensing in the strong field limit (2002). \href{https://arxiv.org/abs/gr-qc/0208075}{arXiv:\nolinkurl{gr-qc/0208075}}.
+
+\bibitem{5} Naoki Tsukamoto. Gravitational lensing in the Simpson-Visser black-bounce spacetime in a strong deflection limit (2020). \href{https://arxiv.org/abs/2011.03932}{arXiv:\nolinkurl{2011.03932}}.
+
+\bibitem{6} Yang Guo and Yan-Gang Miao. Charged black-bounce spacetimes: Photon rings, shadows and observational appearances (2021). \href{https://arxiv.org/abs/2112.01747}{arXiv:\nolinkurl{2112.01747}}.
+
+\bibitem{7} Naoki Tsukamoto, Tomohiro Harada and Kohji Yajima. Can we distinguish between black holes and wormholes by their Einstein-ring systems? (2012). \href{https://arxiv.org/abs/1207.0047}{arXiv:\nolinkurl{1207.0047}}.
+
+\bibitem{8} Fabio Aratore, Oleg Yu. Tsupko and Volker Perlick. Constraining spherically symmetric metrics by the gap between photon rings (2024). \href{https://arxiv.org/abs/2402.14733}{arXiv:\nolinkurl{2402.14733}}.
+
+\bibitem{9} Avery E. Broderick, Kiana Salehi and Boris Georgiev. Shadow Implications: What does measuring the photon ring imply for gravity? (2023). \href{https://arxiv.org/abs/2307.15120}{arXiv:\nolinkurl{2307.15120}}.
+
+\bibitem{10} Blagoje Oblak. From the Lorentz Group to the Celestial Sphere (2015). \href{https://arxiv.org/abs/1508.00920}{arXiv:\nolinkurl{1508.00920}}.
+
+\bibitem{11} E. Minguzzi. The conformal transformation of the night sky (2016). \href{https://arxiv.org/abs/1606.07665}{arXiv:\nolinkurl{1606.07665}}.
+
+\bibitem{12} Marc Mars, Claudio F. Paganini and Marius A. Oancea. The Fingerprints of Black Holes - Shadows and their Degeneracies (2017). \href{https://arxiv.org/abs/1710.02402}{arXiv:\nolinkurl{1710.02402}}.
+
+\bibitem{13} Sebastian Mizera and Sabrina Pasterski. Celestial Geometry (2022). \href{https://arxiv.org/abs/2204.02505}{arXiv:\nolinkurl{2204.02505}}.
+
+\bibitem{14} Francisco S. N. Lobo, Diogo Mesquita and Lu\'is F. Dias da Silva. Critical curves and throat degeneracy in black bounces (2026). \href{https://arxiv.org/abs/2611.21355}{arXiv:\nolinkurl{2611.21355}}.
+
+\bibitem{15} C. F. S. Pereira, Marcos V. de S. Silva, A. A. Ara\'ujo Filho, A. R. Soares, R. L. L. Vit\'oria, W. Spalenza and H. Belich. Optical signatures of black-bounce spacetimes in modified gravity (2026). \href{https://arxiv.org/abs/2612.33554}{arXiv:\nolinkurl{2612.33554}}.
+
+\bibitem{16} Dhruvik Patel. How far apart can the images of a charged black bounce be? \href{https://github.com/Lagrangian-Labs/wormholes-and-white-holes/blob/cab0375b28ac6f58fbe6d3d330073db28c39582f/papers/Three-image-bounds.pdf}{Lagrangian Labs working paper (2026)}.
+
+\bibitem{17} Dhruvik Patel. Five image directions can exclude a black-bounce horizon. \href{https://github.com/Lagrangian-Labs/wormholes-and-white-holes/blob/cab0375b28ac6f58fbe6d3d330073db28c39582f/papers/Five-image-directions.pdf}{Lagrangian Labs working paper (2026)}.
+
+\bibitem{18} Dhruvik Patel. How far apart can five horizon-excluding images be? \href{https://github.com/Lagrangian-Labs/wormholes-and-white-holes/blob/cab0375b28ac6f58fbe6d3d330073db28c39582f/papers/Five-image-resolution.pdf}{Lagrangian Labs working paper (2026)}.
+
+\bibitem{19} Prashant Kocherlakota, Luciano Rezzolla, Rittick Roy and Maciek Wielgus. Hotspots and Photon Rings in Spherically-Symmetric Spacetimes (2024). \href{https://arxiv.org/abs/2403.08862}{arXiv:\nolinkurl{2403.08862}}.
+
+\bibitem{20} Event Horizon Telescope Collaboration. First M87 Event Horizon Telescope results. II. Array and instrumentation (2019). \href{https://arxiv.org/abs/1906.11239}{arXiv:\nolinkurl{1906.11239}}.
+
+\end{thebibliography}
+\end{document}

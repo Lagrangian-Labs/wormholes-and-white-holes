@@ -1,0 +1,16 @@
+profile 0.001 min r 3.568427256537512 min r_yy 3.063669808984285
+next coefficient True (np.float64(6.25), np.float64(-0.0035862552770374793)) 1.0028731237529507
+next coefficient False (np.float64(12.25), np.float64(-0.004674271904313553)) 1.0026745828487758
+profile 0.005 min r 3.3203200802805677 min r_yy 1.879018302615043
+next coefficient True (np.float64(6.25), np.float64(-0.017899666716302214)) 1.0144227519002438
+next coefficient False (np.float64(12.25), np.float64(-0.02329589377827695)) 1.0134009376408795
+profile 0.01 min r 3.300022018108411 min r_yy -2.9858462791369145
+next coefficient True (np.float64(6.25), np.float64(-0.03574940474465871)) 1.0290124169601023
+next coefficient False (np.float64(12.25), np.float64(-0.04648263121319613)) 1.0269174043858036
+four_parameters 3
+four_profiles 3603
+five_limits 39
+five_waves 180
+max difference from leading approximation 0.001 1.8334866958014118e-10
+max difference from leading approximation 0.005 5.049783924349072e-10
+max difference from leading approximation 0.01 8.52086179392586e-10

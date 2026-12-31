@@ -1,0 +1,10 @@
+regular matrix determinant 8.8661422773774e-7
+regular infinity-norm condition 16956702.0161
+critical variation DL M^-1 U -0.00036631321425133
+predicted rescaled derivative -8.197209239856e-5
+epsilon 0.01 last derivative 1.51907493118e-5 rescaled 4.80373671899e-6 ratio -0.0586020995491
+epsilon 0.0001 last derivative -0.000443973722289 rescaled -4.43973722289e-5 ratio 0.541615700293
+epsilon 1.0e-6 last derivative -0.00244973446548 rescaled -7.74674057352e-5 ratio 0.945046093963
+epsilon 1.0e-8 last derivative -0.0081512026167 rescaled -8.1512026167e-5 ratio 0.99438752607
+epsilon 1.0e-12 last derivative -0.0819674803411 rescaled -8.19674803411e-5 ratio 0.999943736248
+epsilon 1.0e-16 last derivative -0.819720462768 rescaled -8.19720462768e-5 ratio 0.999999437348

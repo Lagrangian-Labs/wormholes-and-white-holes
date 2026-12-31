@@ -1,0 +1,808 @@
+\documentclass[11pt]{article}
+\def\shorttitle{When can a wormhole match a black hole's scalar transmission?}
+\def\paperdate{19 December 2026}
+\input{format}
+\setcounter{secnumdepth}{2}
+\titleformat{\subsection}{\bfseries\fontsize{11.5bp}{15bp}\selectfont}{\thesubsection}{.55em}{}
+\newcommand{\Pc}{\mathcal P}
+\newcommand{\Jc}{\mathcal J}
+\newcommand{\Bc}{\mathcal B}
+\newcommand{\wh}{\mathrm W}
+\newcommand{\bh}{\mathrm B}
+\newcommand{\rh}{r_+}
+\newcommand{\real}{\operatorname{Re}}
+\newcommand{\arcsinh}{\operatorname{arsinh}}
+\newcommand{\slope}{\mathcal L}
+\begin{document}
+\startpage{}{When can a wormhole match a\\black hole's scalar transmission?}{Sharp bounds for a shared Reissner--Nordstr\"om exterior}
+
+\section*{Abstract}
+We characterized the triples of scalar transmission data attainable
+by a smooth, static, spherical, two-ended wormhole with a prescribed
+Reissner--Nordström exterior from areal radius $b$ outward. The data
+were a low-frequency length and two logarithmic transmission moments
+of a neutral, minimally coupled massless scalar monopole. A zero-energy
+solution reduced the problem to a sharp half-line inequality.
+We constructed a wormhole with a single nondegenerate throat for each
+triple satisfying the strict inequalities.
+
+For equal asymptotic clock rates, matching requires and suffices
+that $b/M$ strictly exceed a threshold. We enclosed this threshold
+within $5\times10^{-9}$ of $7.67974786$ for Schwarzschild and
+$5.39978518$ for the extremal charged reference.
+At $b=6M$ for Schwarzschild, the infimum of the largest relative
+error in the three summaries was approximately $0.34499794$.
+The full monopole power spectrum could never agree for a finite
+shared exterior.
+
+\section{Introduction}
+The low-frequency length and the logarithmic moments constrain
+different features of the interior geometry. We studied their joint
+attainable range at fixed matching radius, charge and asymptotic
+clock ratio. A known exterior fixes both the boundary conditions and
+part of each spectral integral. The rest of each integral is available
+for a smooth extension to the other asymptotically flat end.
+
+We derived a feasibility criterion for every charge between the
+Schwarzschild and extremal limits and for arbitrary positive clock ratio.
+Figure~\ref{fig:scalar1} compares two attainable triples with the
+corresponding black-hole spectra. To test agreement beyond the three
+summaries, we used a bounded analytic difference of reflection
+amplitudes and the high-frequency decay of black-hole reflection.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/matched_spectra.pdf}
+\caption{Two constructed wormholes (solid) numerically match all three summaries of their respective black holes (dashed). The narrow transmission peaks are specific to these examples. Here $r_+$ is the outer horizon radius of the comparison black hole. All curves are simulated.}\label{fig:scalar1}
+\end{figure}
+
+\section{Methods}
+\subsection{Geometry and observables}\label{sec:scalar1}
+Use $G=c_{\rm light}=1$ and normalize time at the observed, right-hand end. A length
+$M$ then means $GM_{\rm phys}/c_{\rm light}^2$. Use a common optical coordinate $x$ with
+$x=0$ at the matching sphere. Write
+\begin{equation}
+  ds^2=A(x)(-dt^2+dx^2)+r(x)^2d\Omega_2^2,\qquad x\in\R .
+  \label{eq:metric}
+\end{equation}
+On a wormhole $A,r>0$ are smooth. Both ends are asymptotically flat. At the right
+$A\to1$, $r'\to1$ and $r/x\to1$. At the left $A\to\alpha^2$, $r'\to-\alpha$ and
+$r/|x|\to\alpha>0$. Thus $\alpha$ is the rate of a distant static clock on the other
+side relative to the observer's distant clock, using the same Killing time. The
+necessity proofs permit extra throats. Our constructions need only one.
+
+\subsubsection*{The reference exterior}
+For a black hole let $\rh$ and $r_-$ be the outer and inner horizon radii, with
+$0\le r_-\le\rh$, $M=(\rh+r_-)/2$ and electric charge $Q_{\rm e}^2=\rh r_-$. Put
+\begin{equation}
+ F(r)=\left(1-\frac{\rh}{r}\right)\left(1-\frac{r_-}{r}\right),\qquad
+ r_{\bh}'=F(r_{\bh}),\quad A_{\bh}=F(r_{\bh}),\quad r_{\bh}(0)=b>\rh.
+ \label{eq:rn}
+\end{equation}
+The black-hole exterior extends to $x=-\infty$ at the horizon. The wormhole agrees
+with \eqref{eq:rn} for all $x\ge0$. The statement concerns the branch visible from the
+right. Agreement can extend farther inward. No assumption links the matter at the two
+ends or imposes reflection symmetry.
+
+\subsubsection*{The data}
+For $\Phi=\e^{-\im\omega t}\psi(x)Y_{00}/r(x)$ the wave equation reduces to
+\begin{equation}
+  -\psi''+Q\psi=\omega^2\psi,\qquad Q=r''/r,\qquad
+  Q_{\bh}=F(\partial_r F)/r .
+  \label{eq:wave}
+\end{equation}
+The potential $Q$ is distinct from the electric charge. Assume $Q\in L^2$ and
+$\int(1+|x|)|Q|\,dx<\infty$. These hypotheses hold for the
+reference, including the extremal horizon where $r-\rh=O(|x|^{-1})$
+and $Q=O(|x|^{-3})$ as $x\to-\infty$. For $\omega>0$ take
+$\psi\sim\e^{-\im\omega x}+R\e^{\im\omega x}$ on the right and
+$\psi\sim T\e^{-\im\omega x}$ on the left. The latter is outgoing at the far end or
+ingoing at the future horizon. Flux conservation gives $\Gamma=|T|^2=1-|R|^2$.
+This is power carried out of the observed channel.
+
+We compare three real numbers, with dimensions of length, inverse length and
+inverse length cubed, respectively,
+\begin{equation}
+  \slope=\lim_{\omega\downarrow0}\frac{\sqrt{\Gamma}}{2\omega},\quad
+  \Pc=\frac2\pi\int_0^\infty-\log\Gamma\,d\omega,\quad
+  \Jc=\frac8\pi\int_0^\infty-\omega^2\log\Gamma\,d\omega.
+  \label{eq:data}
+\end{equation}
+Both integrals use the full frequency axis. A few frequencies, ringdown modes or a
+shadow image do not specify these data.
+
+\subsection{From transmitted power to geometry}\label{sec:scalar2}
+\subsubsection*{The zero-energy length}
+Let $f_\pm(x,k)$ be Jost solutions asymptotic to $\e^{\pm\im kx}$ at their named ends.
+Write $W(u,v)=uv'-u'v$, so $T=2\im k/W(f_-,f_+)$. The first-moment assumption
+gives continuity at $k=0$ for the solutions and slopes at fixed $x$~\cite{egorova}.
+The zero-energy equation has a positive solution $r$ and the reduction-of-order
+solution $r\int dx/r^2$. With
+\[
+ I_+(x)=\int_x^\infty\frac{dt}{r(t)^2},\quad
+ I_-(x)=\int_{-\infty}^x\frac{dt}{r(t)^2},\quad
+ C=\left(\int_\R\frac{dt}{r(t)^2}\right)^{-1}\quad\text{(wormhole)},
+\]
+the right solution is $f_+(x,0)=r I_+$, while the left solutions are
+$f_{-,\wh}(x,0)=\alpha r I_-$ and $f_{-,\bh}(x,0)=r_{\bh}/\rh$. Their Wronskians with
+$f_+$ are $-\alpha/C$ and $-1/\rh$. Thus
+\begin{equation}
+ \slope_{\wh}=C/\alpha,\qquad \slope_{\bh}=\rh.
+ \label{eq:threshold}
+\end{equation}
+This uses a standard low-frequency mechanism~\cite{azad}. The $x^{-3}$ tails here can
+generate logarithms, so we have used continuity without differentiating Jost data.
+
+\subsubsection*{The two trace identities}
+Put $v=r'/r$. Since $Q=v'+v^2$, the operator is
+$(-\partial_x-v)(\partial_x-v)$ on test functions. It is nonnegative. The Wronskians
+above also exclude a zero-energy resonance. The identities we need are
+\begin{equation}
+  \Pc=\int_\R Q\,dx=\int_\R v^2\,dx,\qquad
+  \Jc=\int_\R Q^2\,dx .
+  \label{eq:traces}
+\end{equation}
+For clarity, set $a=1/T$, $L=-\log\Gamma$. With no negative eigenvalues the
+Poisson--Schwarz representation~\cite[Eq.~(4.3)]{hm} gives, since
+the Blaschke factor is one and $\log|a(k)|=L(k)/2$ is even,
+\[
+ \log a(\im\kappa)=\frac{\kappa}{\pi}\int_0^\infty\frac{L(k)}{k^2+\kappa^2}\,dk .
+\]
+For large $\kappa$, $m=\e^{-\kappa x} f_-(x,\im\kappa)$ is uniformly
+$1+O(1/\kappa)$ by its Volterra equation. Then $w=m'/m$ obeys
+$w'+2\kappa w+w^2=Q$ and $2\kappa w=[(2\kappa\e^{-2\kappa x}{\bf1}_{x>0})*(Qm)]/m
+\to Q$ in $L^2$ by the approximate identity. Also $m(-\infty)=1$, $m(+\infty)=a(\im\kappa)$
+and $w$ vanishes at both ends. In fact $w$ is integrable for large
+$\kappa$, since $m$ and its reciprocal are bounded and the convolution
+kernel has unit mass. Thus $\int w\,dx=\log a(\im\kappa)$.
+Integrating the Riccati equation gives
+\[
+ \log a(\im\kappa)=\frac{1}{2\kappa}\int Q\,dx-\frac{1}{8\kappa^3}\int Q^2\,dx
+                     +o(\kappa^{-3}).
+\]
+Monotone convergence in the representation, first for $\kappa\log a$ and then for
+$\kappa^2(\Pc/2-\kappa\log a)$, gives both constants in \eqref{eq:traces}. The
+greybody-factor interpretation builds on~\cite{lenzi}.
+
+\section{Results}
+\subsection{A sharp test for any proposed triple}\label{sec:scalar3}
+Keep $b,\alpha$ and the exterior fixed. Define the known exterior integrals
+\begin{equation}
+ I=\int_0^\infty\frac{dx}{r_{\bh}^2},\qquad
+ P_+=\int_0^\infty\left(\frac{r'_{\bh}}{r_{\bh}}\right)^2dx,\qquad
+ J_+=\int_0^\infty Q_{\bh}^2\,dx.
+ \label{eq:known}
+\end{equation}
+For proposed positive data $(\slope,\Pc,\Jc)$ set $C=\alpha\slope$ and require
+$CI<1$. The interior has strictly positive length in the measure $dx/r^2$, so this
+condition is necessary. Define
+\begin{equation}
+ g=\frac{C}{1-CI},\quad H=\frac{F(b)}b+\frac{g}{b^2},\quad
+ D=\Pc-P_+-\frac{g}{b^2},\quad J=\Jc-J_+ .
+ \label{eq:parameters}
+\end{equation}
+Here $g=1/I_-(0)$ is a length. $H$ and $D$ have units of inverse length.
+
+\begin{theorem}\label{thm:triple}
+For the smooth geometries of Section~\ref{sec:scalar1}, a triple is attainable if
+and only if $CI<1$, $D>0$ and $J>\Bc(H,D)$, where
+\begin{equation}
+ \Bc(H,D)=
+  \begin{cases}
+  \displaystyle\frac{2H^3}3+\frac{H^4}{4D}+\frac{H^2D}{2}-\frac{D^3}{12},
+       &0<D<H,\\[4pt]
+  \displaystyle\frac{4H^3}3,&D\ge H.
+  \end{cases}
+ \label{eq:best}
+\end{equation}
+Every strict triple admits a smooth realization with a single nondegenerate throat.
+We impose no uniform cap on curvature or on the length of the interior.
+\end{theorem}
+
+\subsubsection*{Necessity}
+On $x\le0$ let $f=f_{-,\wh}(x,0)>0$ and $h=f'/f$. This choice of Riccati representative
+is important~\cite{miura}. The physical radius grows toward the left, whereas $f$
+tends to one there. In particular,
+\begin{equation}
+  h(-\infty)=0,\quad h(0)=H,\quad \int_{-\infty}^0h\,dx
+  =m:=\log(\alpha b/g),\qquad Q=h'+h^2.
+  \label{eq:boundary}
+\end{equation}
+The integral converges absolutely since the left Jost derivative has an integrable
+tail by the first moment of $Q$. Since $\int_0^\infty Q_{\bh}=P_+-F(b)/b$,
+\begin{equation}
+  D=\int_{-\infty}^0 h^2\,dx>0,\qquad
+  J=\frac{2H^3}{3}+\int_{-\infty}^0\left[(h')^2+h^4\right]dx .
+  \label{eq:riccati}
+\end{equation}
+Strict positivity follows from $H>0$. Bounded $h$ and the assumptions on $Q$ make
+all these integrals finite. The appearance of the two positive integrals parallels
+related trace-based bounds in cosmology~\cite{ageeva}. Our endpoint conditions and
+the constraint on $D$ are different.
+
+\subsection{Optimizing the half-line bound}\label{sec:scalar4}
+For $\sigma\ge0$ complete a square in \eqref{eq:riccati}. The cross term is the
+derivative of $\frac23(h^2+\sigma^2)^{3/2}$. It integrates to a boundary term even
+when $h$ changes sign. The exact identity is
+\begin{align}
+ J&=B_\sigma(H,D)+\int_{-\infty}^0
+             \left(h'-h\sqrt{h^2+\sigma^2}\right)^2dx,\label{eq:id}\\
+ B_\sigma(H,D)&=\frac{2H^3}{3}+
+       \frac23\left[(H^2+\sigma^2)^{3/2}-\sigma^3\right]-\sigma^2D .
+       \label{eq:dual}
+\end{align}
+The derivative in $\sigma^2$ is $\sqrt{H^2+\sigma^2}-\sigma-D$. Therefore
+$\max_{\sigma\ge0}B_\sigma=\Bc(H,D)$, with maximizing
+$\sigma=(H^2-D^2)/(2D)$ for $D<H$ and $\sigma=0$ otherwise. This formula also
+shows that $\Bc$ increases strictly in $H$ and is nonincreasing in $D$.
+
+\subsubsection*{Why equality is excluded}
+If the square vanishes, $h'=h\sqrt{h^2+\sigma^2}$ with $h(0)=H>0$. For $\sigma=0$,
+$h=H/(1-Hx)$ is not integrable at the left end. For $\sigma>0$ the solution is
+\begin{equation}
+ h_\sigma(x)=\frac{\sigma}{\sinh(\arcsinh(\sigma/H)-\sigma x)}.
+ \label{eq:extremal}
+\end{equation}
+The potential $h_\sigma'+h_\sigma^2$ is analytic up to and beyond $0$ and has a pole at
+a finite \emph{positive} $x$. The reference $Q_{\bh}$ is real analytic at every finite
+$x$ and regular on the positive axis. Smooth matching forces equality of all their
+derivatives at zero, hence equality up to that pole by real analytic continuation,
+a contradiction. This use of smoothness is limited to ruling out exact equality.
+For finite differentiability the non-strict lower bound still holds
+under the same scattering assumptions. In particular,
+when $Q_{\bh}(0)<2H^2$ even continuity of the potential rules out equality,
+because the optimal interior value would be $H^2+H\sqrt{H^2+\sigma^2}$.
+
+\subsubsection*{The inverse construction}
+It remains to realize all strict values without an extra hidden constraint from the
+normalization $m$. Given a smooth $h$ supported on a finite part of $(-\infty,0]$
+and satisfying \eqref{eq:boundary}, take
+\begin{equation}
+ f(x)=\exp\left(\int_{-\infty}^x h(t)\,dt\right),\qquad
+ r(x)=f(x)\left[\frac{g}{\alpha}+\alpha\int_x^0 f(t)^{-2}\,dt\right].
+ \label{eq:inverse}
+\end{equation}
+These formulas give positive $r$, $r'=hr-\alpha/f$, $r(0)=b$, $r'(0)=F(b)$ and
+$r''=(h'+h^2)r$. Far to the left $r'=-\alpha$. Also $(f/r)'=\alpha/r^2$, hence
+$f=\alpha r I_-$ and $1/I_-(0)=g$ exactly. The lapse $A$ is free in the monopole
+equation. Choose a positive smooth interpolation from $\alpha^2$ on the far left
+to $F(r_{\bh})$ near and to the right of zero.
+
+\subsection{Attaining every strict triple}\label{sec:scalar5}
+
+\subsubsection*{Construction near the observer}
+Choose $0<d<\min(D,H)$ and let $d$ tend to this endpoint from below. In
+\eqref{eq:extremal} use $\sigma=(H^2-d^2)/(2d)>0$. By changing variable from $x$
+to $h$ one obtains
+\[
+ \int h_\sigma^2=d,\qquad \int h_\sigma=\log\frac{H+d}{H-d},\qquad
+ \int (h_\sigma'+h_\sigma^2)^2=\Bc(H,d)
+\]
+on the negative half-line. To match all exterior derivatives, replace $h_\sigma$ close
+to zero by the solution of $h'=Q_{\bh}-h^2$, $h(0)=H$, using a smooth cutoff.
+Both functions agree at zero and differ by $O(\eta)$ on $[-\eta,0]$.
+The cutoff derivative is $O(\eta^{-1})$, leaving a uniformly bounded
+first derivative of the blend as $d$ tends to its positive endpoint. Thus this
+modification costs $O(\eta)$ in the three integrals as $\eta\downarrow0$.
+Equation \eqref{eq:inverse} then reproduces $r_{\bh}$ on a short collar by uniqueness.
+
+\subsubsection*{Control of the left tail}
+For each fixed $d$, cut off the small positive tail smoothly and monotonically
+far to the left. If needed, insert a positive plateau of height $\varepsilon$ and
+length $(|m|+2)/\varepsilon$ before joining the rising solution where it is between
+$2\varepsilon$ and $O_d(\varepsilon)$. Smooth monotone joins of bounded width can be
+made by blending with a nondecreasing cutoff. The plateau adds $|m|+2$ to the
+integral of $h$, $O(\varepsilon)$ to its squared norm and $o(1)$ to its action $J$.
+First fix $d$, then take $\eta$ and $\varepsilon$ so small that the
+errors in the squared norm and action are $o(D-d)$ along the sequence
+and also tend to zero. For fixed $d$ the discarded part is exponentially
+small in the distance to the cutoff. Take in addition
+$\varepsilon/\sigma\to0$. Cutting at $h_\sigma=2\varepsilon$
+discards $\arcsinh(2\varepsilon/\sigma)$ from its integral, while
+the bounded-width joins contribute $O(\varepsilon)$.
+The plateau changes the first
+integral by design. Denote
+the resulting integrals by $m_c,d_c,J_c$. We can arrange
+\[
+ L=m_c-m\ge1,\qquad d_r=D-d_c>0,\qquad J_c\longrightarrow\Bc(H,D).
+\]
+If $D>H$, $L\to\infty$ from the core integral itself. Otherwise $d_r\to0$.
+
+\subsubsection*{Exact adjustment of the two remaining constraints}
+Fix a nonnegative smooth unit-integral function $p$ supported in $(0,1)$. For a
+negative bump of integral $-l$ and squared norm $s=d_r/2$ use
+$-(l/w)p((x-a)/w)$ with $w=l^2\int p^2/s$. Its action is
+\begin{equation}
+ \frac{s^3}{(\int p^2)^3}\left(\frac{\int (p')^2}{l^4}
+                                      +\frac{\int p^4}{l^2}\right).
+ \label{eq:bump}
+\end{equation}
+Place two disjoint such bumps before the core, with $l_1+l_2=L$. At equal split the
+combined action tends to zero by \eqref{eq:bump}, since $s\to0$
+with $L\ge1$ or $L\to\infty$ with bounded $s$. Sending $l_1$ to zero at fixed $d$ makes the action
+arbitrarily large. Continuity therefore supplies exactly $J-J_c$ for $d$ close enough
+to its endpoint. The integrals of $h$ and $h^2$ are unchanged by this redistribution.
+
+\subsubsection*{Traversability}
+On the negative bumps and gaps $r'=hr-\alpha/f<0$. On the nondecreasing positive
+part, $r''=(h'+h^2)r>0$. Near zero $r'>0$ by $r'(0)=F(b)>0$ and a uniformly bounded
+coefficient on the shrinking collar. There is exactly one minimum, with $r''>0$.
+Smooth positivity of $A$ and the flat ends complete the construction. \hfill$\square$
+
+\subsection{The full range of electric charge}\label{sec:scalar6}
+From here through Section~\ref{sec:scalar12} measure lengths in units of $\rh$, so $z=b/\rh>1$,
+$\rh=1$, $M=(1+\xi)/2$, and $\xi=r_-/\rh\in[0,1]$. Use $u=1-1/r$, $u_b=1-1/z$,
+$\chi=1-\xi$ and $F=u(\chi+\xi u)$. The electric charge fraction is
+$|Q_{\rm e}|/M=2\sqrt{\xi}/(1+\xi)$. In these units the black-hole data are
+\begin{align}
+ \slope_{\bh}&=1,\qquad
+ \Pc_{\bh}=P(1),\qquad \Jc_{\bh}=J_0(1),\\
+ P(u)&=\frac{\chi u^2}{2}+\frac{\xi u^3}{3},\qquad
+ J_0(u)=\int_0^u t(\chi+\xi t)(\chi+2\xi t)^2(1-t)^4\,dt .\label{eq:poly}
+\end{align}
+Indeed $dx=dr/F$, so the contributions from the horizon to $b$ are the integrals of
+$F/r^2$ and $F(\partial_r F)^2/r^2$ in $dr$. Consequently $P_+=P(1)-P(u_b)$ and
+$J_+=J_0(1)-J_0(u_b)$. The right exterior inverse capacity is
+\begin{equation}
+ I=\int_z^\infty\frac{dr}{r^2 F(r)}=
+ \begin{cases}
+ \dfrac{\log(1+\chi/(z-1))}{\chi},&\chi>0,\\[5pt]
+ \dfrac{1}{z-1},&\chi=0 .
+ \end{cases}\label{eq:I}
+\end{equation}
+In particular the Schwarzschild value is $\log(z/(z-1))$. Replacing it by its
+extremal counterpart changes both the two-summary and three-summary thresholds.
+
+\subsubsection*{Corollary for equal clock rates}
+Set $\alpha=1$ and seek the black-hole triple exactly. With $g=1/(1-I)$,
+\begin{equation}
+ H=F(z)/z+g/z^2,\qquad D=P(u_b)-g/z^2,\qquad J=J_0(u_b). \label{eq:zvalues}
+\end{equation}
+The successive critical radii $z_0,z_1,z_2$ solve $I=1$, $D=0$, and
+$J=\Bc(H,D)$, respectively. Each root is unique in the remaining domain. Indeed,
+$I$ decreases from infinity to zero, $g$ decreases to one for $z>z_0$, and $D$
+increases from $-\infty$ to $P(1)$. Also $z^3H'=z^2\partial_z F-z F+zg'-2g<0$
+since $z^2\partial_z F\le2$ and $g>1$. For $z>z_1$, $J$ increases and
+$\Bc(H,D)$ decreases from infinity to zero. The strict direction is $z>z_i$.
+With only the length or the first two summaries fixed, choose the other data strictly above
+their lower limits and apply Theorem~\ref{thm:triple}.
+
+\begin{table}[!htbp]
+\centering
+\caption{Critical $b/M=2z_i/(1+\xi)$, rounded. The equations determine the exact boundaries. These are matching radii, distinct from the throat radius.}\label{tab:scalar1}
+\fontsize{9bp}{11.5bp}\selectfont
+\renewcommand{\arraystretch}{1.20}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Reference & Length only & Length and $\Pc$ & All three\\
+\midrule
+Schwarzschild & 3.16395341 & 5.74077398 & 7.67974786\\
+Extremal Reissner--Nordstr\"om & 2.00000000 & 3.59867451 & 5.39978518\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Minimum error in the three summaries}\label{sec:scalar7}
+Define the largest relative difference
+\[
+  \delta_{\wh}=\max_{Y\in\{\slope,\Pc,\Jc\}}\left|\frac{Y_{\wh}}{Y_{\bh}}-1\right|.
+\]
+For a proposed common tolerance $0\le\delta<1$, the most favorable corner of the
+three allowed intervals uses the smallest length and the largest two trace values.
+Explicitly, evaluate
+\begin{equation}
+ \begin{gathered}
+ C=\alpha(1-\delta),\qquad g=\frac{C}{1-CI},\qquad
+ H=\frac{F(z)}z+\frac{g}{z^2},\\
+ D=P(u_b)+\delta P(1)-\frac{g}{z^2},\qquad J=J_0(u_b)+\delta J_0(1).
+ \end{gathered}
+ \label{eq:tol}
+\end{equation}
+The minimum possible $H$ and the maximum possible $D,J$ occur simultaneously.
+Monotonicity of $\Bc$ proves that some geometry has $\delta_{\wh}\le\delta$ precisely
+when this corner passes Theorem~\ref{thm:triple}. This test eventually
+succeeds as $\delta\uparrow1$. Indeed, the limiting corner has $g=0$
+and both available moments exceed those for the reference interior,
+whose strict slack is established below. We computed the infimum by bisection
+(Figure~\ref{fig:scalar2}). Strict inequalities
+matter at the boundary, where an infimum can fail to be attained.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/threshold.pdf}
+\caption{Left, equal clocks and the successive thresholds of Table~\ref{tab:scalar1} across electric charge. Right, the infimum of the largest relative error in the three summaries for a Schwarzschild exterior. The clock ratio $\alpha$ refers to the other end relative to the observed end.}\label{fig:scalar2}
+\end{figure}
+
+\subsubsection*{Dependence on the asymptotic clock ratio}
+For Schwarzschild at $b/M=6$, \eqref{eq:tol} gives $34.4998\%$ at $\alpha=1$,
+$2.2627\%$ at $\alpha=0.5$ and $46.2512\%$ at $\alpha=1.3$. The floor applies to the
+largest error of the three \emph{summaries}. It is not a pointwise error in power.
+
+For every fixed $z>1$, sufficiently small positive $\alpha$ even permits exact matching
+of the triple. As $\alpha\to0$, $g\to0$, and $H,D,J$ tend to the values for the
+black-hole interior half-line with $h=F/r$. That profile makes the square in
+\eqref{eq:id} strictly positive at its optimum. Equality would force a finite positive
+pole by continuation if $\sigma>0$, while the $\sigma=0$ equality
+profile fails absolute integrability on the left. Here $h=F/r$ has
+finite integral $\log z$ on that half-line. The constraints
+are therefore strict for all sufficiently small $\alpha$. No radius in Table~\ref{tab:scalar1} is a
+universal exclusion radius for arbitrary end clocks.
+
+\subsection{Two explicit smooth examples}\label{sec:scalar8}
+Take $(\xi,z)=(0,4)$ and $(1,5.6)$, in both cases with $\alpha=1$. We targeted the black-hole
+triple at those radii. In the construction of Section~\ref{sec:scalar5}, one remote negative bump
+suffices in each example. The following prescription specifies the numerical models
+used in Figures~\ref{fig:scalar1}, \ref{fig:scalar3} and~\ref{fig:scalar4}.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/geometry.pdf}
+\caption{The right exteriors agree exactly on the shaded side of the join. The wormhole radius (solid) turns around at a nonzero minimum. The black-hole radius (dashed) tends to the horizon on the left. Only a portion of each interior is shown.}\label{fig:scalar3}
+\end{figure}
+
+Let $t=-x\ge0$, $\rho(y)=\exp(4-1/[y(1-y)])$ for $0<y<1$ and zero elsewhere.
+Set $S(y)=(1+\exp(1/y-1/(1-y)))^{-1}$ inside $(0,1)$, extended by zero and one
+on its left and right, respectively. Start with \eqref{eq:extremal} at norm $d$.
+On $0<t<\eta$ blend from the exterior Riccati solution to the core by $S(t/\eta)$.
+Multiply the core by $1-S(\sigma t-6)$. After $t=7/\sigma$ add a negative copy of
+$\rho$ with the width and amplitude fixed by the remaining integral and norm.
+We solved the single resulting equation for $d$ numerically.
+All joins are smooth. These examples illustrate the construction.
+The existence proof for arbitrary strict triples uses two bumps and
+does not require a root of this one-bump equation.
+A compatible lapse can be formed by smoothly blending $\log F(r_{\bh}(x))$ near zero
+to $\log\alpha^2$ farther left. The monopole is independent of this choice.
+
+\begin{table}[!htbp]
+\centering
+\caption{Numerical one-bump realizations of the three summaries. We generated the full-precision parameters with \texttt{code/thresholds.py}. Direct integration of the second-order equation for $r$ gave one minimum in each case and errors below $2\times10^{-13}$ in the three summary values obtained from the geometry.}\label{tab:scalar2}
+\fontsize{9bp}{11.5bp}\selectfont
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Quantity in horizon units & Schwarzschild & Extremal RN\\
+\midrule
+Join width $\eta$ & 0.13 & 0.22\\
+Core norm $d$ & 0.169585962 & 0.124348101\\
+Negative bump width & 12.507141 & 32.256158\\
+Negative bump amplitude & 0.08101457 & 0.04579618\\
+Throat location $x$ & $-2.094334$ & $-4.613063$\\
+Minimum areal radius & 3.362512 & 4.396890\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Why the entire power spectrum cannot match}\label{sec:scalar9}
+\begin{theorem}\label{thm:power}
+For any finite $b$ and any $\alpha>0$ in Section~\ref{sec:scalar1}, write
+$\overline{\mathcal R}(\Omega)=\Omega^{-1}\int_\Omega^{2\Omega}(1-\Gamma(k))\,dk$.
+There is an $a>0$ such that
+\[
+ \overline{\mathcal R}_{\bh}(\Omega)=O(\e^{-a\Omega}),\qquad
+ \lim_{\Omega\to\infty}\frac{-\log\overline{\mathcal R}_{\wh}(\Omega)}{\Omega}=0 .
+\]
+Thus equality at all sufficiently high frequencies is impossible even in power alone.
+This result permits isolated reflection zeros and extremely small signals.
+\end{theorem}
+
+\subsubsection*{An analytic difference}
+An individual asymptotic reflection coefficient can fail to be analytic throughout
+the upper half-plane~\cite{correia}. The known exterior instead allows a cancellation
+related to the method of Bastille and Rybkin~\cite{bastille}. For real $k>0$ the common
+right solution gives $T_i f_{-,i}=\overline{f_+}+R_i f_+$ on $x\ge0$. Taking a
+Wronskian at $x=0$ yields the boundary values of
+\begin{equation}
+  \mathscr{F}(k)=\frac{T_{\wh}(k)T_{\bh}(k)}{2\im k}
+       W(f_{-,\bh},f_{-,\wh})(0,k)=R_{\wh}(k)-R_{\bh}(k).
+  \label{eq:hardy}
+\end{equation}
+Use the first expression in the upper half-plane. Both left Jost solutions and their
+derivatives at the join are analytic there. Indeed, the kernels for the stripped
+solutions $m_i(x,k)=\e^{\im kx}f_{-,i}(x,k)$ on the negative half-line are
+$(\e^{2\im kd}-1)/(2\im k)$ with $d\ge0$. They are bounded by
+$\min(d,1/|k|)$, and their spatial derivatives by one. Volterra iteration gives
+uniformly bounded $m_i,m_i'$ at the join. The explicit plane-wave derivatives
+cancel in the Wronskian.
+
+On $x\ge0$ the stripped right solution satisfies reflected versions
+of the same bounds. Thus the Jost Wronskian at the join is $2\im k+O(1)$
+at infinity uniformly on the closed upper half-plane. Its interior zeros
+would yield square-integrable eigenfunctions at $k^2$, excluded by
+nonnegativity and self-adjointness. At real $k\ne0$, a zero would give
+a pure outgoing solution on both ends, contradicting current conservation.
+At zero the two individual Wronskians are nonzero by
+Section~\ref{sec:scalar2}, so $T_i=O(k)$ also from above. Finally
+$W(r_{\bh}/\rh,\alpha r I_-)=\alpha/\rh$ at the common join. Hence
+\begin{equation}
+  \mathscr{F}(k)=2\im k C+o(k).
+  \label{eq:lowcontrast}
+\end{equation}
+Thus $\mathscr{F}$ is bounded analytic, nonzero as a function, and has boundary
+modulus at most two. At infinity $\mathscr F=O(1/|k|)$ by the stripped
+Wronskian estimate. Applying the maximum principle on expanding half
+disks gives the same bound of two inside. This also
+explains why adding calibrated phase data changes the problem. In a common phase
+convention the relative reflection phase at small real $k$ gives
+$-\arg(R_{\wh}/R_{\bh})/(2k)\to C$, since $R_{\bh}\to-1$.
+The limit of the difference does not require differentiability of each amplitude.
+
+\subsection{A high-frequency obstruction}\label{sec:scalar10}
+\subsubsection*{A logarithmic integral}
+For any $\kappa>0$ with $\mathscr{F}(\im\kappa)\ne0$, map the upper half-plane to the
+disk with $\im\kappa$ at the center. Jensen's inequality for analytic functions and
+Fatou's lemma applied to the nonnegative boundary deficit give
+\begin{equation}
+ \frac2\pi\int_0^\infty\frac{\kappa}{\kappa^2+k^2}
+    \log\frac{2}{|\mathscr{F}(k)|}\,dk
+ \ \le\ \log\frac{2}{|\mathscr{F}(\im\kappa)|}<\infty .
+ \label{eq:logbound}
+\end{equation}
+Reality gives the factor of two. The same Hardy-space obstruction has been applied
+to a local reflecting surface~\cite{kaminaga}. Here the analytic object is a difference
+of asymptotic signals, with nonvanishing certified by the geometry.
+
+\subsubsection*{Exponential decay for the reference}
+For completeness, an upper bound suffices~\cite{benettin,basha}. In horizon units
+$u'=u(\chi+\xi u)(1-u)^2$ and
+$Q_{\bh}=u(\chi+\xi u)(\chi+2\xi u)(1-u)^3$. The real orbit lies in $[0,1]$.
+The polynomial vector field gives a uniform complex existence disk around every
+point of the orbit, hence a strip $|\operatorname{Im}x|<a_0$ by uniqueness.
+The logarithmic derivative of $Q_{\bh}$ along the orbit is bounded there after
+shrinking the strip. Indeed $u'/u$, $u'/(\chi+\xi u)$ and $u'/(1-u)$ simplify to
+polynomials, and $\chi+2\xi u$ is separated from zero for $\chi>0$ in a sufficiently
+narrow strip. For $\chi=0$ it is proportional to $u$. Consequently
+$|Q_{\bh}(x+\im y)|\le K Q_{\bh}(x)$ for real $x$ and $|y|\le a_1<a_0$.
+
+For real $k\ge1$ solve the stripped left Volterra equation along horizontal lines.
+Its iterates converge uniformly on this strip since the horizontal $L^1$ norms are
+bounded and the kernel is at most $1/k$. To see holomorphy, parametrize
+each iterate by real distances behind its endpoint. On compact
+substrips the translated potentials have an integrable majorant by
+\eqref{eq:rn} and the preceding comparison, so the integrals are
+holomorphic. Ordered integration gives a factorial denominator and
+locally uniform convergence. The resulting $m_{\bh}$ is analytic in the
+spatial variable and uniformly bounded. Shift the integration contour downward by
+$a_1$ in
+\[
+   2\im k\,R_{\bh}/T_{\bh}=\int_\R \e^{-2\im kx}Q_{\bh}(x)m_{\bh}(x,k)\,dx .
+\]
+The vertical sides vanish by decay. This gives $|R_{\bh}|=O(\e^{-2a_1 k}/k)$.
+
+\subsubsection*{Conclusion}
+For any $\epsilon>0$, let $E=\{k\ge1:|R_{\wh}(k)|\le\e^{-\epsilon k}\}$. On $E$,
+$|\mathscr{F}|$ is exponentially small at high $k$. Equation \eqref{eq:logbound} then implies
+$\int_E dk/k<\infty$. In particular $|E\cap[\Omega,2\Omega]|/\Omega\to0$.
+The mean reflected power of the wormhole is at least
+$(1-o(1))\e^{-4\epsilon\Omega}$. Since $\epsilon$ is arbitrary, Theorem~\ref{thm:power} follows.
+This argument supplies no lower detection threshold in a fixed finite band. \hfill$\square$
+
+\subsection{Direct numerical checks}\label{sec:scalar11}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/high_frequency.pdf}
+\caption{The same two triples as in Figure~\ref{fig:scalar1}. The vertical axis shows reflected power on a logarithmic scale. The high-frequency estimates follow from Sections~\ref{sec:scalar9} and~\ref{sec:scalar10}.}\label{fig:scalar4}
+\end{figure}
+
+\subsubsection*{Matching radii}
+The roots were computed from \eqref{eq:poly}--\eqref{eq:zvalues} and independently
+by 50-digit quadrature in the original areal coordinate, integrating the optimized
+boundary expression in $h$ as well. A separate 55-digit calculation agreed. The signs of
+$J-\Bc$ on the two sides of $z_2\pm10^{-9}$ are saved in \texttt{data/thresholds.csv}.
+For Table~\ref{tab:scalar1} and the three errors at $b/M=6$, we also
+bounded the rounding by exact rational comparisons.
+For $\xi=0$ write $y=1/(2z-1)$. The first 40 terms of
+$2\sum_{j\ge0}y^{2j+1}/(2j+1)$ underestimate $I$ by at most
+$2y^{81}/[81(1-y^2)]$. For $\xi=1$ the formula is rational already.
+At each displayed value plus or minus half a unit in the last place,
+\texttt{code/rational\_check.py} checks the strict signs of $1-CI$,
+$D$ or $J-\Bc$ as appropriate, using both bounds for $I$.
+This suffices since increasing $I$ increases $g,H$, decreases $D$
+and leaves $J$ unchanged. The signs and strict monotonicity bracket each
+boundary. These certificates concern the scalar inequalities, independently
+of the wave integrations.
+
+\subsubsection*{Wave equation}
+We initialized the right solution with a large-radius outgoing expansion.
+For the left solution we used a horizon Frobenius series in Schwarzschild
+and inversion symmetry in extremal RN. On the wormhole side we propagated through the smooth joins
+with a fourth-order commutator-free Magnus scheme. On the exactly soluble core,
+$Q=2\lambda^2\operatorname{csch}^2(\lambda t+c)$ for
+$\lambda=\sigma/2$, $c=\arcsinh(\sigma/H)/2$. A basis is
+$\e^{\pm\im kt}[\pm\im k-\lambda\coth(\lambda t+c)]$. Full adaptive direct shooting
+with DOP853 at 18 selected frequencies, different starting data and no soluble-core
+shortcut agreed in complex $R$ to $1.1\times10^{-11}$ or better.
+
+\subsubsection*{Power moments}
+The fine runs used 9,663 and 25,197 quadrature nodes. Below $k=10^{-7}$ we added
+the leading low-frequency integral for $\Pc$. Black-hole integration stopped at
+$k=4$, wormhole integration at $2048$. Above $48$ we continued the soluble core
+out to the left, omitting the distant taper and bump. At 16 checks over $40$ to
+$100$, that approximation changed complex $R$ by less than $1.2\times10^{-14}$.
+The diagnostic did not bound the full tail rigorously. The fine-grid moment
+errors were below $4\times10^{-13}$ for both examples, compared with
+$3.1\times10^{-10}$ on the coarser grids. Maximum flux error was below
+$3.2\times10^{-13}$ on the fine grids. The low-frequency length was checked
+independently from the reconstructed radius, as described in Table~\ref{tab:scalar2}.
+
+\subsection{A further low-frequency check}\label{sec:scalar12}
+The next term of the transmission probability is sensitive to long-range geometry.
+Suppose $Q(x)=a_\pm |x|^{-3}+o(|x|^{-3})$ at the two ends, including $a_\pm=0$
+for a faster tail. Then as $k\downarrow0$,
+\begin{equation}
+  \frac{\Gamma(k)}{4k^2\slope^2}=1+\pi(a_++a_-)k+o(k).
+  \label{eq:slope}
+\end{equation}
+We include the argument since expanding each Jost function as a differentiable
+function at zero can miss this term. Related threshold expansions for inverse-power
+tails appear in~\cite{donninger}. The quantity above is specific to the monopole,
+without a sum over higher angular momenta.
+
+\subsubsection*{Origin of the coefficient}
+On the right let $m(x,k)=\e^{-\im kx}f_+(x,k)$ on $x\ge0$. It solves
+$m=1+K_k m$, where $K_k$ integrates from $x$ to infinity with kernel
+$D_k(t-x)Q(t)$ and $D_k(d)=(\e^{2\im kd}-1)/(2\im k)$. The bound
+$|D_k(d)-d|\le C_0\min(kd^2,d)$ gives a sup-norm operator difference
+$O(k\log(1/k))$. Iteration gives uniformly bounded Volterra inverses and
+\[
+  m-m_0=(1-K_0)^{-1}(K_k-K_0)m_0+O(k^2\log^2(1/k)).
+\]
+Write $b_k=(K_k-K_0)m_0$. At fixed $x$, use $s=k(t-x)$ and $m_0(\infty)=1$ to get
+\[
+  \lim_{k\downarrow0}\frac{\real b_k(x)}{k}
+  =a_+\int_0^\infty\frac{\tfrac12\sin(2s)-s}{s^3}\,ds=-\frac{\pi a_+}{2}.
+\]
+The integrand is dominated using $|\real D_k(d)-d|\le C_0\min(k^2d^3,d)$
+and the inverse-cube bound for the tail. The integral follows by parts and the
+Dirichlet integral. The real forcing divided by $k$ is uniformly bounded on the
+half-line, so dominated iteration gives the real correction $-\pi a_+ k m_0/2$
+to first order. Differentiating the kernel at the fixed endpoint gives
+$\real b'_k(0)=O(k^2\log(1/k))$ and $b'_k(0)=O(k)$. The derivative of the integral
+equation therefore gives the same multiplicative correction to the
+zero-energy slope. Indeed $\partial_x K_0$ at zero integrates against
+$-Q(t)$, so the normalized real limit passes through it by domination.
+The product of the differentiated kernel difference with $m-m_0$
+is $O(k^2\log(1/k))$ since $\int t|Q(t)|\,dt$ is finite. This reasoning
+also applies when the zero-energy slope vanishes. The resulting real
+correction is $-\pi a_+k/2$ times the zero-energy
+derivative. Restoring the plane wave leaves both imaginary errors $O(k\log(1/k))$.
+Reflect the argument for the left end and take the squared Wronskian to obtain
+\eqref{eq:slope}.
+
+\subsubsection*{Information in the linear correction}
+For the reference $a_+=1+\xi$. On the left $a_-=0$ for $\xi<1$ and $a_-=2$ at
+extremality. Our flat-left Schwarzschild example also matches this slope. The
+flat-left extremal example differs at this order. If the left asymptotic geometry is
+free, one may prescribe $h=a_-/(2x^2)$ for $x<-2R$ and blend
+smoothly to zero by $-R$, using a rescaled cutoff. The changes in
+$\int h,\int h^2$ and $J$ are $O(R^{-1}),O(R^{-3})$ and $O(R^{-5})$.
+To fix the order of choices, take the finite core in
+Section~\ref{sec:scalar5} with strict residual norm and action and a
+strict undershoot at equal split. Fix a positive smaller split fraction
+giving a strict overshoot. For large $R$ these two signs persist when
+the tail contributions are subtracted from the targets. Throughout the
+closed interval of split fractions the bump widths stay uniformly
+bounded, so both bumps fit at bounded positions to the right of $-R$.
+Tune the split as before. On $x\le-R$, $f=1+O(|x|^{-1})$ and
+\eqref{eq:inverse} gives $r=O(|x|)$ uniformly, hence
+$r'=-\alpha+O(|x|^{-1})<0$. This keeps a single minimum and realizes
+the specified coefficient since $Q=h'+h^2$. Thus any fixed finite
+left coefficient can coexist with any strict triple.
+The extremal reference term is consistent with
+Mondal and Sadhukhan~\cite[Eqs.~(62)--(65)]{mondal}.
+The companion analysis of logarithmic corrections compares the next order with Kov\'a\v{c}ik's regular extremal example~\cite{Kov}.
+
+\FloatBarrier
+\section{Discussion}
+\subsection{Relation to earlier work}
+The separated wave equation and transmission through wormholes have a substantial
+history~\cite{azad,konoplya}. Low-energy area laws~\cite{das}, trace identities
+\cite{hm,lenzi} and a positive zero solution~\cite{miura} are inputs. We determined the joint feasible region with a fixed exterior and a controlled
+clock ratio, including the constructive converse, the exact radius thresholds and
+the sharp relative tolerance. The logarithmic integral bound also ruled out agreement
+of the asymptotic power spectra for a finite common exterior. In a different inverse problem,
+Schmidt and Floerchinger~\cite{schmidt} reconstruct cosmological histories
+from scattering data that include phase. Here the inputs are three real
+functionals of transmission power alone.
+
+A special family of conformally supported wormholes already shares a test scalar
+potential with extremal RN~\cite{vidal}. The corresponding metrics differ from the
+reference at every finite exterior radius. Theorem~\ref{thm:power} relies on actual equality of the
+exterior coefficients on a half-line. A small discrepancy in the metric, a shared
+shadow size, or a common leading asymptotic mass does not supply this hypothesis.
+
+\subsection{Physical limits}
+A positive lapse can be chosen for each radius profile and its Einstein tensor
+calculated as an effective source. This operation says nothing about a self-consistent
+matter action, quantum energy inequalities or dynamical stability. In ordinary
+Einstein gravity a complete normalized radial null ray through these smooth throats
+has a negative integrated null stress~\cite{visser}. The construction freely adjusts
+curvatures and length scales in the remote interior. The variational sharpness
+depends on allowing such changes.
+
+Observed electromagnetic waves, gravitational perturbations and coupled
+Einstein--Maxwell modes generally have different radial equations. The scalar
+transmission here is a benchmark for inverse scattering. A measured source spectrum
+also mixes propagation with excitation and orientation. The percentage in Section~\ref{sec:scalar7}
+is conditional on trustworthy bounds for both missing frequency tails and for the
+zero-frequency limit. Real data do not directly supply these three numbers.
+
+\subsection{Conclusions}
+Theorem~\ref{thm:triple} characterizes the attainable summaries
+for arbitrary clock ratio. The examples in Section~\ref{sec:scalar8}
+illustrate that their individual spectral peaks can differ even at
+equal summaries. Theorem~\ref{thm:power} rules out exact agreement
+of the complete power spectra. The location and size of individual
+peaks may depend on the negative bump and exterior smoothing width.
+Restrictions on the source, lapse or curvature would require a new
+attainability analysis. The size of a detectable gap with a finite
+bandwidth and an uncertain exterior remains open.
+
+\subsection*{Data and code}
+The accompanying \texttt{proofs/} directory contains the analysis
+scripts and synthetic data. Paths beginning with \texttt{code/} and
+\texttt{data/} refer to that directory. The numerical checks use no
+observational inputs.
+
+\notestatus
+
+\begin{thebibliography}{19}
+\bibitem{egorova}
+I. Egorova, E. Kopylova, V. Marchenko and G. Teschl. Dispersion estimates for one-dimensional Schrödinger and Klein--Gordon equations revisited. Russian Mathematical Surveys 71 (2016), 3. Sec.~2. \href{https://arxiv.org/abs/1411.0021}{arXiv:1411.0021}.
+
+\bibitem{azad}
+B. Azad, F. Loran and A. Mostafazadeh. Transmission of low-energy scalar waves through a traversable wormhole. European Physical Journal C 80 (2020), 1097. Eqs.~(49)--(59). \href{https://arxiv.org/abs/2010.15023v3}{arXiv:2010.15023v3}.
+
+\bibitem{hm}
+R. Hryniv and Y. Mykytyuk. On the first trace formula for Schrödinger operators. Journal of Spectral Theory 11 (2021), 489--507. Sec.~4. \href{https://arxiv.org/abs/2006.12206v1}{arXiv:2006.12206v1}.
+
+\bibitem{lenzi}
+M. Lenzi and C. F. Sopuerta. Black hole greybody factors from Korteweg--de Vries integrals: Theory. Physical Review D 107 (2023), 044010. \href{https://arxiv.org/abs/2212.03732v1}{arXiv:2212.03732v1}.
+
+\bibitem{miura}
+R. O. Hryniv, Ya. V. Mykytyuk and P. A. Perry. Inverse scattering for Schrödinger operators with Miura potentials, II. Different Riccati representatives. Communications in Partial Differential Equations 36 (2011), 1587--1623. \href{https://arxiv.org/abs/0910.0639v1}{arXiv:0910.0639v1}.
+
+\bibitem{ageeva}
+Y. A. Ageeva and M. A. Stepanov. Cosmological spectroscopy: From KdV invariants to universal bounds on graviton production. Preprint (2026). Eqs.~(3.9a)--(3.9b) and Sec.~4. \href{https://arxiv.org/abs/2612.00124v2}{arXiv:2612.00124v2}.
+
+\bibitem{correia}
+M. Correia, T. Gopalka, G. Isabella and A. M. Wolz. Analyticity of the black hole S-matrix. Journal of High Energy Physics 10 (2026), 150. \href{https://arxiv.org/abs/2511.11794v2}{arXiv:2511.11794v2}.
+
+\bibitem{bastille}
+O. Bastille and A. Rybkin. On the determinant formula in the inverse scattering procedure with a partially known steplike potential. Inverse Problems 28 (2012), 035001. \href{https://arxiv.org/abs/1107.3274v1}{arXiv:1107.3274v1}.
+
+\bibitem{kaminaga}
+M. Kaminaga. Causality, redshift, and matching-scale cancellation for reflective black-hole horizons. First preprint version (2026). Proposition~1. \href{https://arxiv.org/abs/2610.13109v1}{arXiv:2610.13109v1}.
+
+\bibitem{benettin}
+G. Benettin, L. Chierchia and F. Fassò. Exponential estimates on the one-dimensional Schrödinger equation with bounded analytic potential. Annales de l'Institut Henri Poincaré A 51 (1989), 45. \href{https://www.numdam.org/article/AIHPA_1989__51_1_45_0.pdf}{Numdam}.
+
+\bibitem{basha}
+R. Basha, N. Itzhaki and L. Liram. High energy reflection coefficients of black holes and branes. Preprint (2018). \href{https://arxiv.org/abs/1808.02036}{arXiv:1808.02036}.
+
+\bibitem{donninger}
+R. Donninger and W. Schlag. Decay estimates for the one-dimensional wave equation with an inverse power potential. International Mathematics Research Notices 2010 (2010), 4276--4300. \href{https://arxiv.org/abs/0911.3174v2}{arXiv:0911.3174v2}.
+
+\bibitem{mondal}
+R. Mondal and A. Sadhukhan. Echoes of the Maldacena--Milekhin--Popov traversable wormhole. Revised manuscript (2026). \href{https://arxiv.org/abs/2511.22671v3}{arXiv:2511.22671v3}.
+
+\bibitem{Kov}
+S. Kováčik. Greybody factors for extremal regular black holes. Preprint (2 December 2026). \href{https://arxiv.org/abs/2612.04577v1}{arXiv:2612.04577v1}.
+
+\bibitem{konoplya}
+R. A. Konoplya and A. Zhidenko. Passage of radiation through wormholes of arbitrary shape. Physical Review D 81 (2010), 124036. \href{https://arxiv.org/abs/1004.1284v5}{arXiv:1004.1284v5}.
+
+\bibitem{das}
+S. R. Das, G. W. Gibbons and S. D. Mathur. Universality of low energy absorption cross sections for black holes. Physical Review Letters 78 (1997), 417--419. \href{https://doi.org/10.1103/PhysRevLett.78.417}{doi:10.1103/PhysRevLett.78.417}.
+
+\bibitem{schmidt}
+C. F. Schmidt and S. Floerchinger. Inverse scattering and isospectrality in (analog) cosmology. Preprint (2026). \href{https://arxiv.org/abs/2611.13871}{arXiv:2611.13871}.
+
+\bibitem{vidal}
+P. Vidal. Traversable wormholes supported by conformally coupled scalar fields in $D\ge4$: Geometry, geodesics, and quasinormal modes. Preprint (2026). Sec.~4. \href{https://arxiv.org/abs/2609.38217v1}{arXiv:2609.38217v1}.
+
+\bibitem{visser}
+M. Visser, S. Kar and N. Dadhich. Traversable wormholes with arbitrarily small energy condition violations. Physical Review Letters 90 (2003), 201102. \href{https://arxiv.org/abs/gr-qc/0301003}{arXiv:gr-qc/0301003}.
+
+\end{thebibliography}
+\end{document}

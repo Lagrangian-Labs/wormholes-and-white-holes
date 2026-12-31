@@ -1,0 +1,4 @@
+Exact identities, resultant and rational T=1 class test passed.
+p, q, T*, slope in epsilon: 0.118198082125439706144755 1.06753163081813970656425 3.15007604493222460842502 -245.131283973914529383568
+At T=1: [1.         0.25925733 0.17005602 0.18016491 0.39504296 0.0102908 ]
+Wrote data/recapture_limits.csv and figures/recapture_limits.pdf.

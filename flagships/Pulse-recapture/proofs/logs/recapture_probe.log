@@ -1,0 +1,8 @@
+Reflected profile parameter   [0.866009940, 0.866009950]
+Common original E exp(-S)     [0.213104810, 0.213104811]
+Common smooth E exp(-S)       [0.213078816, 0.213078818]
+Original thresholds A, B      [1.021692980, 1.021698993] [1.022073300, 1.022079325]
+Smooth thresholds A, B        [1.021612980, 1.021778993] [1.021993300, 1.022159325]
+Smooth common peak density    14999/30000
+Launch radius / (2M)          25547/25000 escapes A, recaptured by B
+Wrote data/recapture.csv

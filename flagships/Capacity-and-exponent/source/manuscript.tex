@@ -1,0 +1,3358 @@
+\documentclass[11pt]{article}
+\def\shorttitle{A monotone family of capacities between area and conformal modulus}
+\def\runningtitle{CAPACITY AND EXPONENT}
+\input{format}
+\DeclareMathOperator{\diver}{div}
+\DeclareMathOperator{\Ric}{Ric}
+\DeclareMathOperator{\Ent}{Ent}
+\newcommand{\fintM}{\frac1{4\pi}\int_M}
+\newcommand{\fints}{\frac1{4\pi}\int_{\Sigma_s}}
+\newcommand{\Lt}{L_{0,p}}
+\newcommand{\Rt}{r_{0,p}}
+\newcommand{\zs}{z_{\mathrm S}}
+\newcommand{\Ys}{Y_{\mathrm S}}
+\newcommand{\flux}{\mathcal X}
+\newcommand{\sph}{\mathbb S^2}
+\newcommand{\roundg}{g_{\sph}}
+\newcommand{\Amin}{A_{\min}}
+\begin{document}
+\startpage{}{A monotone family of capacities\\between area and conformal modulus}{Varying the exponent on an asymptotically flat three-manifold}
+
+\section*{Abstract}
+Consider a smooth complete orientable three-manifold with
+nonnegative scalar curvature and either two asymptotically flat
+ends or one such end and compact minimal boundary. Let $d_p$ be
+half the mass of the Schwarzschild model with the same $p$-capacity,
+using the same type of end and boundary data. If the first Betti
+number vanishes and any boundary is connected, then
+\[
+ \boxed{\displaystyle
+ \sqrt{\frac{\Amin}{64\pi}}\ \ge\ d_p\ \ge\ d_q\
+        \ge\ \xi,\qquad 1<p<q<3 .}
+\]
+Here $\Amin$ is the infimum of separating areas and $\xi$ is the
+length determined by the logarithmic term in the conformal modulus.
+Both endpoints are limits. The derivative of $d_p$ is strictly
+negative for $1<p<3$ unless the metric is Schwarzschild.
+Its logarithmic derivative is determined by a gradient deficit
+and a relative entropy on the levels of the $p$-harmonic function.
+For exteriors this resolves the connected-boundary case of
+\href{https://arxiv.org/pdf/2305.19784v4\#page=5}{Mazurowski
+and Yao's Remark~8}~\cite{1} with vanishing relative second homology.
+
+\lead{The critical exponent.}On general asymptotically flat ends we
+construct a $3$-harmonic potential with logarithmic growth. A decay
+estimate for the value and gradient gives the left derivative of
+$\log d_p$ at $3$ and a second-order expansion. At $p=5/3$ a
+separate comparison bounds the integral of the excess level area.
+
+\lead{Topology.}With $b_1$ the first Betti number, let $n=1+b_1$
+for a bridge and $n=m+b_1$ for an exterior with $m$ boundary
+components. The decreasing quantity is $d_p/n^{1/(3-p)}$.
+Separated passages show sharpness. For each $n>1$ we construct
+examples with prescribed $\xi$ and arbitrary left derivative of
+$\log d_p$ at $3$.
+
+\lead{Charge.}On a bridge conformal to punctured Euclidean space
+with a divergence-free field of charge $Q$ and $R_g\ge2|E|^2$,
+the Reissner--Nordstr\"om data at fixed $Q,\xi$ minimize $d_p$
+for $9/5\le p<3$ and minimize $-\partial_p\log d_p|_{3-}$.
+Without the global chart the sharp infimum of separating area
+at fixed $Q,\xi,n$ is $4\pi(2\xi+\sqrt{4\xi^2+Q^2})^2$ if $n=1$
+and $4\pi Q^2/n$ if $n>1$. The latter infimum is unattained.
+
+\section{Introduction}\subsection*{Comparing powers on the same manifold}
+\label{sec:xp-intro}
+
+Let $(M,g)$ be a smooth connected orientable Riemannian
+three-manifold, complete up to any boundary. Outside a compact set
+there are precisely $k$ ends, each with coordinates in which
+\begin{equation}
+  g_{ij}=\delta_{ij}+O_1(r^{-\tau}),\qquad
+  r=|x|,\qquad \tau>0 .
+  \label{eq:xp-AF}
+\end{equation}
+The subscript means that one coordinate derivative gains one
+power of decay. We consider the following two problems.
+\begin{enumerate}[label=(\roman*)]
+\item On a \emph{bridge}, $k=2$ and $\partial M$ is empty.
+The potential has limits zero and one at the negative and
+positive ends, respectively.
+\item On an \emph{exterior}, $k=1$ and $\partial M$ is a smooth
+nonempty compact surface with $m$ components. The potential
+vanishes on $\partial M$ and has limit one at infinity.
+\end{enumerate}
+Write $b_1=\dim H_1(M;\R)$. Filling the ends by points leaves it
+unchanged. Let $n=1+b_1$ for a bridge and $n=m+b_1$ for an exterior.
+
+A separator is a compact smooth embedded surface in the interior,
+possibly disconnected, bounding on the zero side a region containing
+a neighborhood of the negative end or the whole boundary, with the
+other end on the one side. In the exterior case we take the boundary
+of the region relative to $M$. Write $\Amin$ for the infimum of
+separator areas. We use the term \emph{ground} for the entire
+Dirichlet boundary at potential zero on an exterior. The two
+endpoint definitions require no sign assumption on scalar curvature.
+
+\subsection{The normalization}
+
+For $1<p<3$ define
+\begin{align}
+ K_p&=\inf_f\fintM |\nabla f|^p\dd V,\qquad
+ D_p=K_p^{-1/(p-1)},\qquad a_p=\frac{3-p}{p-1},
+ \label{eq:xp-energy}\\
+ I_p&=\int_{\zeta_0}^1[\zeta(1-\zeta)]^{a_p-1}\dd\zeta
+      =\frac k2 B(a_p,a_p),\qquad
+ d_p=\left(\frac{I_p}{D_p}\right)^{1/a_p}.
+ \label{eq:xp-d}
+\end{align}
+Here $B$ is the beta function, $\zeta_0=0$ for a bridge and
+$\zeta_0=1/2$ for an exterior. The infimum is over locally Lipschitz
+functions with the stated boundary data and constant at the prescribed
+values near infinity. We obtain the same infimum for finite-energy
+Sobolev functions with those traces and uniform end limits. Indeed,
+clipping to $[\epsilon,1-\epsilon]$ and rescaling to $[0,1]$
+reduces approximation to a compact region. Conversely, smooth
+approximation respecting the traces is available there.
+
+In the Schwarzschild metric of mass $2d$ use the full range
+$r>0$ on the bridge and $r\ge d$ on the exterior. In isotropic
+coordinates put $\zeta=r/(r+d)$, so
+\[
+ g=(1+d/r)^4(\dd r^2+r^2\roundg)
+   =\frac{d^2}{[\zeta(1-\zeta)]^2}
+    \left(\frac{\dd\zeta^2}{[\zeta(1-\zeta)]^2}+\roundg\right).
+\]
+The $p$-harmonic potential and its area radius at level $s$ are
+\begin{equation}
+ s=G_p(\zeta)=\frac1{I_p}\int_{\zeta_0}^{\zeta}
+          [v(1-v)]^{a_p-1}\dd v,\qquad
+ r_{\rm area}=\frac d{\zeta(1-\zeta)} .
+ \label{eq:xp-model}
+\end{equation}
+Indeed the speed is $[\zeta(1-\zeta)]^{a_p+1}/(d I_p)$,
+so the flux of $|\nabla s|^{p-2}\nabla s$ divided by $4\pi$
+is the constant $d^{3-p}I_p^{1-p}$. Thus $d_p=d$.
+In particular $d_2=K_2$ on the bridge and $d_2=K_2/2$ on
+the exterior. The length $d_p$ scales linearly under dilation.
+
+\subsection{Main results}
+
+Cut every end at $r=R$. In the resulting compact region define
+$K_{3,R}$ by the first formula of \eqref{eq:xp-energy} with
+$p=3$ and the end limits imposed on the cuts. The modulus is
+$K_{3,R}^{-1/2}$. On a Euclidean annulus of radii $R_1<R_2$ this
+is $\log(R_2/R_1)$.
+
+\begin{theorem}[Both endpoints]\label{thm:xp-limits}
+For either problem, with no curvature hypothesis, a finite
+length $\xi>0$ satisfies
+\begin{equation}
+ K_{3,R}^{-1/2}=k\log(R/\xi)+o(1),\qquad
+ \lim_{p\downarrow1}d_p=\sqrt{\frac{\Amin}{64\pi}},\quad
+ \lim_{p\uparrow3}d_p=\xi .
+ \label{eq:xp-limits}
+\end{equation}
+The length $\xi$ is independent of the end charts and invariant
+under conformal changes with limiting length factor one at every
+end, within the asymptotic class. A $3$-harmonic function $U$ exists
+with zero trace on any boundary and on each end
+\begin{equation}
+ U=\sigma\log(r/\xi)+O_1(r^{-\delta})\qquad(\delta>0),
+ \label{eq:xp-log}
+\end{equation}
+where $\sigma=1$ at the positive end and $\sigma=-1$ at the
+negative end. These conditions determine $U$ uniquely.
+\end{theorem}
+
+Set $d_1=\sqrt{\Amin/(64\pi)}$ and $d_3=\xi$.
+
+\begin{theorem}[Change of exponent]\label{thm:xp-main}
+Suppose $R_g\ge0$, with every boundary component minimal if
+present. For $1\le p<q<3$,
+\begin{equation}
+ \boxed{\displaystyle
+   \frac{d_q}{d_p}\ \le\ n^{\,1/(3-q)-1/(3-p)}.}
+ \label{eq:xp-main}
+\end{equation}
+The function $\ell_p=d_p n^{-1/(3-p)}$ is differentiable
+on $1<p<3$. Its derivative is negative everywhere unless $M$
+is a Schwarzschild bridge or a Schwarzschild exterior bounded
+by its horizon. In those cases $n=1$ and all $d_p$ equal
+half the mass. Equality at any pair of distinct exponents
+in \eqref{eq:xp-main} is equivalent to this Schwarzschild
+condition. At $n=1$ the comparison and equality criterion
+hold also with $q=3$.
+
+For each $n$ the factor in \eqref{eq:xp-main} is sharp, both
+for bridges and for exteriors allowing $n$ boundary components.
+If $n>1$, $d_3/d_p$ has no finite upper bound for any fixed
+$1\le p<3$, even on scalar-flat examples of fixed $n$.
+\end{theorem}
+
+The sharp comparison measures the difference between the
+infinitesimal responses of the actual metric and the model.
+For precision, let $u_p$ minimize \eqref{eq:xp-energy}, let
+$z=|\nabla u_p|$, and on the noncritical part $\Sigma_s$ of
+$\{u_p=s\}$ put, with $\zeta=G_p^{-1}(s)$,
+\begin{equation}
+ L_p(s)=\fints z^2\dd S,\quad
+ \dd\mu_s=\frac{z^{p-1}\dd S}{4\pi K_p},\quad
+ \dd\nu_s=\frac{z^2\dd S}{4\pi L_p(s)},\quad
+ \Lt(s)=\frac{[\zeta(1-\zeta)]^{2a_p}}{I_p^2}.
+ \label{eq:xp-L}
+\end{equation}
+The measures are probabilities for almost every $s$.
+Write $\Ent(\mu\mid\nu)=\int\log(\dd\mu/\dd\nu)\,\dd\mu$.
+For $U$ in \eqref{eq:xp-log} let $\mathcal I=\R$ for a bridge
+and $\mathcal I=(0,\infty)$ for an exterior. Define
+\begin{align}
+ Y(t)&=\frac1{4\pi}\int_{\{U=t,\ |\nabla U|>0\}}
+           |\nabla U|^2\log|\nabla U|\,\dd S,\nonumber\\
+ \zs(t)&=\frac1{4\xi\cosh^2(t/2)},\qquad \Ys(t)=\log\zs(t).
+ \label{eq:xp-Y}
+\end{align}
+The last speed is that of $U=\log(r/\xi)$ on the Schwarzschild
+model of mass $2\xi$. In logarithms use a common length unit
+throughout.
+
+\begin{theorem}[Derivative identities]\label{thm:xp-entropy}
+Without assuming a curvature sign one has
+\begin{align}
+ -(3-p)^2\frac{\dd}{\dd p}\log\ell_p
+    &=\int_0^1\left[\log\frac{n\Lt(s)}{L_p(s)}
+                      +\Ent(\mu_s\mid\nu_s)\right]\dd s,
+                       \qquad 1<p<3, \label{eq:xp-ent}\\
+ \log\frac{d_p}{\xi}
+    &=\frac{3-p}{2k}\int_{\mathcal I}(\Ys-Y)\,\dd t
+                            +O((3-p)^2),\qquad p\uparrow3 .
+ \label{eq:xp-terminal}
+\end{align}
+All displayed integrals are absolutely convergent.
+Under the assumptions of Theorem~\ref{thm:xp-main},
+$L_p\le n\Lt$ and, when $n=1$, $Y\le\Ys$.
+These inequalities hold for the continuous representatives.
+Under these same curvature and boundary hypotheses with $n=1$,
+the left derivative of $\log d_p$ at $3$ is strictly
+negative except on the Schwarzschild models.
+\end{theorem}
+
+Section~\ref{sec:xp-areas} gives a second comparison, controlling
+integrals of the level area by ratios of capacities.
+At $p=5/3$ on a bridge it takes the form
+\[
+ \int_0^1\big(|\{u_p=s\}|-4\pi\Rt(s)^2\big)\dd s
+       \ \ge\ 48\pi d_p^2\log(d_p/\xi),\qquad
+ \Rt(s)=\frac{d_p}{\zeta(1-\zeta)}.
+\]
+The two area integrals separately diverge. Equality in this estimate
+allows a wider class of geometries than equality in
+Theorem~\ref{thm:xp-main}.
+
+Section~\ref{sec:xp-ground} allows arbitrary mean curvature on
+a grounded boundary. Section~\ref{sec:xp-charge} gives a
+Reissner--Nordstr\"om comparison for the derivative in a global
+conformally flat chart. Section~\ref{sec:xp-screens} estimates
+separating area at fixed charge and capacity on arbitrary bridges.
+Sections~\ref{sec:xp-topology}--\ref{sec:xp-variation} prove
+sharpness and give examples with either sign of the derivative
+at $3$.
+
+\subsection{Relation to earlier work}
+
+\lead{A question about varying the exponent.}
+\href{https://arxiv.org/pdf/2305.19784v4\#page=5}{Mazurowski
+and Yao, Remark~8, pp.~5--6}~\cite{1} ask whether their normalized
+capacity $f(p)$ is monotone on a fixed asymptotically flat
+three-manifold. By their
+\href{https://arxiv.org/pdf/2305.19784v4\#page=4}{Definition~5}~\cite{1}
+the numerator in the capacity ratio is $4\pi K_p$ and the
+denominator $4\pi I_p^{1-p}$ in our exterior notation.
+Thus their $f(p)$ is exactly $2d_p$. Theorem~\ref{thm:xp-main}
+answers this question in the decreasing direction for connected
+minimal boundary and $H_2(M,\partial M;\mathbb Z)=0$.
+Indeed, by duality on a truncation with outer cut $S_R$,
+$H_2(M,\partial M;\mathbb Z)\cong H^1(M_R,S_R;\mathbb Z)
+\cong H^1(M_R;\mathbb Z)$, whose rank is $b_1$.
+With several boundary components this vanishing alone does not
+force connectedness of levels near the ground, as shown in
+Section~\ref{sec:xp-topology}. All numbered references to
+Mazurowski and Yao here refer to the cited preprint versions.
+
+\lead{Fixed exponents.}Harmonic level comparisons with
+Schwarzschild appear in
+\href{https://arxiv.org/pdf/2512.17222\#page=5}{Miao, Theorem~1.5}~\cite{2}
+on a punctured space, in
+\href{https://arxiv.org/pdf/2509.07608\#page=2}{Sun, Theorem~1}~\cite{3}
+with endpoint assumptions, and in
+\href{https://arxiv.org/pdf/2504.04093\#page=3}{Oronzio,
+Theorem~1.1}~\cite{4} for a minimal-boundary exterior.
+For $1<p<3$ the Schwarzschild reference, its beta integral and
+monotonicity formulas for exterior potentials occur in
+\href{https://arxiv.org/pdf/2306.00744\#page=4}{Xia, Yin and Zhou,
+Theorems~1.1--1.5}~\cite{5}. See also
+\href{https://arxiv.org/pdf/2305.19784\#page=4}{Mazurowski and Yao,
+Theorems~3--4 and Corollary~6}~\cite{1} for the sharp mass comparison,
+and \href{https://arxiv.org/pdf/2305.01453\#page=12}{Benatti,
+Fogagnolo and Mazzieri, Proposition~2.13}~\cite{6} for the estimate from
+inverse mean curvature flow.
+\href{https://arxiv.org/pdf/2609.09813\#page=2}{Park,
+equations~(1.3)--(1.7)}~\cite{7} minimizes normalized exterior capacities
+over outward-minimizing surfaces. We hold the metric and Dirichlet
+data fixed throughout the change of exponent.
+
+\lead{The level inequality.}For smooth foliations at $n=1$ the
+differential inequality used here is
+\href{https://arxiv.org/pdf/2305.19784\#page=5}{Mazurowski and
+Yao, equation~(5)}~\cite{1}, in the potential itself as level coordinate.
+Their paper also develops monotonicity at regular values using
+smooth approximations.
+\href{https://arxiv.org/pdf/2411.06462\#page=2}{Benatti, Pluda
+and Pozzetta, Theorems~1.1 and 1.3}~\cite{8} prove weak formulas and
+a Gauss--Bonnet theorem for almost every level in the range
+$1\le p\le2$. Our proof keeps the bound on the number of
+components on smooth approximants. It gives the scalar
+distributional inequality needed here through $p=3$ without
+assigning a topology to a singular level.
+
+\lead{The endpoints.}
+\href{https://arxiv.org/pdf/2012.09490\#page=5}{Fogagnolo and
+Mazzieri, Theorem~1.2}~\cite{9} identify the $p\downarrow1$ limit with
+the area of a minimizing hull under their ambient hypotheses.
+\href{https://arxiv.org/pdf/2610.25444\#page=1}{Park}~\cite{10} studies
+higher orders at a strictly stable outermost minimal boundary.
+We include a direct argument for the infimum of separating areas.
+For reduced conformal modulus and logarithmic capacity on Euclidean
+exteriors see \href{https://arxiv.org/pdf/1309.3648\#page=2}{Xiao,
+equations~(1.4)--(1.7) and Theorem~2.1}~\cite{11}.
+\href{https://arxiv.org/pdf/2410.09626\#page=19}{Mazurowski and
+Yao, Proposition~28 and Theorem~29}~\cite{12} treat an exterior harmonically
+flat near infinity. Their Appendix~A asks for the corresponding
+logarithmic and gradient asymptotics on a general asymptotically
+flat end. Theorem~\ref{thm:xp-limits} addresses this question by
+a finite-energy estimate on the conformally rescaled ends.
+Section~\ref{sec:xp-second} obtains the next coefficient in
+the critical expansion by projecting a vector field determined
+by $U$ onto a closed space of gradients.
+
+\lead{Related working papers.}The author's
+\href{https://github.com/Lagrangian-Labs/wormholes-and-white-holes/blob/cab0375b28ac6f58fbe6d3d330073db28c39582f/papers/Mean-radius.pdf}{\emph{Mean radius, charge and conformal capacity between two ends}}
+and
+\href{https://github.com/Lagrangian-Labs/wormholes-and-white-holes/blob/cab0375b28ac6f58fbe6d3d330073db28c39582f/papers/Area-charge-capacity.pdf}{\emph{Area, charge and capacity between two ends}}
+(Lagrangian Labs, 2026) contain the harmonic-radius comparison
+\eqref{eq:xp-harm} and the subcritical separating-area bound
+\eqref{eq:xp-screenD}, respectively, under stronger decay assumptions.
+We give proofs here in the larger asymptotic class. The
+separating-area bound is extended to the critical exponent with
+rigidity. The change-of-exponent theorem itself is independent of
+the charged comparisons and inverse mean curvature flow.
+
+\section{Methods}\subsection*{Potentials and their fluxes}
+\label{sec:xp-pot}
+
+We use normalized volume and surface integrals with factor
+$1/(4\pi)$ indicated explicitly. Say that a divergence-free
+field has unit flux if the outward flux at the positive end
+is $4\pi$. At the other end or over the entire grounded
+boundary its outward flux is then $-4\pi$. Equivalently,
+$\fintM X\cdot\nabla f\,\dd V=1$ for every test function
+in \eqref{eq:xp-energy}. Only normal matching is necessary
+when such a field is assembled across an interface.
+
+\subsection{Existence and elementary regularity}
+
+We recall the local estimates used below. In a coordinate ball
+where the metric has a uniform ellipticity constant and a uniform
+H\"older bound, the interior $C^{0,\beta}$ norm of the gradient of
+a $p$-harmonic function on a smaller ball is bounded by the
+$L^p$ norm of its gradient on the larger one. Here $p$ is fixed.
+We use \href{https://arxiv.org/pdf/1507.03874\#page=6}{Julin,
+Liimatainen and Salo, Proposition~2.4}~\cite{13}, applied to the metric
+divergence equation in coordinates. Testing with
+$\chi^p(u-c)$ for a cutoff $\chi$ and a constant $c$ gives
+\[
+ \int \chi^p|\nabla u|^p\dd V\le p^p\int |u-c|^p|\nabla\chi|^p\dd V .
+\]
+At a smooth boundary with constant trace, subtract that trace
+and reflect oddly in boundary normal coordinates, reflecting the
+metric evenly. The extended metric is Lipschitz and the reflected
+solution is weakly $p$-harmonic, as follows by testing with the
+difference of a test function and its reflection. This gives
+$C^{1,\beta}$ regularity up to the boundary. Wherever the gradient
+is nonzero the original equation is locally uniformly elliptic
+and the solution is smooth, up to a smooth constant boundary
+by boundary regularity.
+
+We also use the strong maximum principle and the interior ball
+lemma in their elementary $p$-harmonic form. On a small geodesic
+annulus $b/2<\rho<b$ the function
+$\exp(-A\rho)-\exp(-Ab)$ is a subsolution for $A$ large,
+since $(p-1)A\ge\Delta\rho$. Comparing a positive solution
+with a small multiple gives a nonzero derivative at a zero on
+the outer sphere. This rules out an interior zero of a
+nonnegative nonconstant solution by using an internally
+tangent ball in the positive set. One can always shorten a
+minimizing segment to obtain such a ball inside a normal
+neighborhood. In particular each interior value $s$ of
+a nonconstant $p$-harmonic function occurs at a noncritical point.
+Apply the same argument to $s-u$ in a ball in $\{u<s\}$
+tangent to $\{u=s\}$.
+
+For $1<p<3$, minimize the strictly convex Dirichlet integral
+on compact truncations with the specified data. The gradients
+have uniformly bounded $p$-energy by a fixed competitor and
+the potentials lie between zero and one. Near either end let
+$v$ be the difference from the limiting value, with sign chosen
+so $v\ge0$. For $0<\eta<a_p$, $r^{-\eta}$ is $p$-superharmonic
+for $r$ large. Indeed the leading Euclidean expression is
+\[
+ \Delta_p r^{-\eta}=\eta^{p-1}\big((\eta+1)(p-1)-2\big)
+                     r^{-(\eta+1)(p-1)-1},
+\]
+and the relative error is $O(r^{-\tau})$ by \eqref{eq:xp-AF}.
+The comparison principle bounds $v$ by a fixed multiple of
+$r^{-\eta}$, independently of the truncation. Local compactness
+now gives a weakly $p$-harmonic limit $u_p$ with the required
+end behavior. Lower semicontinuity against every eventually
+constant competitor and the clipping argument prove minimality.
+Strict convexity gives uniqueness and $0<u_p<1$ in the interior.
+In particular $K_p>0$.
+
+Testing the equation by functions of $u_p$ and using coarea gives
+\begin{equation}
+ \fints z^{p-1}\dd S=K_p\quad\text{for a.e. }s,\qquad
+ \flux_p=K_p^{-1}|\nabla u_p|^{p-2}\nabla u_p .
+ \label{eq:xp-flux}
+\end{equation}
+In fact the distributional derivative of the left side vanishes
+and its integral over $(0,1)$ is $K_p$. The field $\flux_p$
+has unit flux, as seen by testing it against a smooth function
+of $u_p$ making the full transition on an interior interval.
+The normalized area integrals and the probabilities in
+\eqref{eq:xp-L} can therefore ignore critical points.
+For any locally Lipschitz potential the critical part has zero
+surface measure for almost every label by coarea.
+
+\subsection{Varying the exponent without differentiating the solution}
+
+Every unit-flux field $X$ gives, by H\"older, for $1<q<3$
+\begin{equation}
+ D_q\le\fintM |X|^{q'}\dd V,\qquad q'=\frac q{q-1}.
+ \label{eq:xp-dual}
+\end{equation}
+Equality holds for $X=\flux_q$. The same fact holds on a compact
+condenser, including at $q=3$, by the identical argument.
+For fixed $p$, the estimates on rescaled annuli and the preceding
+barriers give $z=O(r^{-1-\eta})$ for every $\eta<a_p$ with
+$\eta>0$. Choose $\eta$ so that $p(1+\eta)>3$.
+Then $z\in L^{p-\epsilon}\cap L^{p+\epsilon}$ for some
+$\epsilon>0$. In a neighborhood of $p$ we have
+\[
+ \left(\fintM|\flux_p|^{q'}\dd V\right)^{1-q}
+           \ \le\ K_q\ \le\ \fintM z^q\,\dd V .
+\]
+Both bounding functions are differentiable in $q$ by the
+integrability just proved, since $(p-1)q'$ tends to $p$.
+They agree at $p$ and their difference has a minimum there.
+Consequently $K_p$ is differentiable and
+\begin{equation}
+ K_p'=\fintM z^p\log z\,\dd V ,
+ \label{eq:xp-derivative}
+\end{equation}
+with the continuous value zero used at $z=0$.
+This requires no gradient estimates uniform in the exponent.
+The same primal and dual comparison for $p$ near one appears in
+\href{https://arxiv.org/pdf/2610.25444\#page=17}{Park, Lemma~4.3,
+equation~(4.13)}~\cite{10}. Here $p(1+a_p)=2p/(p-1)>3$
+supplies the local integrability margin at every interior exponent,
+including for the two-ended problem.
+
+\subsection{The lower endpoint and compactness of separating cuts}
+
+We show that $\lim_{p\downarrow1} K_p=\Amin/(4\pi)$.
+Testing across a thin fixed collar of any separator and taking
+$p\downarrow1$ before shrinking the collar gives the upper limit.
+Conversely, for any admissible function constant near the ends,
+its normalized total variation is at least $\Amin/(4\pi)$.
+This follows for smooth functions by coarea and Sard's theorem.
+For Lipschitz functions first clip as above to make them constant
+also near the grounded boundary, then smooth on a compact set
+and let the clipping parameter tend to zero.
+
+Let $p_j\downarrow1$ realize the lower limit of $K_p$. On
+an end put $R_i=2^iR_*$ with $R_*$ fixed large and
+$B_i=\{R_i<r<2R_i\}$. Passing to a diagonal subsequence, the
+energies $E_{j,i}=\int_{B_i}|\nabla u_{p_j}|^{p_j}\dd V$
+tend to $E_i$ for each $i$ on each end. The sequence $(E_i)$
+is summable by the uniform energy bound. Let $v_j$ be the
+absolute difference of $u_{p_j}$ from its end value.
+Integration along rays to infinity followed by H\"older on
+each annulus gives
+\begin{equation}
+ R_i^{-1}\int_{B_i}v_j\,\dd V\ \le\
+ C R_i^2 \sum_{l\ge i} R_l^{\,1-3/p_j} E_{j,l}^{1/p_j}.
+ \label{eq:xp-annulus}
+\end{equation}
+Indeed the integral of $|\partial_r u_{p_j}|$ in $\dd r\,\dd\Omega$
+over $B_l$ is bounded by $C R_l^{-2}$ times its volume integral.
+For $p_j\le3/2$ the sum at fixed $i$ admits a summable
+majorant. Thus the upper limit in $j$ is at most
+$C\sum_{l\ge i}2^{-2(l-i)}E_l$, which tends to zero as
+$i\to\infty$.
+
+Cut $u_{p_j}$ off to the prescribed constants on $B_i$ with
+cutoff derivatives bounded by $C/R_i$. Its resulting total
+variation is bounded by the original $L^1$ gradient integral
+on the fixed region out to $2R_i$, plus the errors in
+\eqref{eq:xp-annulus} times a fixed constant. For fixed $i$,
+H\"older bounds the normalized original integral by
+\[
+ \left(\frac{\operatorname{Vol}(M_{2R_i})}{4\pi}\right)^{1-1/p_j}
+                      K_{p_j}^{1/p_j},
+\]
+where $M_{2R_i}$ here denotes the truncation in radius.
+Taking $j\to\infty$ and then $i\to\infty$ proves the reverse
+bound. The infimum $\Amin$ is positive. For example, the bounded
+unit field $\flux_2$ gives a uniform positive lower bound on
+the area of each separator by flux. Finally
+$I_p^{1/a_p}\to1/4$ by the maximum of $\zeta(1-\zeta)$ on
+$[\zeta_0,1]$. Equation~\eqref{eq:xp-d} proves the first
+endpoint assertion of Theorem~\ref{thm:xp-limits}.
+
+\section{Results}\subsection*{Logarithmic growth and end expansions}
+\label{sec:xp-ends}
+
+No curvature assumption is made in this section. Write $M_R$
+for the compact region cut at radius $R$ on all ends. Put
+$\rho=\log r$ and choose a smooth positive conformal multiple
+$\bar g$ of $g$ that equals $r^{-2}g$ on the ends. Thus
+\[
+ \bar g=g_0+O_1(\e^{-\tau\rho}),\qquad
+ g_0=\dd\rho^2+\roundg ,
+\]
+where the derivatives here are on the product cylinder. We use
+$D$ for its differential, product norms unless marked otherwise
+in computations on the cylinder, and $\langle\cdot\rangle$ for
+the average over $\sph$ with measure $\dd\Omega/(4\pi)$.
+
+\subsection{A unit-flux potential at the critical exponent}
+
+Set $R=\e^T$ and $\mathscr R_T=K_{3,R}^{-1/2}$. Multiply
+the minimizing $3$-harmonic potential on $M_R$ by $\mathscr R_T$.
+On a bridge subtract a constant to give the result $U_T$ mean
+zero in a fixed interior ball. On an exterior keep zero boundary
+trace. Its normalized $3$-energy is $\mathscr R_T$ and the flux
+of $|\bar\nabla U_T|\bar\nabla U_T$ through each outward end
+slice, divided by $4\pi$, is $\sigma=\pm1$. Both energy and
+the flux form are invariant under the conformal change.
+In the exterior case $U_T\ge0$, and the limiting solution below
+is positive in the interior by its nonzero flux and the strong
+maximum principle.
+
+First $\mathscr R_T\le kT+C$ by the compact version of
+\eqref{eq:xp-dual}. Use a field for $\bar g$ whose flux
+form on each cylinder is $\sigma\,\dd\Omega$. On the core
+solve the harmonic Neumann problem with matching normal
+fluxes and compensating total flux through any ground.
+Compatibility is precisely vanishing total flux. On each
+cylinder the normalized $3/2$-power integral of this field
+per unit length is $1+O(\e^{-\tau\rho})$.
+
+Now fix a cylinder and set $P=DU_T$, $x=|P|$,
+$y=\sigma\partial_\rho U_T$. The elementary identity
+\[
+ x^3-\tfrac32xy+\tfrac12
+   =(x-1)^2(x+\tfrac12)+\tfrac32x(x-y)
+   \ \ge\ c\big(|P-\sigma\dd\rho|^2+|P-\sigma\dd\rho|^3\big)
+\]
+follows using $|P-\sigma\dd\rho|^2=(x-1)^2+2(x-y)$
+and separating $x<1/2$ from $x\ge1/2$.
+The signed unit flux differs from $\langle xy\rangle$ by
+at most $C\e^{-\tau\rho}\langle x^2\rangle$.
+The energy per unit length differs from $\langle x^3\rangle$
+by at most $C\e^{-\tau\rho}\langle x^3\rangle$.
+Since $x^2+x^3\le C(1+|P-\sigma\dd\rho|^3)$, we can absorb
+the term involving the cube beyond a fixed $\rho_0$.
+The energy per unit length is therefore at least one plus
+a positive multiple of the averaged excess on the right
+minus $C\e^{-\tau\rho}$. Integration gives
+\begin{equation}
+ \int_{M_{\exp(\rho_0)}}|\bar\nabla U_T|_{\bar g}^3\dd V_{\bar g}
+  +\sum_{\rm ends}\int_{\rho_0}^T
+     \left\langle |P-\sigma\dd\rho|^2+|P-\sigma\dd\rho|^3\right\rangle
+      \dd\rho\le C .
+ \label{eq:xp-cylinder}
+\end{equation}
+
+By the local estimates of Section~\ref{sec:xp-pot} and
+Poincar\'e with the chosen normalization, a subsequence
+converges in $C^1$ on compact sets to a $3$-harmonic
+function $U$. Its normalized fluxes persist, as does
+\eqref{eq:xp-cylinder} with infinite upper limits.
+The gradient has uniformly bounded H\"older norm on translated
+unit slabs by the same estimates. The finite square integral
+implies $DU-\sigma\dd\rho\to0$ uniformly, since otherwise
+disjoint balls of fixed radius would each cost a positive
+amount. We next improve this convergence.
+
+\subsection{The subcritical leading term}
+
+For $1<p<3$ let $v$ be $u_p$ or $1-u_p$, chosen to have
+limit zero at a given end. We record the leading asymptotic
+before giving a common decay estimate for all exponents.
+Compare \href{https://arxiv.org/pdf/2207.08607\#page=3}{Benatti,
+Fogagnolo and Mazzieri, Theorems~1.1 and 3.1}~\cite{14} for capacitary
+potentials on asymptotically conical manifolds.
+
+Write $a=a_p$ and fix $0<\eta<\tau$. The two functions
+$r^{-a}(1\pm r^{-\eta})$ are respectively a subsolution
+and a supersolution for large $r$. For the Euclidean metric
+their inward radial fluxes are
+$[a\pm(a+\eta)r^{-\eta}]^{p-1}$.
+Thus the leading terms in their $p$-Laplacians have signs
+$\pm$ and order $r^{-3-\eta}$, while the metric errors are
+$O(r^{-3-\tau})$. By comparison on the exterior, the
+minimum of $v$ divided by the subsolution on a coordinate
+sphere is nondecreasing with radius. The maximum of $v$
+divided by the supersolution is nonincreasing. Comparison
+at infinity uses the common zero limit, or an additive
+constant sent to zero. The limiting ratios $c_-,c_+$ are
+positive and finite.
+
+The functions $R^a v(Rx)$ on fixed Euclidean annuli are
+uniformly bounded and subconverge in $C^1_{\rm loc}$ on the
+punctured space to a Euclidean $p$-harmonic function.
+It lies above $c_-|x|^{-a}$ and touches it on the unit
+sphere. At any contact both gradients agree and are nonzero.
+The difference solves a uniformly elliptic equation locally
+there, by linearization along the segment of the gradients.
+The strong minimum principle makes the contact set open,
+so equality holds everywhere. Thus $c_-=c_+=c$ and the
+whole family converges. Computing the end flux yields
+\begin{equation}
+ r^a v\longrightarrow c=\frac{K_p^{1/(p-1)}}a,\qquad
+ D(r^a v)\longrightarrow0 .
+ \label{eq:xp-leading}
+\end{equation}
+
+\subsection{A rate on the cylinder}
+
+We prove that for some $\delta>0$ depending on the metric and
+the fixed exponent, the errors in \eqref{eq:xp-leading} are
+$O(r^{-\delta})$. For $p=3$ we prove $U=\sigma\rho+A+
+O_1(\e^{-\delta\rho})$ in cylinder variables on each end.
+This rate makes the later subtractions of divergent integrals
+absolutely convergent.
+
+For $p<3$ put $w=r^a v-c$ and $b=-ac$. For $p=3$ set
+$a=0$, $w=U-\sigma\rho$ and $b=\sigma$.
+In both cases $b\ne0$ and $Dw,a w$ tend uniformly to zero.
+The coordinate flux density, using the product volume, is
+\[
+ F=\frac{\dd V_{\bar g}}{\dd V_{g_0}}\,
+       |P|_{\bar g}^{p-2}\bar g^{-1}P,\qquad
+ P=b\,\dd\rho+Dw-a w\,\dd\rho .
+\]
+It satisfies $\diver_{g_0}F=0$. For $p<3$ the factors from
+the conformal change and the derivative of $v$ cancel since
+$a(p-1)=3-p$. Put $F_0=|b|^{p-2}b\,\partial_\rho$.
+The flux identities give
+$\langle(F-F_0)^\rho\rangle=0$.
+Taylor expansion, identifying vectors and covectors by $g_0$,
+gives
+\begin{align}
+ |b|^{2-p}(F-F_0)
+   &=(p-1)(w_\rho-aw)\,\partial_\rho
+                         +\nabla_{\sph}w+\mathcal R,\nonumber\\
+ |\mathcal R|&\le C\big(|Dw|^2+a^2w^2+\e^{-\tau\rho}\big).
+ \label{eq:xp-expand}
+\end{align}
+For all sufficiently large $\rho$ we have
+\begin{equation}
+ a^2\langle w^2\rangle
+       \le C\langle|Dw|^2\rangle+C\e^{-2\tau\rho}.
+ \label{eq:xp-mean}
+\end{equation}
+Indeed, spherical Poincar\'e controls the variance. The
+averaged radial equation controls
+$a|\langle w\rangle|$ by
+$|\langle w_\rho\rangle|+C\langle|\mathcal R|\rangle$.
+Squaring and using uniform smallness of $Dw,a w$ absorbs
+the multiple of $a^2\langle w^2\rangle$. The estimate
+is automatic when $a=0$.
+
+Let $\chi$ be supported in $[T,S+1]$, one on $[T+1,S]$,
+with $|\chi'|\le2$ and $S>T+2$. Test
+$\diver_{g_0}(F-F_0)=0$ against
+$\chi^2(w-\langle w\rangle)$. The derivative of the average
+contributes zero by the flux identity. Hence with
+$E=\langle|Dw|^2+a^2w^2\rangle$,
+\begin{equation}
+ \int \chi^2 E\,\dd\rho\le
+ C\left(\int_T^{T+1} E\,\dd\rho+\int_S^{S+1} E\,\dd\rho
+                                  +\e^{-2\tau T}\right).
+ \label{eq:xp-slab}
+\end{equation}
+For clarity, the principal terms before estimating are
+$\chi^2((p-1)w_\rho^2+|\nabla_{\sph}w|^2)$ and the mixed
+term $-(p-1)a\chi^2w w_\rho$. Integrate the latter by
+parts onto $\chi$ when $a>0$. The cutoff terms involving
+$w-\langle w\rangle$ are bounded by the two edge integrals
+and the exponential error by Poincar\'e and
+\eqref{eq:xp-expand}. Finally the integral of
+$\chi^2|\mathcal R||Dw|$ is bounded by an arbitrarily
+small multiple of $\int\chi^2 E$ plus $C\e^{-2\tau T}$
+for $T$ large. Equation~\eqref{eq:xp-mean} permits absorption
+and proves \eqref{eq:xp-slab}.
+
+Send $S\to\infty$ using $E\to0$.
+The tail $B(T)=\int_T^\infty E\,\dd\rho$ is finite, and
+$B(T+1)\le\theta B(T)+C\e^{-2\tau T}$ for some $\theta<1$.
+Iteration gives exponential decay. Uniform H\"older bounds
+on $Dw$ and $aw$ follow from the local estimates on rescaled
+annuli for $p<3$ and from \eqref{eq:xp-cylinder} for $p=3$.
+Their supremum therefore decays exponentially as well. Indeed
+a value of size $h$ forces a comparable value on a ball
+of radius $c h^{1/\beta}$ for a fixed H\"older exponent
+$\beta>0$. At $p=3$ integration along the cylinders gives
+a limit $A$ of $w$, independent of angle by the derivative
+bound. We have proved
+\begin{equation}
+ v=c r^{-a}(1+O_1(r^{-\delta}))\quad(p<3),\qquad
+ U=\sigma\log r+A+O_1(r^{-\delta})\quad(p=3)
+ \label{eq:xp-asym}
+\end{equation}
+in the original end coordinates.
+
+\subsection{Determining the constants}
+
+On a bridge shift $U$ by a constant so that $A_++A_-=0$.
+On an exterior retain the zero trace. Set $\xi=\exp(-A_+)$.
+This gives \eqref{eq:xp-log}. Given two potentials with the
+same logarithmic slopes and possibly different constants,
+integrate the pairing of their gradient difference with
+the difference of their $3$-fluxes on $M_R$. On each end
+the constant part of the potential difference pairs with
+zero total flux difference. The remaining terms tend to
+zero by \eqref{eq:xp-asym}. Strict monotonicity of
+$P\mapsto |P|P$ gives equality of gradients. The chosen
+normalizations fix the remaining additive constant.
+
+All sufficiently far levels of $U$ are regular spheres
+by \eqref{eq:xp-asym}. Between two such levels at opposite
+ends, or from the grounded boundary to one far level,
+the normalized modulus is the potential jump.
+Indeed the normalized cubed gradient integral equals
+the jump by the unit flux, and rescaling gives the
+minimizer with unit jump. Bracket each coordinate sphere
+between levels with values $\sigma\log(R/\xi)\pm C R^{-\delta}$.
+Extending competitors by constants gives monotonicity under
+enlargement and hence
+\begin{equation}
+ K_{3,R}^{-1/2}=k\log(R/\xi)+O(R^{-\delta}).
+ \label{eq:xp-mod}
+\end{equation}
+Different radii on the ends give the sum of the corresponding
+logarithms. Two asymptotically flat radial coordinates have
+ratio tending to one, since each is asymptotic to the distance
+from a fixed compact region by comparison with Euclidean
+lengths outside large balls. Thus the same bracketing gives
+chart independence. Conformal invariance of $3$-energy proves
+the claimed invariance of $\xi$ in common end coordinates,
+or by the same bracketing when the new lengths are
+asymptotically equal to the old ones.
+
+\section{A differential inequality on all interior labels}
+\label{sec:xp-levels}
+
+Here $u=u_p$ for $1<p<3$ or $u=U$ for $p=3$.
+Use $s$ for a label in either problem, and $z=|\nabla u|$.
+Write $\int_s f$ for $(4\pi)^{-1}\int_{\{u=s,\ z>0\}}f\,\dd S$,
+using the analogous convention on approximants. Let
+\[
+ L=\int_s z^2,\qquad
+ a=\frac{3-p}{p-1},\qquad c_p=\frac1{p-1}-\frac14 .
+\]
+At $p=3$ one has $L=1$ almost everywhere by testing the weak
+equation with functions of $U$ and using the unit flux on the
+ends. At a noncritical point let $N=\nabla u/z$,
+$H=\diver N$ and $\mathring{\mathrm{II}}$ be the traceless
+second fundamental form. We take mean curvature positive
+on an outward round sphere. For $p=3$ the open label range is
+$\mathcal I$ and every occurrence of $Y$ uses the noncritical part
+of the level.
+
+\begin{lemma}[Weak level equations]\label{lem:xp-weak}
+On compact subintervals of the open label range there is
+a function $J\in L^2_{\rm loc}$ such that, in distributions,
+\begin{equation}
+ L'=-aJ\quad(1<p<3),\qquad
+ Y'=-J/2\quad(p=3).
+ \label{eq:xp-first}
+\end{equation}
+The continuous representative of $L$ is strictly positive.
+In particular $L$ and, at $p=3$, $Y$ belong to $H^1_{\rm loc}$.
+On every interval of regular values $J=\int_s Hz$.
+If $R_g\ge0$, then
+\begin{equation}
+ J'\le n-c_p J^2/L .
+ \label{eq:xp-J}
+\end{equation}
+More precisely, for every smooth function $f$ of the label,
+\begin{align}
+ J'&\le n-2c_p f J+c_p f^2 L-\int_s
+     \Big(\mathcal B+c_p(H-fz)^2\Big),\label{eq:xp-Jfull}\\
+ \mathcal B&=\tfrac12R_g+\tfrac12|\mathring{\mathrm{II}}|^2
+                         +|\nabla_{\Sigma}\log z|^2 .
+ \nonumber
+\end{align}
+The last surface integral is understood by coarea on the open
+noncritical set.
+\end{lemma}
+
+\begin{proof}
+\lead{Smooth approximants.}Fix a closed interval in the open
+label range. Truncate far enough that the traces of $u$ lie
+strictly on opposite sides of the interval, with uniform
+margins, on the appropriate boundary pieces. At $p=3$ the
+end traces need not be constant. All artificial cuts are chosen
+in the noncritical end regions of \eqref{eq:xp-asym}, so their
+Dirichlet data are smooth. On this fixed region let $v$
+solve the regularized problem
+\[
+ \diver\left((|\nabla v|^2+\epsilon^2)^{(p-2)/2}\nabla v\right)=0,
+                     \qquad v=u\quad\text{on the boundary}.
+\]
+This type of approximation is used in
+\href{https://arxiv.org/pdf/2306.00744\#page=11}{Xia, Yin
+and Zhou, Section~3.2}~\cite{5}. Strict convexity and the energy
+bound obtained by testing against $u$ give convergence
+to $u$ weakly in $W^{1,p}$ as $\epsilon\downarrow0$.
+Indeed the regularized integrand dominates $|\nabla v|^p$
+and on the fixed competitor converges in integral.
+For interior estimates, $v(x)+\epsilon y$ is $p$-harmonic
+on the product with a unit interval. The local estimates
+of Section~\ref{sec:xp-pot} give $C^1_{\rm loc}$ convergence,
+and then smooth convergence on compact subsets of
+$\{|\nabla u|>0\}$. Each $v$ is smooth in the interior.
+Apply convergence on slightly inset cuts with the same margins,
+then the maximum principle on the intervening collars.
+Thus all the relevant levels stay in a fixed interior compact set.
+
+A regular level of $v$ in the chosen interval has at most $n$
+components. The high side is connected since every component
+must meet the high boundary by the maximum principle. Similarly
+the low side has at most one component on a bridge and at most
+$m$ on an exterior. If there are $j$ surfaces and $l$ low
+components, select one surface incident to each low component.
+For each of the $j-l$ remaining surfaces, cross it from the high
+side and return through the selected surface of the same low
+component. Paths within the open sides close the loops.
+Their intersection matrix with the $j-l$ remaining surfaces
+is the identity after choosing orientations. Thus $j-l\le b_1$.
+These pairings use compact two-sided hypersurfaces in the interior
+of $M$. For instance, integration of a closed one-form supported
+in a tubular neighborhood of each such surface, equal there to
+a smooth normalized bump times the normal coordinate differential,
+computes its signed intersection number.
+
+\lead{Divergence inequalities.}Temporarily use $z,N,H$ for
+the approximating function $v$. Put
+\[
+ \beta=1+(p-2)\frac{z^2}{z^2+\epsilon^2},\qquad
+ a_\epsilon=2/\beta-1,\qquad c_\epsilon=1/\beta-1/4,
+ \qquad L_\epsilon=\int_s z^2,\quad J_\epsilon=\int_s Hz .
+\]
+The equation implies $N(z)=-Hz/\beta$. The divergence of
+$z\nabla v$ gives the first formula below, and that of
+$z\log z\,\nabla v$ gives the second for
+$Y_\epsilon=\int_s z^2\log z$,
+\begin{align}
+ L_\epsilon'&=-\int_s a_\epsilon Hz,\nonumber\\
+ Y_\epsilon'&=-\int_s (a_\epsilon\log z+1/\beta)Hz.
+ \label{eq:xp-approxd}
+\end{align}
+Both vector fields extend as $C^1$ fields with value zero
+at gradient zeros. These formulas follow distributionally by
+testing with functions of $v$ and using coarea.
+
+The field $X=(\Delta v)N-\nabla z$ satisfies $X\cdot N=Hz$.
+Where $z>0$, Bochner and the Gauss equation give
+\begin{align}
+ \diver X&=(\Delta v)H
+     -\frac{|\nabla^2v|^2-|\nabla z|^2}{z}-z\Ric(N,N)
+       \label{eq:xp-boch}\\
+ &=z\left(K_{\Sigma}-\mathcal B-c_\epsilon H^2\right),\nonumber
+\end{align}
+where $K_{\Sigma}$ is Gauss curvature.
+For the distributional inequality multiply $X$ by a smooth
+nondecreasing cutoff $\chi_\delta(z)$ that vanishes up to
+$\delta$ and equals one from $2\delta$ on. The extra term is
+nonpositive since
+\[
+ \nabla z\cdot X=-\beta N(z)^2-|\nabla_{\Sigma}z|^2 .
+\]
+For fixed $\epsilon$ the positive part of \eqref{eq:xp-boch}
+is bounded on compact sets away from and up to the zero set,
+since $\Delta v=(1-\beta)N(z)=O_\epsilon(z^2)$ and
+$z|H|$ is bounded. The negative part is locally integrable
+on $\{z>0\}$ even across its frontier. Indeed for a nonnegative
+spatial test $\phi$,
+\[
+ -\int\chi_\delta X\cdot\nabla\phi\,\dd V
+             \le \int\phi\chi_\delta\diver X\,\dd V .
+\]
+Bound the left side in absolute value using boundedness of
+$X$ and let $\delta\downarrow0$ with $\phi$ equal to one
+on the desired compact set. The middle numerator in
+\eqref{eq:xp-boch} is
+$z^2|\mathrm{II}|^2+|\nabla_\Sigma z|^2$.
+This also gives local integrability of $z|K_\Sigma|$
+and $zH^2$. Testing with nonnegative functions of $v$,
+passing to the limit and applying coarea, Sard's theorem
+for $v$ and Gauss--Bonnet on its regular levels proves
+\begin{equation}
+             J_\epsilon'\le n-\int_s(\mathcal B+c_\epsilon H^2).
+ \label{eq:xp-approxb}
+\end{equation}
+The normalization here is
+$(4\pi)^{-1}\int K_\Sigma\,\dd S=\chi(\Sigma)/2\le n$.
+One only applies Gauss--Bonnet after sending $\delta$ to zero
+at fixed $\epsilon$. The cutoff need not be constant along a level.
+
+\lead{Uniform estimates.}The coefficient $c_\epsilon$ is bounded
+below by a positive constant. The negative part of the scalar
+curvature term contributes a uniformly bounded local $L^1$
+error by coarea and the compact $C^1$ bounds. For a smooth
+compactly supported label cutoff $\chi$,
+\eqref{eq:xp-approxb} gives
+\[
+ c\int\chi^2\int_s H^2\,\dd s
+       \le C_\chi + 2\int |\chi\chi' J_\epsilon|\,\dd s .
+\]
+Use $J_\epsilon^2\le L_\epsilon\int_s H^2$ and absorb half
+of the left side. The remaining integral of
+$|\chi'|^2 L_\epsilon$ is uniformly bounded by coarea.
+The first identity of \eqref{eq:xp-approxd} now gives local
+$L^1$ bounds on $L_\epsilon'$, and thus local supremum bounds
+on $L_\epsilon$. Applying the same estimates again gives
+local $L^2$ bounds on $J_\epsilon,L_\epsilon'$.
+In particular a subsequence of $L_\epsilon$ converges locally
+uniformly, with limit identified as $L$ by coarea and
+$C^1_{\rm loc}$ convergence of $v$. Through each interior
+label there is a noncritical point of $u$ by the interior
+ball argument. A fixed submersion chart there gives a positive
+lower bound on $L$ on an interval of labels, first a.e.,
+then everywhere by continuity.
+
+\lead{Passing to the limit.}Pass to a weak local $L^2$ limit
+$J$ of $J_\epsilon$. The $L^1$ error from replacing
+$a_\epsilon$ by $a$ in the first line of \eqref{eq:xp-approxd}
+tends to zero. Cauchy--Schwarz reduces it to the bound
+on $\int\!\int_s H^2$ and the vanishing of
+$\int\!\int_s|a_\epsilon-a|^2 z^2$ over compact label intervals.
+The latter follows by coarea and dominated convergence, the
+spatial weight being $z^3$. At $p=3$ the same argument with
+$a_\epsilon\log z+1/\beta-1/2$ applies, since
+$z^3(1+|\log z|^2)$ tends to zero at zero.
+Coarea gives distributional convergence of $Y_\epsilon$ to $Y$.
+This proves \eqref{eq:xp-first} and determines $J$ uniquely
+on overlapping intervals. On a compact interval of regular values,
+smooth convergence in a neighborhood of the levels identifies
+$J=\int_s Hz$. The continuous representatives in this proof are
+the one-dimensional Sobolev representatives. We do not prescribe
+values of a raw surface integral on exceptional singular levels.
+
+For $R_g\ge0$ write
+\[
+ c_\epsilon H^2
+   =2c_p fHz-\frac{c_p^2}{c_\epsilon}f^2z^2
+           +c_\epsilon\left(H-\frac{c_p}{c_\epsilon}fz\right)^2.
+\]
+The first two level integrals pass to the limit weakly by the
+preceding argument and coarea. Keep the last square and
+$\mathcal B$ by Fatou on the noncritical set using smooth local
+convergence there. This proves \eqref{eq:xp-Jfull}.
+Dropping the final nonnegative integral and approximating
+$J/L$ by smooth functions in local $L^2$ proves
+\eqref{eq:xp-J}. No application of Sard's theorem to an
+unregularized $p$-harmonic function is needed.
+\end{proof}
+
+\subsection{Comparison below the critical exponent}
+
+Assume from now through the end of this section that $R_g\ge0$
+and any boundary is minimal. For $1<p<3$,
+Lemma~\ref{lem:xp-weak} gives the distributional inequality
+\begin{equation}
+ L''\ge -a n+\lambda\frac{(L')^2}{L},\qquad
+ \lambda=\frac{c_p}{a}=\frac{5-p}{4(3-p)} .
+ \label{eq:xp-ode}
+\end{equation}
+The model $P_0=n\Lt$ satisfies equality by
+\eqref{eq:xp-model}--\eqref{eq:xp-L}. At each AF endpoint
+$L\to0$ by \eqref{eq:xp-asym}. At a minimal boundary
+$L'(0)=0$ by the interior ball lemma, smoothness near
+the boundary and its vanishing mean curvature.
+
+For a positive solution $P$ of the equality in \eqref{eq:xp-ode}
+put $w=L/P-1$. The tangent inequality
+$(L')^2/L\ge 2(P'/P)L'-(P'/P)^2L$ gives
+\[
+                (P^{2-2\lambda}w')'\ge a n P^{1-2\lambda} w .
+\]
+For a bridge set $P=(1+2\eta)^2P_0((s+\eta)/(1+2\eta))$,
+$\eta>0$. For an exterior set
+$P=(1+\eta)^2P_0(s/(1+\eta))$, so $P'(0)=0$.
+Both functions solve the same equality.
+The positive part of $w$ vanishes near each AF endpoint.
+At a grounded boundary $w'(0)=0$, so no boundary term
+occurs. Testing with the positive part, by approximation in
+$H^1$ or even reflection at the ground, gives $w\le0$.
+Letting $\eta\downarrow0$ proves $L\le n\Lt$.
+
+H\"older applied to the flux on a level also gives, for
+$r_p(s)=\sqrt{|\{u_p=s\}|/(4\pi)}$,
+\begin{equation}
+ K_p\le L_p(s)^{(p-1)/2}r_p(s)^{3-p},
+ \qquad r_p(s)\ge n^{-1/(2a_p)}\Rt(s)
+ \quad\text{for a.e. }s .
+ \label{eq:xp-area-lower}
+\end{equation}
+The inequality holds at every regular value by continuity there.
+
+In fact contact $L=n\Lt$ at a single interior label forces
+equality everywhere. Apply the strong minimum principle to
+$1-L/P_0\ge0$ in the weighted differential inequality above
+with $P=P_0$. On each compact subinterval this follows by
+comparison with the solution of the equality having the same
+endpoint values. This solution is positive inside if either
+endpoint is positive. The same argument at a minimal boundary
+uses even reflection. The asymptotic formula
+\eqref{eq:xp-asym} gives $L/\Lt\to1$ at the AF end, so contact
+requires $n=1$. Take the smooth function $f=J/L=-L'/(aL)$
+in \eqref{eq:xp-Jfull}. The equation for $L$ is now an
+equality, whence on the noncritical set
+$\mathcal B=0$ and $H=f(u)z$ by coarea and continuity.
+Using $N(z)=-Hz/(p-1)$ and the zero tangential derivative of $z$,
+\[
+       \dd\log z=\frac1{3-p}\dd\log\Lt(u).
+\]
+Thus $z/\Lt(u)^{1/(3-p)}$ is a positive constant on each
+component there. Each component is also closed in the interior
+since $\Lt>0$ on interior labels. Connectedness and flux give
+$z=(\Lt(u)/K_p)^{1/(3-p)}$ throughout.
+Section~\ref{sec:xp-rigid} identifies the metric.
+In particular equality in \eqref{eq:xp-area-lower} on
+one regular level already forces Schwarzschild.
+
+\subsection{Comparison at the critical exponent}
+
+Take $p=3$ and $n=1$. The same argument now controls a
+geometric mean of the speed. In the normalization of
+\eqref{eq:xp-Y}, \eqref{eq:xp-J} becomes
+\[
+ Y''\ge-\tfrac12+\tfrac12(Y')^2 .
+\]
+The regular-level inequality for $4\pi J$ in the exterior
+problem appears in
+\href{https://arxiv.org/pdf/2410.09626\#page=5}{Mazurowski
+and Yao, Section~1.2}~\cite{12}, with the critical-value argument in
+\href{https://arxiv.org/pdf/2410.09626\#page=10}{their
+Proposition~19}~\cite{12}. Here we use the integrated logarithmic speed
+and both end normalizations.
+For $W=\exp(-Y/2)$ this implies $W''\le W/4$ in distributions.
+Indeed $J'\le1$ implies $J$ is locally of bounded variation,
+so $Y$ is locally Lipschitz and the product rule applies with
+a measure as the second derivative.
+The function $W_{\rm S}=2\sqrt\xi\cosh(t/2)$ solves equality.
+At the ends $W/W_{\rm S}\to1$ by \eqref{eq:xp-asym} and the
+flux identity, and at a minimal boundary $W'(0)=0$.
+Compare with $(1-\epsilon)W_{\rm S}$ on large finite intervals
+and use even reflection in the exterior case. The minimum
+principle for $-\partial_t^2+1/4$ yields $W\ge W_{\rm S}$.
+In particular
+\begin{equation}
+ Y(t)\le\Ys(t),\qquad
+ \sqrt{|\{U=t\}|/(4\pi)}\ \ge\ \e^{-Y(t)}
+                       \ \ge\ 4\xi\cosh^2(t/2)
+ \label{eq:xp-criticalarea}
+\end{equation}
+for the continuous logarithmic profile and almost every area,
+respectively. The first area inequality uses Jensen on the
+probability measure $z^2\dd S/(4\pi)$.
+
+If $Y=\Ys$ at one interior label then $W=W_{\rm S}$
+everywhere by the strong minimum principle. Equivalently,
+on a finite interval a nonnegative supersolution dominates
+the solution with its two endpoint values, which is strictly
+positive inside if either value is positive. In
+\eqref{eq:xp-Jfull} use the smooth $f=J=-2\Ys'$.
+Equality forces on the noncritical set
+\[
+ \mathcal B=0,\qquad H=J(U)z .
+\]
+These conclusions follow first by coarea and then by
+continuity. Thus the tangential derivative of $z$ vanishes
+and $N(z)=-Hz/2$ gives $\dd\log z=\Ys'(U)\dd U$.
+The ratio $z/\zs(U)$ is constant on each component of the
+noncritical set. The component near the positive end has
+constant one and is closed in the interior since
+$\zs(U)>0$ there. Connectedness gives $z=\zs(U)$ everywhere
+in the interior. This also implies the Schwarzschild rigidity
+proved next.
+
+\section{The derivative and its equality case}
+\label{sec:xp-entropy}
+
+Fix $1<p<3$. By \eqref{eq:xp-derivative}, \eqref{eq:xp-flux}
+and coarea,
+\begin{equation}
+ \frac{\dd}{\dd p}\log K_p
+      =\int_0^1\int_{\Sigma_s}\log z\,\dd\mu_s\,\dd s .
+ \label{eq:xp-fluxlog}
+\end{equation}
+Absolute integrability follows from the two nearby powers of $z$
+used in the derivative proof. The Radon--Nikodym derivative on
+each noncritical level gives
+\begin{equation}
+ \Ent(\mu_s\mid\nu_s)
+     =\log\frac{L_p(s)}{K_p}-(3-p)\int_{\Sigma_s}\log z\,\dd\mu_s .
+ \label{eq:xp-relative}
+\end{equation}
+The relative entropy is nonnegative by convexity of
+$x\log x$, with equality precisely when the two probabilities
+coincide. The logarithm of $L_p$ is locally bounded by
+Lemma~\ref{lem:xp-weak}. At an AF endpoint with distance
+$\epsilon$ in label, \eqref{eq:xp-asym} gives
+$L_p=a_p^2\epsilon^2(1+o(1))$. Indeed the levels are graphs
+with $r=(c/\epsilon)^{1/a_p}(1+o(1))$, relative slope $o(1)$
+and speed $(a_p\epsilon/r)(1+o(1))$. At a ground
+$L_p(0)>0$. Thus all terms of \eqref{eq:xp-relative} are
+integrable in $s$.
+
+Differentiating the reference integral in \eqref{eq:xp-d}
+and using $s=G_p(\zeta)$ gives
+\[
+ \frac{\dd}{\dd p}\log I_p
+     =-\frac2{(p-1)^2}\int_0^1
+                   \log[\zeta(1-\zeta)]\,\dd s .
+\]
+Consequently
+\[
+ -2\log I_p-(3-p)(p-1)(\log I_p)'
+             =\int_0^1\log\Lt(s)\,\dd s .
+\]
+Substitute these formulas into the derivative of
+\[
+ (3-p)\log\ell_p=\log K_p+(p-1)\log I_p-\log n .
+\]
+This proves \eqref{eq:xp-ent}. Under the geometric hypotheses
+of Theorem~\ref{thm:xp-main} both terms in the integrand are
+nonnegative. Thus $\ell_p$ is nonincreasing, giving
+\eqref{eq:xp-main} on the open interval. The endpoint at
+one follows from Section~\ref{sec:xp-pot}.
+
+\subsection{Rigidity of the two derivative formulas}
+\label{sec:xp-rigid}
+
+Suppose first that the derivative of $\ell_p$ vanishes at
+an interior exponent. The two terms in \eqref{eq:xp-ent}
+vanish a.e. Hence $L_p=n\Lt$ by continuity, and equality
+of the level probabilities gives
+\begin{equation}
+ |\nabla u_p|=\left(\frac{n\Lt(u_p)}{K_p}\right)^{1/(3-p)}
+ \label{eq:xp-speedeq}
+\end{equation}
+a.e. on the noncritical set by coarea. It holds everywhere
+there by continuity. The right side is strictly positive at
+each interior label, so this nonempty set is closed as well
+as open in the interior. Thus all interior levels are regular.
+The same noncriticality was shown in Section~\ref{sec:xp-levels}
+from single-label contact in either level comparison.
+By the end expansion a level near infinity is a sphere.
+The flow of $\nabla u_p/|\nabla u_p|^2$ transports it across
+every compact interval of labels, giving a product with
+$\sph$ throughout the interior. In the exterior case the
+flow extends to the boundary by the interior ball lemma.
+In particular $n=1$.
+
+Since $L_p=\Lt$ solves equality in \eqref{eq:xp-ode},
+\eqref{eq:xp-Jfull} with $f=J/L_p$ gives
+$\mathcal B=0$. Therefore $R_g=0$, the levels are totally
+umbilic and the speed is a function of the label.
+The same properties have already been proved at the
+critical exponent in the case $Y=\Ys$.
+
+In either case use the level coordinate $s$ (or $t=U$).
+The mean curvature is also constant on each level, since
+$N(z)=-Hz/(p-1)$ including at $p=3$.
+In the orthogonal flow coordinates,
+$\partial_s g_{\Sigma_s}=2\,\mathrm{II}/z=(H/z)g_{\Sigma_s}$.
+Thus
+\[
+             g=z^{-2}\dd s^2+f(s)^2\gamma ,
+\]
+where $\gamma$ is a fixed metric on $\sph$ of area $4\pi$.
+Scalar flatness forces the Gauss curvature of $\gamma$ to be
+constant. In the distance coordinate $\dd l=\dd s/z$ the scalar
+curvature is
+$2 K_\gamma/f^2-4f_{ll}/f-2f_l^2/f^2$.
+Gauss--Bonnet gives $K_\gamma=1$. Finally
+$f^2 z^{p-1}=K_p$ at $p<3$, or $f^2z^2=1$ at $p=3$.
+Equation~\eqref{eq:xp-speedeq} with $n=1$, or $z=\zs$,
+therefore determines both coefficients to be precisely
+the model ones. At $p=3$ use $r=\xi\e^t$ to read off the
+isotropic Schwarzschild metric. The converse follows by
+the model computation.
+
+\subsection{Quantitative comparisons}
+
+There is an exact integrated form of \eqref{eq:xp-ent}.
+For $1<p<q<3$,
+\begin{equation}
+ \log\frac{\ell_p}{\ell_q}
+ =\int_p^q\frac{\dd v}{(3-v)^2}
+    \int_0^1\left[\log\frac{nL_{0,v}}{L_v}
+                     +\Ent(\mu_{v,s}\mid\nu_{v,s})\right]\dd s ,
+ \label{eq:xp-integrated}
+\end{equation}
+where the measures now display their dependence on the exponent.
+Under the hypotheses of Theorem~\ref{thm:xp-main},
+$\log\ell_p$ is monotone and everywhere differentiable
+in the open interval, hence locally absolutely continuous.
+To see the last assertion on a compact interval, cover it by
+the sets of points where the difference quotients of length
+at most $1/j$ are bounded by $j$, $j\in\mathbb N$.
+On each set the function is Lipschitz after subdivision
+into intervals of length $1/j$, so it maps null sets to null sets.
+For a continuous strictly monotone function the variation
+measure of a Borel set equals the length of its image, as
+is seen first on intervals. This proves absolute continuity,
+and the constant case is immediate. The inner integral in
+\eqref{eq:xp-integrated} is measurable in $v$ by the derivative
+identity. Taking limits extends the formula to $p=1$ and,
+when $n=1$, to $q=3$ by Theorem~\ref{thm:xp-limits}.
+In particular at $n=1$ the total integral measures
+$\log(\sqrt{\Amin/(64\pi)}/\xi)$ exactly.
+
+One can also control an exponent gap using only the lower
+exponent's levels. Define the following variable and expectation
+on the level $\Sigma_s$,
+\[
+ X=\frac{K_p z^{3-p}}{n\Lt(s)},\qquad
+ \mathbb E_s F=\int_{\Sigma_s}F\,\dd\mu_s,\qquad
+ \mathbb E_s X=\frac{L_p(s)}{n\Lt(s)}\le1.
+\]
+The integrand in \eqref{eq:xp-ent} equals
+$-\mathbb E_s\log X$. By $\log x\le2(\sqrt x-1)$ it dominates
+\begin{equation}
+       1-\mathbb E_s X+\mathbb E_s(1-\sqrt X)^2 .
+ \label{eq:xp-square}
+\end{equation}
+Here is a finite comparison that controls both terms of
+\eqref{eq:xp-square} without differentiating in $p$. Set
+\[
+ \theta=\frac{q-p}{3-p},\qquad b=\frac{\theta}{q-1},\qquad
+ \dd\omega_{p,q}(s)=
+       \frac{\Lt(s)^{-b}\dd s}{\int_0^1\Lt^{-b}\dd s}.
+\]
+The denominator is finite since $2b<1$.
+For the trial function $F(u_p)$ in the $q$-energy the weight
+on $|F'|^q$ is
+\[
+      \int_s z^{q-1}
+        = K_p^{1-\theta}(n\Lt)^\theta\,\mathbb E_s X^\theta .
+\]
+Optimize the unit jump by taking $F'$ proportional to the
+power $-1/(q-1)$ of this weight. Truncating the derivative
+and restricting to compact subintervals before normalization
+justifies the calculation by monotone convergence. The resulting
+integral of the negative power is a lower bound for $D_q$.
+On Schwarzschild with length $d_p$ the trial functions achieve
+the infimum in the limit, because the two radial potentials are
+increasing functions of one another and the speed is constant
+on each level. Dividing by that model value and applying
+Jensen gives
+\begin{equation}
+ \left(\frac{\ell_p}{\ell_q}\right)^{a_q}
+      \ \ge\ \int_0^1(\mathbb E_s X^\theta)^{-1/(q-1)}
+                              \dd\omega_{p,q}
+      \ \ge\ \int_0^1
+             \left(\frac{n\Lt}{L_p}\right)^b\dd\omega_{p,q}.
+ \label{eq:xp-moment}
+\end{equation}
+In particular
+\begin{equation}
+ (q-1)\left[\left(\ell_p/\ell_q\right)^{a_q}-1\right]
+ \ge\int_0^1\Big[\theta(1-\mathbb E_s X)
+       +\min(\theta,1-\theta)\mathbb E_s(1-\sqrt X)^2\Big]
+                          \dd\omega_{p,q}.
+ \label{eq:xp-stability}
+\end{equation}
+Indeed tangent comparison at one for the negative power gives
+the lower bound $\int_0^1(1-\mathbb E_s X^\theta)\dd\omega_{p,q}$.
+For $0<\theta\le1/2$, $x^\theta\le1-2\theta+2\theta\sqrt x$.
+For $1/2\le\theta<1$ use
+$x^\theta\le2(1-\theta)\sqrt x+(2\theta-1)x$.
+
+\section{The critical limit and its first correction}
+\label{sec:xp-limits}
+
+The endpoint expansion follows by testing the $p$-problem
+against the single potential $U$ and its unit flux.
+This avoids estimates for $u_p$ uniform as $p\uparrow3$.
+Return to the setting of Theorem~\ref{thm:xp-limits}, with
+no curvature assumption. In this section write $z=|\nabla U|$,
+$a=a_p$, and
+\[
+ {\mathbb E}_t F=\frac1{4\pi}\int_{\{U=t,\ z>0\}}F z^2\dd S .
+\]
+This is expectation with respect to a probability measure
+for almost every $t$. In particular $Y(t)={\mathbb E}_t\log z$.
+
+\begin{lemma}\label{lem:xp-squeeze}
+For $1<p<3$ one has
+\begin{equation}
+ \int_{\mathcal I}({\mathbb E}_t z^{p-3})^{-1/(p-1)}\dd t
+       \ \le\ D_p\ \le\
+          \int_{\mathcal I}{\mathbb E}_t z^a\,\dd t .
+ \label{eq:xp-powers}
+\end{equation}
+\end{lemma}
+\begin{proof}
+For the lower bound use $F(U)$ as a trial potential. The
+normalized $p$-energy is
+$\int |F'|^p\,{\mathbb E}_t z^{p-3}\dd t$ by coarea.
+On a compact subinterval $z$ is bounded above, so the positive
+weight is bounded below and finite almost everywhere. Take the
+derivative proportional to its power $-1/(p-1)$ there, with
+total jump one, and zero elsewhere. Exhaust the label interval.
+For the other bound use the field $\flux_3=|\nabla U|\nabla U$
+in \eqref{eq:xp-dual}. Its normalized dual energy gives exactly
+the right side since $2p'-3=a$.
+\end{proof}
+
+Both integrals are equal on the reference metric to
+\begin{equation}
+     \int_{\mathcal I}\zs(t)^a\dd t=I_p\xi^{-a}.
+ \label{eq:xp-reference-integral}
+\end{equation}
+This follows by $\zeta=\e^t/(1+\e^t)$.
+For any metric the two bounds have the same first correction,
+\begin{equation}
+ D_p=I_p\xi^{-a}
+            +a\int_{\mathcal I}(Y-\Ys)\,\dd t+O(a^2).
+ \label{eq:xp-residue}
+\end{equation}
+
+To justify the integrated expansion let $X=\log(z/\zs(t))$
+on $\{U=t,\ z>0\}$. Factoring $\zs^a$ from each integrand
+in \eqref{eq:xp-powers} leaves
+\[
+ ({\mathbb E}_t\e^{-(p-1)aX})^{-1/(p-1)}
+             \quad\text{and}\quad {\mathbb E}_t\e^{aX}.
+\]
+On every compact label interval, including the ground when
+present, $X$ is bounded above and
+$\int {\mathbb E}_t[(1+|X|^2)\e^{\eta|X|}]\dd t<\infty$
+for $0<\eta<3$. Indeed the volume integrand is bounded
+near critical points by a multiple of
+$z^{3-\eta}(1+|\log z|^2)$. Taylor's formula therefore gives
+$1+a{\mathbb E}_t X$ for both displayed expressions, with
+remainders bounded in $L^1$ by $C a^2$ for $a$ small.
+For the negative power, the inner expectation is bounded below
+by a fixed positive constant because $X$ is bounded above.
+The square of its deviation from one is bounded by
+$C a^2{\mathbb E}_t[X^2\e^{2(p-1)a|X|}]$ by Jensen,
+which justifies the second Taylor expansion.
+
+On each infinite tail \eqref{eq:xp-asym} gives
+$|X|\le C\e^{-\eta_0 |t|}$ uniformly for some $\eta_0>0$,
+since $r=\xi\e^{|t|}(1+O(\e^{-\delta |t|}))$ there.
+The Taylor remainders on these tails are bounded by
+$Ca^2\e^{-2\eta_0 |t|}$. Finally $\zs^a$ is bounded and
+$|\zs^a-1|\le C a(1+|t|)$ for small positive $a$.
+This proves \eqref{eq:xp-residue} and absolute convergence
+of the logarithmic difference.
+
+Since $B(a,a)=2\Gamma(1+a)^2/(a\Gamma(1+2a))$,
+$I_p=k/a+O(a)$. Taking the logarithm of
+$D_p/(I_p\xi^{-a})$ in \eqref{eq:xp-residue} now yields
+\[
+ \log(d_p/\xi)=\frac a k\int_{\mathcal I}(\Ys-Y)\dd t+O(a^2).
+\]
+Here $a=(3-p)/2+O((3-p)^2)$, proving
+\eqref{eq:xp-terminal} and the remaining limit in
+Theorem~\ref{thm:xp-limits}. At $n=1$, nonnegative scalar
+curvature and minimality of any boundary give the claimed
+sign and rigidity at $3$ by \eqref{eq:xp-criticalarea}
+and Section~\ref{sec:xp-rigid}. This completes the derivative
+assertions of Theorem~\ref{thm:xp-entropy} and the endpoint
+comparisons of Theorem~\ref{thm:xp-main}.
+
+\subsection{Mass bounds}
+
+Under the hypotheses of Theorem~\ref{thm:xp-main} suppose
+additionally that $g_{ij}-\delta_{ij}=O_2(r^{-\tau})$
+for $\tau>1/2$ and $R_g$ is integrable.
+
+\begin{corollary}\label{cor:xp-mass}
+At each AF end
+\begin{equation}
+ m_{\rm ADM}\ \ge\ 2d_2\ \ge\ 2n^{\,1-1/(3-p)}d_p,
+               \qquad 2<p<3 .
+ \label{eq:xp-mass}
+\end{equation}
+The final coefficient is sharp at every $n$. For $n=1$
+the last term bounds $2\xi$ from below. Equality of the mass
+with $2d_2$, with the final term in \eqref{eq:xp-mass}, or with
+$2\xi$ in the case $n=1$ characterizes Schwarzschild.
+\end{corollary}
+
+The harmonic mass estimate is classical. See
+\href{https://arxiv.org/pdf/math/9911173\#page=26}{Bray,
+Theorem~9}~\cite{15} for the reflection argument allowing disconnected
+ground and
+\href{https://arxiv.org/pdf/1812.03961\#page=2}{Hirsch and
+Miao, Theorem~1.4}~\cite{16}. For the bridge under precisely the stated
+decay, use \href{https://arxiv.org/pdf/2609.08579\#page=2}{Bi,
+Theorem~1.1}~\cite{17}, whose affine energy class gives $K_2$ by closure
+of the eventually constant tests. At $n=1$ the resulting
+inequality $m_{\rm ADM}\ge2\xi$ holds for general AF coordinates,
+extending the comparison with logarithmic capacity in the
+setting of \href{https://arxiv.org/pdf/2410.09626\#page=20}{Mazurowski and Yao, Theorem~29}~\cite{12}.
+
+\begin{proof}
+We detail the reduction of the exterior to a smooth bridge
+to specify the decay hypotheses in the harmonic estimate.
+Double across the ground. In a collar the metric becomes
+$\dd t^2+\gamma(|t|)$ with $H_\gamma(0)=0$.
+Replace $|t|$ by $f_\epsilon(t)=\epsilon\psi(t/\epsilon)$
+for a smooth even nonnegative $\psi$ agreeing with $|s|$
+for $|s|\ge1$. The resulting $g_\epsilon$ converges uniformly
+to the double. Its scalar curvature is uniformly bounded
+on the collar. In the formula
+$R_{\gamma(f_\epsilon)}-|\mathrm{II}|^2-H^2-2\partial_t H$
+the only potentially large term is a multiple of
+$f_\epsilon''H_\gamma(f_\epsilon)$, bounded by minimality.
+Thus there is a smooth symmetric
+$V_\epsilon\ge(R_{g_\epsilon})_-/8$, uniformly bounded and
+supported in $|t|<2\epsilon$.
+
+The Sobolev inequality $\|z\|_6\le C\|\nabla z\|_2$ for compactly
+supported functions holds uniformly by metric equivalence to
+a fixed smooth AF metric. Indeed, apply the Euclidean inequality
+on the ends after cutoff and the local inequality on a connected
+core. Control the remaining local $L^2$ error on one fixed
+annulus by integrating radially to infinity using
+$\int_{r_*}^\infty r^{-2}\dd r<\infty$, and then use Poincar\'e
+on the enlarged core with this annulus as anchor.
+In the completion in gradient norm solve
+$-\Delta_{g_\epsilon} w=V_\epsilon(1+w)$.
+Since $\|V_\epsilon\|_{3/2}+\|V_\epsilon\|_{6/5}=o(1)$,
+coercivity and the Lax--Milgram theorem give a unique symmetric
+solution with $\|\nabla w\|_2+\|w\|_6=o(1)$. It is smooth
+and nonnegative by elliptic regularity and testing with its
+negative part.
+
+The function $w$ is harmonic on the ends and tends uniformly to
+zero there by local rescaling and the $L^6$ bound. Comparison
+with a multiple of $r^{-1}(1-r^{-\eta})$, $0<\eta<\tau$, as
+in Section~\ref{sec:xp-ends}, followed by scaled interior
+estimates gives $w=O_2(r^{-1})$ for fixed $\epsilon$.
+The smooth AF metric $(1+w)^4g_\epsilon$ has integrable
+nonnegative scalar curvature. Its mass shift on each end is
+\[
+ -\frac1{2\pi}\lim_{R\to\infty}
+   \int_{S_R}\partial_\nu w\,\dd S
+   =\frac1{4\pi}\int V_\epsilon(1+w)\,\dd V_{g_\epsilon}=o(1),
+\]
+by the ADM formula, symmetry and divergence. Its harmonic
+capacity is at least that of $g_\epsilon$ since $1+w\ge1$.
+These latter capacities converge by uniform metric comparison
+to that of the reflected metric, which is half the original
+exterior $K_2$. Indeed averaging a test with one minus its
+reflection reduces energy and fixes the trace $1/2$ on the
+ground. Applying the smooth bridge estimate and passing to the
+limit gives $m_{\rm ADM}\ge 2d_2$ also on the exterior.
+
+We establish rigidity separately, since the smoothing argument
+only gives an inequality. Suppose $R_g>0$ somewhere and choose
+$0\le V\le R_g/8$ smooth, nonzero and compactly supported in the
+interior. Solve $(-\Delta_g+V)(1-F)=V$ in the gradient completion
+of smooth compactly supported tests up to the boundary. The
+Sobolev estimate above and Lax--Milgram apply, giving
+$\Delta_g F=VF$ with natural Neumann condition on any ground.
+The same end estimates give $F-1=O_2(r^{-1})$, and the maximum
+principle gives $0<F\le1$. The metric $\widehat g=F^4g$ still
+has minimal boundary when present, and
+$R_{\widehat g}=F^{-4}(R_g-8V)\ge0$ is integrable. At the selected
+end, called positive, put
+$c=(4\pi)^{-1}\int_{S_R^+}\partial_\nu F\,\dd S$ for large $R$.
+Then $\widehat m=m_{\rm ADM}-2c$.
+
+For the harmonic potential $\widehat u$ of $\widehat g$,
+the product $F\widehat u$ is admissible for $g$. Integration
+of $\nabla F\cdot\nabla(F\widehat u^2)$ gives
+\[
+ K_2(g)\le\fintM|\nabla(F\widehat u)|^2\dd V_g
+ =K_2(\widehat g)+c-\fintM VF^2\widehat u^2\dd V_g
+ <K_2(\widehat g)+c .
+\]
+Only the positive end contributes a boundary term. Strictness
+uses interior positivity of $\widehat u$. On a bridge
+$m_{\rm ADM}\ge 2K_2(\widehat g)+2c>2K_2(g)$.
+On an exterior $c=\fintM VF\,\dd V_g>0$, hence
+$m_{\rm ADM}\ge K_2(\widehat g)+2c>K_2(g)$.
+Thus equality at $p=2$ forces $R_g=0$.
+
+The exterior now meets the pointwise scalar decay in
+\href{https://arxiv.org/pdf/1812.03961\#page=4}{Hirsch and Miao,
+Definition~2.1}~\cite{16}. Their Theorem~1.4 applies with the
+coefficient of $1/r$ in $1-u_2$ equal to $K_2$ by
+\eqref{eq:xp-leading}. For the bridge, at equality Bi's
+Theorem~1.1~\cite{17} identifies $u_2^4g$ with Euclidean space
+off a compact set $S$ of Hausdorff dimension at most $1/2$.
+The negative end beyond radius $R$ has diameter $O(1/R)$ in this
+metric by \eqref{eq:xp-leading}, and the positive end remains
+complete toward infinity. Thus the metric completion adds one
+point. Every nearest point of $S$ to a point outside $S$ is reached
+by a finite-length straight segment in the complement up to its
+endpoint. All such endpoints agree since Euclidean distance is
+bounded by intrinsic distance. These nearest points are dense in
+$S$ since $S$ has empty interior. Hence $S$ is a singleton.
+The scalar curvature formula makes $u_2^{-1}$ positive harmonic
+on the punctured space with limit one at infinity and a
+nonremovable singularity by completeness of $g$. B\^ocher's
+and Liouville's theorems give $u_2^{-1}=1+C/|x|$ with $C>0$
+after translation.
+
+The remaining comparisons and rigidity follow from
+Theorem~\ref{thm:xp-main}. Sharpness follows from
+Section~\ref{sec:xp-topology}.
+\end{proof}
+
+\subsection{Scalar-flat conformal changes}
+
+For a bridge let $\Psi>0$ be smooth with $\Psi\to1$ at each end
+and suppose $\widehat g=\Psi^4g$ is scalar flat and satisfies
+\eqref{eq:xp-AF} in common charts. Write $b=K_2(\widehat g)$.
+Then
+\begin{equation}
+                     \xi\le b\le K_2(g)\qquad(n=1,\ R_g\ge0).
+ \label{eq:xp-flat}
+\end{equation}
+Indeed $\Delta_g\Psi=R_g\Psi/8$ implies $\Psi\le1$, and
+the Dirichlet integrand for $\widehat g$ acquires a factor
+$\Psi^2$. The first inequality is Theorem~\ref{thm:xp-main}
+for $\widehat g$, using invariance of $\xi$. Equality in it
+characterizes $\widehat g$ Schwarzschild. In the second inequality
+it characterizes $R_g\equiv0$, by the strong maximum principle.
+Such a factor exists, for instance, under the extra assumptions
+$g_{ij}-\delta_{ij}=O_2(r^{-1})$ and $R_g=O_1(r^{-4})$.
+Solve on compact truncations with trace one. Comparison gives
+$0<\Psi_R\le1$, and $1-\Psi_R\le C r^{-1/2}$ uniformly
+on the tails by comparison with a multiple of $r^{-1/2}$
+for $-\Delta_g+R_g/8$. Compactness, the strong maximum
+principle and scaled elliptic estimates give the positive
+limit with $\Psi-1=O_1(r^{-1/2})$.
+
+\section{Power differences and integrated areas}
+\label{sec:xp-areas}
+
+The primal test of Section~\ref{sec:xp-entropy} has a useful
+dual counterpart. Allow arbitrary scalar curvature and smooth
+compact boundary as in Section~\ref{sec:xp-intro}. Recall
+$r_p(s)=\sqrt{|\{u_p=s\}|/(4\pi)}$ and
+$\Rt(s)=d_p/[\zeta(1-\zeta)]$, with $s=G_p(\zeta)$.
+Set $a_3=0$, and for $1<p<q\le3$ put
+\[
+ B_{p,q}=
+ \begin{cases}
+ I_q\big[(d_p/d_q)^{a_q}-1\big], & q<3,\\
+ k\log(d_p/\xi), & q=3 .
+ \end{cases}
+\]
+
+\begin{theorem}[Integral of the area radii]\label{thm:xp-areas}
+If $p\ge2-1/q$, then
+\begin{equation}
+ \boxed{\displaystyle
+ I_p\int_0^1\left[
+       \left(\frac{r_p}{d_p}\right)^{a_p-a_q}
+      -\left(\frac{\Rt}{d_p}\right)^{a_p-a_q}
+              \right]\dd s\ \ge\ B_{p,q}.}
+ \label{eq:xp-area}
+\end{equation}
+The difference is absolutely integrable. For every $1<p<3$,
+including $p<5/3$, one has the complementary bound
+\begin{equation}
+ \Delta_p:=\int_0^1\left(\frac1{\sqrt{L_p(s)}}-
+                       \frac1{\sqrt{\Lt(s)}}\right)\dd s
+         \ \le\ k\log(d_p/\xi).
+ \label{eq:xp-gradientgap}
+\end{equation}
+This difference is also absolutely integrable.
+Under the curvature and boundary hypotheses of
+Theorem~\ref{thm:xp-main} with $n=1$, the integrand and
+$B_{p,q}$ are nonnegative.
+
+Equality in \eqref{eq:xp-area} for one admissible pair
+or in \eqref{eq:xp-gradientgap} for one exponent is
+equivalent to equality in both estimates for every admissible
+choice of exponents.
+It holds precisely for metrics admitting coordinates
+\begin{equation}
+ g=\dd l^2+f(l)^2\gamma_l,\qquad
+       \dd S_{\gamma_l}=\dd S_{\gamma_0},\qquad
+       |\sph|_{\gamma_0}=4\pi ,
+ \label{eq:xp-slice}
+\end{equation}
+on $\R\times\sph$ for the bridge or $[0,\infty)\times\sph$
+for the exterior, with $f>0$. The metrics $\gamma_l$
+can vary with $l$.
+\end{theorem}
+
+\begin{proof}
+\lead{The estimate.}First suppose $q<3$. With $z=|\nabla u_p|$
+and $\alpha=(p-1)q'-1$, the hypotheses give
+$0\le\alpha<p-1$. By coarea, \eqref{eq:xp-dual} and
+H\"older on levels,
+\begin{align}
+ D_q&\le\fintM|\flux_p|^{q'}\dd V
+      =K_p^{-q'}\int_0^1\int_s z^\alpha\,\dd s \nonumber\\
+    &\le K_p^{-1/(p-1)}\int_0^1 r_p(s)^{a_p-a_q}\dd s .
+ \label{eq:xp-areadual}
+\end{align}
+Indeed $2(1-\alpha/(p-1))=a_p-a_q$.
+Since $K_p^{-1/(p-1)}=I_p d_p^{-a_p}$, multiplication
+by $d_p^{a_q}$ gives the unsubtracted estimate.
+The model term integrates exactly,
+\[
+ I_p\int_0^1\left(\Rt/d_p\right)^{a_p-a_q}\dd s= I_q.
+\]
+Subtraction proves \eqref{eq:xp-area} below the critical exponent.
+
+The power $a_p-a_q$ is at most two under the stated hypothesis.
+On compact interior intervals $\int r_p^2\,\dd s$ is finite by
+coarea. At any AF endpoint the expansion \eqref{eq:xp-asym}
+and the model expansion have the same leading coefficient
+$c=K_p^{1/(p-1)}/a_p$. Thus at distance $\epsilon$ from
+the endpoint, for some $\eta>0$,
+\[
+ r_p=(c/\epsilon)^{1/a_p}(1+O(\epsilon^\eta)),\qquad
+ \Rt=(c/\epsilon)^{1/a_p}(1+O(\epsilon^\eta)).
+\]
+Indeed $v=c r^{-a_p}(1+O_1(r^{-\delta}))$ has levels
+that are radial graphs of relative slope $O(r^{-\delta})$,
+and the metric error is $O(r^{-\tau})$. This bounds the
+power difference for all admissible $q$ at fixed $p$ by
+$C\epsilon^{-1+\eta}$ after possibly decreasing $\eta$.
+Near a ground the two areas stay bounded.
+For $p\ge5/3$ we may therefore send $q\uparrow3$ by dominated
+convergence. The right side tends to $k\log(d_p/\xi)$ by
+\eqref{eq:xp-limits} and $I_q=k/a_q+O(a_q)$.
+The nonnegative signs at $n=1$ follow from
+\eqref{eq:xp-area-lower} and Theorem~\ref{thm:xp-main}.
+
+\lead{Exact differences at the upper endpoint.}Write $F_{p,q}$
+for the left side of \eqref{eq:xp-area}. Define
+\[
+ A=\frac{\nabla u_p}{\sqrt{L_p(u_p)}},\quad B=\nabla U,
+ \qquad V=\flux_p,\quad W=\flux_3=|B|B .
+\]
+Here $L_p$ is positive and continuous. The expansion for
+$u_p$ also gives $L_p=a_p^2\epsilon^2(1+O(\epsilon^\eta))$
+at distance $\epsilon$ in label from an AF endpoint. This
+proves the asserted integrability in \eqref{eq:xp-gradientgap}
+by the identical leading term of the model.
+For every $1<p<3$ we have
+\begin{equation}
+ B_{p,3}-\Delta_p
+   =\frac1{8\pi}\int_M
+    \left(|A|^3+2|B|^3-3W\cdot A\right)\dd V_g.
+ \label{eq:xp-lowerdef}
+\end{equation}
+For $5/3\le p<3$ there is also the identity
+\begin{align}
+ F_{p,3}-B_{p,3}
+    &=\int_0^1\left[D_p r_p(s)^{a_p}
+          -K_p^{-3/2}\int_s z^{(3p-5)/2}\right]\dd s
+       \label{eq:xp-upperdef}\\
+    &\quad+\fintM\left(|V|^{3/2}+\tfrac12|W|^{3/2}
+                        -\tfrac32 B\cdot V\right)\dd V_g .
+       \nonumber
+\end{align}
+Young's inequality gives nonnegative volume integrands,
+with equality at $A=B$ and $V=W$ respectively.
+The level integrand is nonnegative by the same H\"older
+estimate as in \eqref{eq:xp-areadual}.
+More quantitatively the respective volume integrands are at least
+\[
+  \tfrac12(|A|+|B|)|A-B|^2,\qquad
+  \frac{3|V-W|^2}{8\sqrt{|V|+|W|}},
+\]
+with the second set to zero when both vectors vanish.
+The first bound follows by checking parallel and antiparallel
+vectors, since each side is affine in the cosine of their angle.
+For the second integrate the Hessian of $|X|^{3/2}$ along
+the segment from $W$ to $V$, using its least eigenvalue
+$3/(4\sqrt{|X|})$. A crossing of zero is integrable.
+
+For verification, truncate on regular $u_p$ levels at label
+distance $\epsilon=c R^{-a_p}$ from each AF endpoint, with
+$c=K_p^{1/(p-1)}/a_p$. Keep the grounded boundary if present.
+Write $I(R)$ for the remaining labels and $\Omega(R)$ for
+this truncation. Its outer cuts are graphs of radius
+$R(1+o(1))$ with relative slope $o(1)$.
+The model integral is
+\[
+ \int_{I(R)} D_p\Rt^{a_p}\dd s
+   =\int_{I(R)}\frac{\dd s}{\sqrt{\Lt}}
+   =\int_{G_p^{-1}(I(R))}
+                 \frac{\dd\zeta}{\zeta(1-\zeta)}
+   =k\log(R/d_p)+o(1).
+\]
+For the last step use the same leading expansion for the
+model or $G_p'=[\zeta(1-\zeta)]^{a_p-1}/I_p$.
+Coarea and the unit flux of $W$ give
+\[
+ \frac1{4\pi}\int_{\Omega(R)} |A|^3\dd V_g
+  =\frac1{4\pi}\int_{\Omega(R)} W\cdot A\,\dd V_g
+  =\int_{I(R)}\frac{\dd s}{\sqrt{L_p}} .
+\]
+In the mixed term $A$ is the gradient of a primitive of
+$L_p^{-1/2}$ composed with $u_p$.
+The normalized integrals of $|B|^3$ and $B\cdot V$
+both equal $k\log(R/\xi)+o(1)$ by integration by parts.
+Indeed $U=\sigma\log(R/\xi)+o(1)$ uniformly on the cuts
+and the absolute flux integrals there stay bounded by
+\eqref{eq:xp-asym}. The grounded boundary term vanishes.
+These integration-by-parts identities use smooth fields
+near the cuts and weak divergence freedom elsewhere.
+Finally coarea applied to $|V|^{3/2}$ gives the second
+term of the level integrand in \eqref{eq:xp-upperdef}
+with the indicated factor. Subtraction and monotone
+convergence prove \eqref{eq:xp-lowerdef}--\eqref{eq:xp-upperdef},
+hence also \eqref{eq:xp-gradientgap}.
+
+\lead{Equality and common fluxes.}For $q<3$ equality
+in \eqref{eq:xp-area} forces $V=\flux_q$ by equality
+in \eqref{eq:xp-dual} against the $q$-minimizer.
+For $q=3$ the same conclusion follows from
+\eqref{eq:xp-upperdef}. Thus on the noncritical set
+of $u_p$ one has
+\[
+             \dd\left(z^{(p-q)/(q-1)}\dd u_p\right)=0 ,
+\]
+since there the form in parentheses is a fixed constant
+times $\dd u_q$ or $\dd U$. Hence
+$\dd z\wedge\dd u_p=0$. This argument includes the case
+$\alpha=0$, where the level interpolation alone gives
+no equality condition.
+
+If instead equality holds in \eqref{eq:xp-gradientgap},
+then $A=B$ by \eqref{eq:xp-lowerdef}. On the noncritical
+set of $u_p$, both potentials are smooth and
+\[
+ W=\frac{K_p z^{3-p}}{L_p(u_p)} V .
+\]
+The coefficient is smooth there, being the ratio of
+the speeds of the two nonzero fields. Since both fields
+are divergence free it is constant along the gradient
+trajectories of $u_p$. Each such trajectory reaches
+the positive end in the increasing direction. Indeed
+parametrize by $u_p$ and observe that on each compact
+interior label interval the displayed relation bounds $z$
+away from zero on that trajectory, by positivity and
+continuity of $L_p$. Properness and continuation of the
+smooth flow rule out termination in that interval.
+By \eqref{eq:xp-asym} the ratio tends to one at the
+positive end. Thus $W=V$ and the same tangential
+derivative condition holds for all $1<p<3$.
+
+\lead{Removing the zero set.}The one-form
+$\omega=\flux_p^\flat$ is continuous everywhere and smooth,
+closed and co-closed on its nonzero set. It extends as a
+smooth harmonic form in the interior. To verify this, put
+$w=|\omega|$, and on $\{w>0\}$ use
+\[
+       \tfrac12\Delta w^2=|\nabla\omega|^2+
+                               \Ric(\omega^\sharp,\omega^\sharp).
+\]
+Multiply by $\chi^2\chi_\delta(w)$, with $\chi$ a compact
+interior cutoff and $\chi_\delta$ as in Lemma~\ref{lem:xp-weak}
+with derivative bounded by $C/\delta$.
+Integration by parts makes the term with $\chi_\delta'$ nonpositive.
+Apply $|\nabla w|\le|\nabla\omega|$ and absorb half of the
+gradient term. This gives
+\[
+  \int\chi^2\chi_\delta(w)|\nabla\omega|^2\dd V
+                  \le C_\chi\int_{\operatorname{supp}\chi}w^2\dd V .
+\]
+Thus $|\nabla\omega|$ on $\{w>0\}$ is locally square integrable
+across the zero set. For $\chi_\delta(w)\omega$ the exterior
+derivative and codifferential are bounded by
+$C|\nabla\omega|\mathbf 1_{\{\delta<w<2\delta\}}$ and tend
+to zero in local $L^2$. Passing to the limit gives both
+equations distributionally, and elliptic regularity proves
+the assertion.
+
+In fact $\omega$ cannot vanish. A local primitive $F$ is
+harmonic and satisfies $\dd|{\nabla F}|^2\wedge\dd F=0$
+even at critical points by smoothness.
+It cannot be constant on an open set by continuation and
+nonzero global flux. By
+\href{https://sites.math.washington.edu/~blwilson/Nodal/Aronszajn.pdf\#page=2}{Aronszajn's unique continuation theorem}~\cite{18} a zero of
+$F-F(x)$ has finite order. At a critical point its leading
+Taylor term in normal coordinates would be a nonzero
+homogeneous Euclidean harmonic polynomial $P$ of degree
+$j\ge2$, with $\dd|DP|^2\wedge\dd P=0$.
+Contract with the radial field to get
+\[
+             jP\,\dd|DP|^2=2(j-1)|DP|^2\,\dd P .
+\]
+This is impossible at a regular zero of $P$. Such a zero
+exists since $P$ changes sign by spherical averaging, and
+a ball in its positive set tangent to its nodal set gives
+a regular zero by the interior ball lemma.
+
+\lead{The geometry.}We have proved that $u_p$ has no critical
+points and that $z$ is locally constant along its levels.
+The proper flow used in Section~\ref{sec:xp-rigid} gives
+connected spherical levels throughout. Use $\dd l=\dd u_p/z$
+as the distance coordinate along the unit normal.
+The AF expansion gives infinite length to every AF end.
+The flux equation says that $z^{p-1}$ times the transported
+area form is independent of $l$. Setting $f^2=K_p/z^{p-1}$
+therefore gives \eqref{eq:xp-slice}.
+
+Conversely for each $1<v<3$ in \eqref{eq:xp-slice},
+$\int f^{-2/(v-1)}\,\dd l$ is finite. Otherwise a radial
+transition on finite intervals with derivative proportional
+to this integrand would yield $K_v=0$.
+The increasing function with that derivative normalized
+to have unit jump is $v$-harmonic by the area form condition.
+Its unit flux field is $f^{-2}\partial_l$ for every $v$.
+Thus both inequalities in \eqref{eq:xp-areadual} are equalities.
+Pass to the limit for $q=3$. To check also
+\eqref{eq:xp-gradientgap}, observe that $A=f^{-1}\partial_l$
+for each $p$. A primitive of $\dd l/f$ is $3$-harmonic,
+with the required logarithmic slopes. Indeed
+$L_p=f^2 z^2$ and \eqref{eq:xp-asym} imply that $A$
+has norm $r^{-1}(1+O(r^{-\eta}))$ and direction
+$\sigma\partial_r+O(r^{-\eta})$ for some $\eta>0$
+in each end chart. Radial integration and the vanishing
+angular oscillation give the expansion with a constant
+remainder on each end. Choose zero trace at a ground.
+Uniqueness up to normalization in Section~\ref{sec:xp-ends}
+gives $A=B$, proving equality in \eqref{eq:xp-lowerdef}.
+\end{proof}
+
+\subsection{Two choices of the lower exponent}
+
+On a bridge with $p=2$, write $C=K_2$. At $n=1$ and $R_g\ge0$
+we have, with $b$ as in \eqref{eq:xp-flat} when available,
+\begin{equation}
+ \int_0^1\left(\frac{r_2(s)}C-\frac1{s(1-s)}\right)\dd s
+       \ \ge\ 2\log(C/\xi)\ \ge\ 2\log(C/b)\ \ge\ 0 .
+ \label{eq:xp-harm}
+\end{equation}
+The first two comparisons are equalities together precisely
+in spherical symmetry. Indeed, if $\xi=b$ then $\widehat g$
+is Schwarzschild. Hence $g=\Phi^4\delta$ in the same isotropic
+chart. Under \eqref{eq:xp-slice} we have $A=B$. Moreover
+$\dd U=\dd\log r$ in this chart since $3$-harmonicity
+is conformally invariant, and $\Psi\to1$ at both ends.
+Thus $u_2$ is radial in that chart and
+$r^2\Phi^2\partial_r u_2=C$, forcing $\Phi$ radial.
+Conversely \eqref{eq:xp-slice} holds in spherical symmetry
+and the scalar-flat reference is spherical by uniqueness of
+$\Psi$. A scalar-flat spherical bridge is Schwarzschild,
+as follows also from the constant Hawking mass
+$f(1-f_l^2)/2$ and the radial scalar curvature equation.
+
+At $p=5/3$, $a_p=2$ and $I_p=1/6$ on the bridge.
+Thus \eqref{eq:xp-area} gives
+\[
+ \int_0^1\left(|\{u_{5/3}=s\}|-4\pi r_{0,5/3}(s)^2\right)\dd s
+   \ \ge\ 48\pi d_{5/3}^2\log(d_{5/3}/\xi).
+\]
+This is the smallest $p$ for which the elementary interpolation
+in \eqref{eq:xp-areadual} reaches $q=3$.
+
+\section{The second coefficient at the conformal exponent}
+\label{sec:xp-second}
+
+The two trials in \eqref{eq:xp-powers} give the same first
+coefficient. The next coefficient detects a change in the
+minimizing flux. It has an exact expression by orthogonal
+projection for either type of manifold, with arbitrary scalar
+curvature. This computation uses only the critical solution.
+
+Put $z=|\nabla U|$, $B=z\nabla U$ and on $\{z>0\}$ let
+\[
+ N=\nabla U/z,\qquad M_0=I+N\otimes N,\qquad
+ X=\log(z/\zs(U)),\qquad W=X\nabla U.
+\]
+Set $W=0$ on the zero set. Use the Hilbert space of vector
+fields modulo equality $z\,\dd V$-a.e. with norm
+\[
+        \|A\|_*^2=\fintM z\,M_0 A\cdot A\,\dd V .
+\]
+Let $\mathcal G$ be the closure in this space of gradients
+of smooth functions constant near each infinity and vanishing
+on the ground when present. The end constants may differ.
+Write $\mathcal P=\operatorname{dist}_*(W,\mathcal G)^2$.
+The integrability estimates in Section~\ref{sec:xp-limits}
+give $\|W\|_*<\infty$. On the label $t$ of $U$ write
+$\mu(t)=\mathbb E_t X=Y(t)-\Ys(t)$ and
+$\nu(t)=\mathbb E_t(X-\mu(t))^2$, using the same probability
+as in \eqref{eq:xp-powers}.
+
+\begin{theorem}\label{thm:xp-second}
+With $a=a_p$ and $p'=p/(p-1)$, as $p\uparrow3$ one has
+\begin{align}
+ \fintM |B|^{p'}\dd V-D_p
+     &=\tfrac34 a^2\mathcal P+o(a^2),\label{eq:xp-proj}\\
+ \log(d_p/\xi)&=-\frac a k\int_{\mathcal I}\mu\,\dd t
+      +\frac{a^2}k\left[\tfrac34\mathcal P-
+       \int_{\mathcal I}\left(\mu\log(\xi\zs)+
+            \frac{\mu^2+\nu}2\right)\dd t\right]+o(a^2).
+ \label{eq:xp-quadratic}
+\end{align}
+Furthermore $0\le\mathcal P\le 2\int_{\mathcal I}\nu\,\dd t$.
+Equality at either extreme holds exactly for the geometries
+in \eqref{eq:xp-slice}, when both extremes are zero.
+\end{theorem}
+
+\begin{proof}
+Set $A_a=\zs(U)^a\nabla U$, the gradient of a function of $U$
+with finite end limits. We have $A_a\in\mathcal G$ for $a>0$.
+Indeed truncate its profile derivative to compact label intervals
+and use $\int_{\mathcal I}\zs^{2a}\dd t<\infty$, followed by
+smooth approximation on the compact region of transition.
+The field maximizing the pointwise dual pairing with $B$ is
+\[
+ C_a=|B|^{p'-2}B=z^a\nabla U,\qquad
+                     (C_a-A_a)/a\longrightarrow W
+                      \quad\text{in }\|\cdot\|_* .
+\]
+Here $2p'=3+a$. The convergence follows from
+$|z^a-\zs^a|\le Ca|X|$ on $\{z>0\}$ since both speeds are
+bounded.
+
+\lead{Upper bound for the loss.}Denote the left side of
+\eqref{eq:xp-proj} by $L_a$. For a smooth function $f$ from
+the definition of $\mathcal G$ use $D=A_a+a\nabla f$.
+Its primitive has jump $\fintM B\cdot D\,\dd V$. This follows
+from unit flux and truncation as above. Pairing $D$ instead
+with $\flux_p$ gives the same jump. Indeed $A_a\in L^p$
+by the tail estimate $|A_a|\le C r^{-1-a}$, so the same
+truncations converge also in $L^p$. Young's inequality and
+$\fintM|\flux_p|^{p'}\dd V=D_p$ therefore give
+\[
+  L_a\le \fintM \left[|B|^{p'}+
+                \frac{p'}p|D|^p-p' B\cdot D\right]\dd V .
+\]
+The integrand vanishes to first order at $D=C_a$.
+Divide by $a^2$ and use the Hessian of $|D|^p/p$.
+On $\{z>0\}$ the pointwise limit is
+$\tfrac34 z M_0(\nabla f-W)\cdot(\nabla f-W)$.
+At $z=0$ it is zero since $p>2$ near the limit.
+
+For domination the integrand is bounded by
+$C(|D|+|C_a|)^{p-2}|D-C_a|^2$.
+On compact sets $z|X|$ is bounded. On the ends
+$\nabla f=0$, the two speeds are comparable and
+$|D-C_a|\le Ca z^{1+a}|X|$. Thus the quotient is dominated
+there by $Cz^{3+a}X^2$, uniformly integrable by
+\eqref{eq:xp-asym}. Taking the infimum over $f$ yields
+$\limsup L_a/a^2\le3\mathcal P/4$.
+
+\lead{Lower bound for the loss.}Let $W_0$ be the orthogonal
+projection of $W$ onto $\mathcal G$. Set
+$V=-zM_0(W-W_0)$, extended by zero where $z=0$.
+By orthogonality $V$ annihilates every gradient in $\mathcal G$,
+including $A_a$. In particular it pairs to zero with gradients of
+the tests in \eqref{eq:xp-energy}, by smooth approximation on a
+compact truncation with fixed traces and bounded weight $z$.
+Thus $B+aV$ has unit flux.
+$\int_{\{z>0\}} |V|^2/z\,\dd V<\infty$, so $V\in L^{p'}$
+for $p<3$ near three by H\"older, since
+$z\in L^{p'/(2-p')}$ and $p'/(2-p')=(3+a)/(1-a)>3$.
+Use $B+aV$ in \eqref{eq:xp-dual}. In the linear term of
+the expansion the integral of $C_a\cdot V$ equals that of
+$(C_a-A_a)\cdot V$. Consequently
+\begin{align*}
+ \liminf_{a\downarrow0}\frac{L_a}{a^2}
+  &\ge-\frac32\fintM W\cdot V\,\dd V
+     -\frac34\fintM z^{-1}M_0^{-1}V\cdot V\,\dd V
+   =\tfrac34\mathcal P ,
+\end{align*}
+with the second integrand set to zero where $z=0$.
+Indeed the Hessian of $|B|^{p'}/p'$ tends to
+$z^{-1}(I-\tfrac12 N\otimes N)=z^{-1}M_0^{-1}$
+on the nonzero set. After subtraction of the constant and
+linear terms the quotient by $a^2$ is bounded there by
+$C|B|^{p'-2}|V|^2\le C|V|^2/z$.
+For $a|V|\le|B|/2$ this follows by the Hessian bound,
+and otherwise by the triangle inequality and $p'<2$.
+This proves \eqref{eq:xp-proj} without any condition on
+the size of the critical set.
+
+By coarea the integral of $|B|^{p'}$ with normalization is
+$\int_{\mathcal I}\zs^a\mathbb E_t\e^{aX}\dd t$.
+The integrable Taylor bounds in Section~\ref{sec:xp-limits},
+using one further logarithmic moment, give its expansion
+\[
+ I_p\xi^{-a}+a\int_{\mathcal I}\mu\,\dd t+
+ a^2\int_{\mathcal I}\left[\mu\log\zs+
+                   \frac{\mu^2+\nu}2\right]\dd t+O(a^3).
+\]
+Indeed every fixed power of $|X|$ is integrable in the critical
+flux measure on compact intervals, and the tails decay
+exponentially. Substitute \eqref{eq:xp-proj} and
+$I_p=k/a+O(a)$ into $-a^{-1}\log(D_p/(I_p\xi^{-a}))$
+to get \eqref{eq:xp-quadratic}.
+
+\lead{The extreme values.}The field $\mu(U)\nabla U$ belongs
+to $\mathcal G$ by approximating $\mu$ in $L^2(\mathcal I)$
+by smooth functions with compact support. It gives
+$\mathcal P\le2\int\nu$ by coarea.
+If $\mathcal P=0$, then on the noncritical set $W^\flat$
+is closed, by local $L^2$ convergence of exact forms.
+Hence $\dd z\wedge\dd U=0$. The zero-removal argument in
+Section~\ref{sec:xp-areas} applies verbatim to the continuous
+form $B^\flat$, giving a noncritical potential and the metric
+\eqref{eq:xp-slice}. In this case the speed is constant on
+each level and $\nu=0$.
+
+If $\mathcal P=2\int\nu$, the projection is $\mu(U)\nabla U$.
+Orthogonality now says that $(X-\mu(U))B$ is divergence free.
+The continuous coefficient on the noncritical set is constant
+along every gradient trajectory. Indeed in a flow chart its
+derivative along $B$ vanishes in distributions, and continuity
+extends this from almost every trajectory to every trajectory.
+Thus $z=\zs(U)\exp(\mu(U)+c)$ there with $c$ constant on a
+trajectory. Its speed stays positive on compact interior
+label intervals, so continuation reaches the positive end.
+There $X,\mu(U)\to0$, giving $c=0$. Hence $\nu=0$ and
+$\mathcal P=0$. Conversely the geometry \eqref{eq:xp-slice}
+has constant critical speed on levels by the argument in
+Section~\ref{sec:xp-areas}.
+\end{proof}
+
+\section{Grounds of arbitrary mean curvature}
+\label{sec:xp-ground}
+
+On an exterior take the normal on $\partial M$ pointing into
+$M$ and let $H_+=\max(H,0)$. Put
+\[
+ h=\left(\frac1{16\pi n}\int_{\partial M}H_+^2\dd S\right)^{1/2},
+ \qquad \kappa=\frac{1-h}{1+h}\in(-1,1].
+\]
+The sign of $H$ may vary. With $a=a_p$ define
+\begin{equation}
+ x(t)=\frac{\e^t}{(\e^t+\kappa)^2},\quad
+ I_p(\kappa)=\int_0^\infty x^a\,\dd t,\quad
+ d_p(\kappa)=\left(\frac{I_p(\kappa)}{D_p}\right)^{1/a}.
+ \label{eq:xp-ground}
+\end{equation}
+These are the truncated Schwarzschild models of
+\href{https://arxiv.org/pdf/2306.00744\#page=4}{Xia, Yin
+and Zhou, Theorems~1.1--1.3}~\cite{5}. Their fixed-exponent inequalities
+use the full integral of $H^2$. Compare also
+\href{https://arxiv.org/pdf/2611.11331\#page=3}{Chen and Fu,
+Theorem~1.1}~\cite{19} for a harmonic comparison with a pointwise
+mean curvature hypothesis.
+
+\begin{theorem}\label{thm:xp-ground}
+Suppose $R_g\ge0$ on an exterior with any smooth compact ground.
+Then Theorem~\ref{thm:xp-main} holds with $d_p$ replaced by
+$d_p(\kappa)$, including sharpness at fixed $h$, where
+\begin{equation}
+ d_1(\kappa)=\frac{(1+h)^2}4\sqrt{\frac{\Amin}{4\pi}},
+             \qquad d_3(\kappa)=\xi .
+ \label{eq:xp-ground-ends}
+\end{equation}
+The equality models, with arbitrary $d>0$, are
+\[
+       g=(1+\kappa d/r)^4\delta,\qquad r\ge d.
+\]
+The derivative identities and signs in
+Theorem~\ref{thm:xp-entropy} hold using the corresponding
+model profiles. At $h=1$ this is the Euclidean exterior of
+a ball. If $h>1$ the reference mass $2\kappa d$ is negative.
+\end{theorem}
+
+\begin{proof}
+Write $t=\log(r/d)$ on the model, so
+$g=(d/x)^2(\dd t^2+\roundg)$. Directly,
+\[
+ \dd s=\frac{x^a}{I_p(\kappa)}\dd t,\qquad s(0)=0,\qquad
+ \Lt=\frac{x^{2a}}{I_p(\kappa)^2},\qquad \zs(t)=\frac{x(t)}{\xi}.
+\]
+The speed of the subcritical potential is
+$x^{1+a}/(d I_p(\kappa))$, giving the flux
+$d^{3-p}I_p(\kappa)^{1-p}$. For
+$y=(\e^t-\kappa)/(\e^t+\kappa)$ one has
+$(\log x)_t=-y$ and $2y_t=1-y^2$. Thus
+$\Lt'=-2ay\sqrt{\Lt}$ in the label $s$, and
+$\Lt''=-a+(a+2a^2)y^2$. In particular
+$P_0=n\Lt$ solves equality in \eqref{eq:xp-ode} and
+$P_0'(0)=-2ah\sqrt{nP_0(0)}$.
+
+Apply the comparison from Section~\ref{sec:xp-levels}
+with $P=(1+\eta)^2P_0(s/(1+\eta))$. It has the same
+boundary derivative relation. At the actual ground
+$J(0)\le2h\sqrt{nL(0)}$ by Cauchy--Schwarz. Hence whenever
+$L(0)>P(0)$,
+\[
+ (L/P)'(0)\ge
+ \frac{2ah\sqrt n}{P(0)}
+      \left[\frac{L(0)}{\sqrt{P(0)}}-\sqrt{L(0)}\right]\ge0 .
+\]
+The boundary contribution in testing the divergence inequality
+with $(L/P-1)_+$ is therefore nonpositive. This yields
+$L\le n\Lt$ as before. Differentiating the reference integral
+gives $(\log I_p(\kappa))'=a_p'\int_0^1\log x\,\dd s$,
+so \eqref{eq:xp-ent} follows with the new profiles.
+The rigidity argument in Section~\ref{sec:xp-rigid} recovers
+the model from its speed and area radius.
+
+At $p=3$ and $n=1$, $W=\e^{-Y/2}$ satisfies
+$W''\le W/4$, $W'(0)\le hW(0)/2$ since $L=1$.
+The positive function
+$W_{\rm S}=\sqrt\xi(\e^{t/2}+\kappa\e^{-t/2})$
+satisfies both equalities and $W/W_{\rm S}\to1$.
+For $h>0$, a negative minimum of $W-(1-\epsilon)W_{\rm S}$
+at zero would have strictly negative right derivative.
+For $h=0$ use even reflection, which adds a nonpositive
+atom in the second derivative. The interior minimum principle
+then gives $W\ge W_{\rm S}$ with the previous rigidity.
+The reference identity \eqref{eq:xp-reference-integral} still holds
+and $I_p(\kappa)=1/a+O_\kappa(a)$ as $a\downarrow0$. In fact,
+\[
+ I_p(\kappa)-1/a
+    =\int_0^\infty\e^{-at}\big[(1+\kappa\e^{-t})^{-2a}-1\big]\dd t
+\]
+and the bracket is $O_\kappa(a\e^{-t})$ for $0<a\le1$.
+The proof of \eqref{eq:xp-terminal} now applies unchanged.
+For the lower endpoint use $I_p(\kappa)^{1/a}\to
+\max x=x(0)=(1+h)^2/4$ and the same area limit for $K_p$.
+This proves the comparisons. Sharpness is established in
+Section~\ref{sec:xp-topology}.
+\end{proof}
+
+\section{A charged comparison in a global conformally flat chart}
+\label{sec:xp-charge}
+
+Suppose a bridge has the global form
+\[
+  M=\R^3\setminus\{0\},\qquad g=\Phi^4\delta,\qquad
+  \Phi=1+O_1(r^{-\tau})\ \ (r\to\infty),\qquad
+  \Phi=\frac{\xi}{r}\big(1+O_1(r^\tau)\big)\ \ (r\to0)
+\]
+with $r=|x|$, $\tau>0$ and $\Phi>0$. The chart at the other
+end has radius $\xi^2/r$. For a smooth vector field $E$ suppose
+\begin{equation}
+ \diver_g E=0,\qquad R_g\ge 2|E|_g^2,\qquad
+ \int_{\{|x|=r\}}\langle E,N\rangle_g\dd S_g=4\pi Q,
+ \label{eq:xp-electric}
+\end{equation}
+where $N$ points toward increasing $r$ and $Q\ge0$ after a possible
+change of sign. The field can have a tangential part. Compare
+\href{https://arxiv.org/pdf/1109.5602\#page=3}{Dain, Jaramillo
+and Reiris, Theorem~2.2}~\cite{20} for charge and the area of a separating
+surface. Here we fix charge and conformal modulus, estimate
+the derivative at $p=3$ and compare capacities for
+$9/5\le p<3$. Theorem~\ref{thm:xp-RN} covers $2\le p<3$.
+Proposition~\ref{prop:xp-belowharm} treats the remaining interval.
+
+Put $t=\log(r/\xi)$, $u=\log(r\Phi^2)$ and
+$g_0=\dd t^2+\roundg$, so $g=\e^{2u}g_0$. The critical potential
+is $U=t$ by conformal invariance and \eqref{eq:xp-log}, proving
+that $\xi$ is the critical length. Denote the angular mean for
+the unit sphere by $\langle\cdot\rangle$. Then $Y=-\langle u\rangle$.
+Define
+\begin{equation}
+ \sinh\alpha=Q/(2\xi),\qquad f(t)=2\xi(\cosh t+\cosh\alpha),
+ \qquad \chi=\tanh^2(\alpha/2).
+ \label{eq:xp-RN}
+\end{equation}
+The reference data are $g=f^2g_0$, $E=Qf^{-3}\partial_t$.
+Indeed $(f'/f)^2=1-4\xi\cosh(\alpha)/f+Q^2/f^2$,
+the spatial Reissner--Nordstr\"om bridge of mass
+$2\xi\cosh\alpha$. Write $d_{p,\rm RN}$ for its lengths, so
+$d_{p,\rm RN}^{a_p}=I_p/\int_\R f^{-a_p}\dd t$
+by radial minimization.
+
+\begin{theorem}[Charge, capacities and the exponent derivative]\label{thm:xp-RN}
+Under \eqref{eq:xp-electric} in the stated chart,
+\begin{equation}
+ \sqrt{|\{U=t\}|/(4\pi)}\ge \e^{-Y(t)}\ge f(t),\qquad
+ -\left.\frac{\dd}{\dd p}\log d_p\right|_{3-}\ \ge\ \frac{\alpha^2}{4}.
+ \label{eq:xp-RNdiff}
+\end{equation}
+For every $Q\ge0$ and $2\le p<3$ one also has
+\begin{equation}
+      d_p\ge d_{p,\rm RN},\qquad
+      K_2\ge\xi\frac{\sinh\alpha}{\alpha}
+          =\frac{Q}{2\operatorname{arsinh}(Q/(2\xi))}.
+ \label{eq:xp-RNsub}
+\end{equation}
+At zero charge the harmonic lower bound is $\xi$.
+Equality with the reference in any comparison, even the
+geometric mean comparison at one $t$, characterizes the
+reference data.
+\end{theorem}
+
+\subsection{An angular estimate and the sharp terminal coefficient}
+
+Write $\nabla_\omega$ for the unit sphere gradient and set
+\[
+ w=\langle u\rangle,\quad G=\langle|\nabla_\omega u|^2\rangle,\quad
+ X=\e^{3u}E,\quad x=Q^2\e^{-2w},\quad
+ S=\e^{2u}(R_g/2-|E|_g^2).
+\]
+We have $\langle X^t\rangle=Q$ and $S\ge0$. The scalar curvature
+formula, with the norm of $X$ taken in $g_0$, gives
+\[
+ 2\Delta_0u+|\nabla_0u|^2+\e^{-2u}|X|^2+S=1 .
+\]
+By the \href{https://arxiv.org/pdf/1403.5042\#page=2}{Onofri
+inequality on the sphere, equation~(2)}~\cite{21}, applied to $2u$,
+$\log\langle\e^{2u}\rangle\le 2w+G$. In particular
+\[
+ \langle\e^{-2u}|X|^2\rangle
+  =\frac{Q^2}{\langle\e^{2u}\rangle}+B
+  \ \ge\ x\e^{-G}+B,\qquad
+ B=\left\langle\e^{-2u}\left|X-
+    \frac{Q\e^{2u}}{\langle\e^{2u}\rangle}\partial_t\right|^2\right\rangle .
+\]
+Averaging gives $2w''+w'^2+G+x\e^{-G}\le1$. Since $w$ tends to
+infinity at both ends, at its minimum $G+x\e^{-G}\le1$.
+For $x>1$ the minimum of $v+x\e^{-v}$ over $v\ge0$ is
+$1+\log x$. Thus $x\le1$ at the minimum of $w$, and hence everywhere.
+Set $y=u-w$, $V=\langle y_t^2\rangle$ and
+$h=1-\langle\e^{2y}\rangle^{-1}$. Jensen and Onofri give
+$0\le h\le1-\e^{-G}\le G$. Thus the averaged equation is
+\begin{align}
+ 2w''+w'^2+x+\mathcal E&=1,\label{eq:xp-charged-ode}\\
+ \mathcal E&=V+G-xh+B+\langle S\rangle
+           \ge V+(1-x)G+B+\langle S\rangle .
+ \nonumber
+\end{align}
+
+The functions $W=\e^{w/2}$ and $W_0=\sqrt f$ satisfy
+$W''\le F(W)$ and $W_0''=F(W_0)$ for the increasing function
+$F(y)=(y-Q^2 y^{-3})/4$. For $0<\epsilon<1$ the comparison
+function $W_\epsilon=(1-\epsilon)W_0$ satisfies
+$W_\epsilon''\ge F(W_\epsilon)$. Since $W/W_0\to1$ at both
+ends, a negative minimum of $W-W_\epsilon$ is impossible.
+Letting $\epsilon\downarrow0$ yields
+\[
+   v=w-b\ge0,\qquad b=\log f,\qquad
+   x=x_0\e^{-2v}\le x_0=Q^2/f^2\le\chi<1 .
+\]
+Contact at one point implies $W=W_0$ by the strong minimum
+principle applied to $W-W_0$. Then $\mathcal E=0$ in
+\eqref{eq:xp-charged-ode}, giving $G=B=0$ and the reference data.
+Jensen gives the first inequality in \eqref{eq:xp-RNdiff}.
+Finally,
+\[
+ \int_\R\log\frac{\cosh t+\cosh\alpha}{\cosh t+1}\dd t=\alpha^2 .
+\]
+Both sides vanish at zero and the derivative of the integral
+is $2\alpha$ by the substitution $\tanh(t/2)$. Therefore
+\begin{equation}
+ -\left.\frac{\dd}{\dd p}\log d_p\right|_{3-}
+     -\frac{\alpha^2}{4}=\frac14\int_\R v\,\dd t
+ \label{eq:xp-charged-deficit}
+\end{equation}
+by \eqref{eq:xp-terminal}. This proves the derivative comparison
+and its rigidity.
+
+The same difference controls the field and the conformal metric
+quantitatively. Subtracting $2b''+b'^2+x_0=1$ gives
+\begin{equation}
+ \mathcal E+v'^2=-2v''-2b'v'+x_0(1-\e^{-2v}).
+ \label{eq:xp-charge-d}
+\end{equation}
+The functions $v,v'$ decay exponentially at both ends by
+the chart assumptions. Integrate over finite intervals, integrate
+by parts and pass to the limit. Since
+$2b''+2x_0=1-b'^2+x_0\le1+\chi$, we obtain
+\begin{equation}
+ \int_\R\left[\langle(u_t-b')^2\rangle+
+       (1-\chi)G+B+\langle S\rangle\right]\dd t
+       \ \le\ (1+\chi)\int_\R v\,\dd t .
+ \label{eq:xp-charged-stab}
+\end{equation}
+
+\subsection{A divergence-free comparison for all charges}
+
+The unit-flux field associated with $U$ is radial in the
+product coordinates. We will vary its radial density over each
+sphere and correct the divergence by a tangential gradient.
+The variance $V$ in \eqref{eq:xp-charged-ode} controls the cost
+of this correction independently of $Q/\xi$.
+
+Fix $2\le p<3$ and put
+\[
+ a=a_p,\quad q=\frac{p}{p-1}=\frac{3+a}2,\quad c=\frac aq,
+ \qquad \phi=f^{-a},\quad \psi=\e^{-aw},\quad H(v)=\frac{1-\e^{-av}}a .
+\]
+Thus $0<a\le1$, $q\le2$, $0<c\le1/2$. Write
+\[
+ \Delta_a=\int_\R(\phi-\psi)\,\dd t
+           =a\int_\R\phi H(v)\,\dd t\ge0 .
+\]
+Multiply \eqref{eq:xp-charge-d} by $\psi$ and integrate by parts.
+The end terms vanish by the one-derivative asymptotics. Since
+$\psi'=-a(b'+v')\psi$ and $\psi v'=\phi(H(v))'$,
+\begin{align}
+ \int_\R\psi\big[\mathcal E+(1+2a)v'^2\big]\,\dd t
+ &= \int_\R\phi\left[
+ 2(1+a)(b''-ab'^2)H(v)+x_0\e^{-av}(1-\e^{-2v})\right]\,\dd t
+ \nonumber\\
+ &\le\frac{2}{a}\Delta_a .
+ \label{eq:xp-charge-variance}
+\end{align}
+Indeed $\e^{-av}(1-\e^{-2v})\le2v\e^{-av}\le2H(v)$, and
+$2(1+a)b''+2x_0=(1+a)(1-b'^2)+(1-a)x_0\le2$.
+
+We next use $y\ge-\log4$ on every sphere. The scalar curvature
+hypothesis implies $\Delta_\delta\Phi\le0$. Applying Green's
+formula on concentric annuli gives
+\[
+ \Phi(x)=1+\frac{\xi}{|x|}+\frac1{4\pi}\int_{\R^3}
+                   \frac{-\Delta_\delta\Phi(z)}{|x-z|}\,\dd z .
+\]
+The two end terms converge by the assumed asymptotics and the
+integrand is nonnegative. For $|x|=r$ the kernel is at least
+$1/(r+|z|)$, in particular at least half its spherical mean
+$1/\max(r,|z|)$. Hence $\Phi\ge\langle\Phi\rangle/2$ and
+Jensen's inequality gives $y=2(\log\Phi-\langle\log\Phi\rangle)
+\ge-\log4$.
+
+On each slice let $h_0$ solve $\Delta_\omega h_0=y_t$ with
+zero mean. By Poincar\'e and integration by parts,
+$\langle|\nabla_\omega h_0|^2\rangle\le V/2$.
+Consider the product vector field
+\[
+ \mathcal Z=(1+cy)\partial_t-c\nabla_\omega h_0 .
+\]
+It is divergence free for $g_0$ and $\langle\mathcal Z^t\rangle=1$.
+Consequently $\e^{-3u}\mathcal Z$ is divergence free for $g$,
+has flux $4\pi$, and is an admissible dual competitor by
+the integrability estimate below.
+With $A=1+cy\ge1-c\log4>0$, concavity of the power $q/2$ gives
+\[
+ \e^{-ay}|\mathcal Z|_{g_0}^q
+ \le \e^{-ay} A^q+
+   \frac{a^2}{2q}4^a(1-c\log4)^{q-2}|\nabla_\omega h_0|^2 .
+\]
+Here $\e^{-ay}A^q\le1$ by $1+cy\le\e^{cy}$, with equality
+only for $y=0$. Define
+\[
+ \eta=\frac{a}{2q}4^a(1-c\log4)^{q-2}
+ \le \left(4\sqrt{1-\log2}\right)^{a-1}\le1,
+\]
+using $a/(2q)\le1/4$ and $q-2=-(1-a)/2$.
+Since $|\e^{-3u}\mathcal Z|_g=\e^{-2u}|\mathcal Z|_{g_0}$,
+$\dd V_g=\e^{3u}\dd V_{g_0}$ and $3-2q=-a$,
+\eqref{eq:xp-dual} gives
+\begin{align*}
+ D_p&\le\int_\R\psi
+       \langle\e^{-ay}|\mathcal Z|_{g_0}^q\rangle\,\dd t\\
+ &\le\int_\R\psi\langle\e^{-ay}A^q\rangle\,\dd t
+       +\frac{a\eta}2\int_\R\psi V\,\dd t.
+\end{align*}
+Combining these estimates with \eqref{eq:xp-charge-variance}
+gives the deficit bound
+\begin{align}
+ \int_\R f^{-a}\dd t-D_p
+ &\ge (1-\eta)\Delta_a
+   +\int_\R\psi\langle1-\e^{-ay}A^q\rangle\,\dd t\nonumber\\
+ &\quad +\frac{a\eta}2\int_\R\psi
+          \left[\mathcal E-V+(1+2a)v'^2\right]\,\dd t\ge0 .
+ \label{eq:xp-charge-gap}
+\end{align}
+Equality forces $y=0$ and $v'=0$, hence $v=0$ by decay.
+The earlier rigidity result gives the reference data.
+This proves \eqref{eq:xp-RNsub}. At $p=2$,
+$\int_\R f^{-1}\dd t=\alpha/(\xi\sinh\alpha)$ with the
+continuous value at zero.
+
+\subsection{A range below the harmonic exponent}
+
+The concavity step above reverses direction for $p<2$. A smaller
+radial perturbation and a fourth moment bound on its tangential
+correction give an additional interval.
+
+\begin{proposition}\label{prop:xp-belowharm}
+Under the hypotheses of Theorem~\ref{thm:xp-RN},
+$d_p\ge d_{p,\rm RN}$ also for $9/5\le p<2$, with the same
+rigidity. We do not claim optimality of the lower endpoint.
+\end{proposition}
+
+\begin{proof}
+Use the same notation with $1<a\le3/2$, $2<q\le9/4$, but set
+\[
+ c=\frac{a}{q+6/5},\qquad \delta=a-qc=\frac65 c,\qquad
+ \frac5{16}\le c\le\frac{10}{23},\qquad \delta\le\frac{12}{23}.
+\]
+The weighted integration by parts in \eqref{eq:xp-charge-variance}
+now gives
+\begin{equation}
+ \int_\R\psi\mathcal E\,\dd t
+   \le \frac{1+a}{a}\Delta_a ,
+ \label{eq:xp-rn-largea}
+\end{equation}
+since now $2(1+a)b''+2x_0=(1+a)(1-b'^2)+(1-a)x_0\le1+a$.
+
+\lead{Two consequences of superharmonicity.}
+We claim that on every sphere
+\begin{equation}
+ y\ge-L,\quad L=2-\frac23\log4,\qquad
+ \langle|u_t|\rangle\le1 .
+ \label{eq:xp-rn-sphere}
+\end{equation}
+For the first bound put $F(\omega)=\Phi(r\omega)$ at fixed $r$.
+By the Newton representation it is a positive superposition of
+\[
+ K(\omega)=(1+\lambda^2-2\lambda\,\eta\cdot\omega)^{-1/2},
+ \qquad |\eta|=1,\quad0\le\lambda\le1.
+\]
+Indeed use $\lambda=\min(|z|/r,r/|z|)$ for a source at $z\ne0$.
+These kernels have $\langle K\rangle=1$ and
+$\langle K\omega\rangle=\lambda\eta/3$, by direct integration.
+At a fixed $\omega_0$, with $s=\lambda\eta\cdot\omega_0$,
+\[
+ K(\omega_0)\ge(2-2s)^{-1/2}\ge(5+s)/8
+\]
+by the tangent at $s=-1$. Therefore
+$F(\omega_0)\ge(5/8)\langle F(1+\tfrac35\omega\cdot\omega_0)\rangle$.
+Taking logarithms and applying Jensen yields
+\[
+ \log F(\omega_0)-\langle\log F\rangle
+ \ge\log(5/8)+\tfrac12\int_{-1}^1\log(1+3s/5)\dd s
+ =\tfrac13\log4-1 .
+\]
+This proves the first assertion in \eqref{eq:xp-rn-sphere}.
+
+Let $J$ be the harmonic extension of $F$ to the Euclidean unit
+ball, with outward derivative $\Lambda F$ on its boundary.
+The superharmonic function $\Phi(r\,\cdot)$ dominates $J$ on
+the punctured ball and the Kelvin transform of $J$ outside,
+by comparison at zero and infinity. Taking one-sided derivatives
+at their common boundary yields
+\[
+ -F-\Lambda F\le r\,\partial_r\Phi\le\Lambda F.
+\]
+Hence $|u_t|\le 1+2\Lambda F/F$. The average of $\Lambda F/F$
+is nonpositive since $\Delta\log J=-|\nabla\log J|^2$.
+This proves the second assertion.
+
+\lead{The tangential correction.}
+Keep $\Delta_\omega h_0=y_t$ and put
+$T=|\nabla_\omega h_0|$, $D=\langle T^2\rangle\le V/2$.
+The mean-zero Green kernel for $\Delta_\omega$ in normalized
+measure is $1+\log((1-\omega\cdot\eta)/2)$, as one checks
+by the radial Laplacian and the logarithmic singularity.
+Its squared integral is $\int_0^1(1+\log s)^2\dd s=1$.
+Thus $\|h_0\|_\infty\le\sqrt V$, and
+\[
+ D=-\langle h_0 u_t\rangle\le\sqrt V .
+\]
+The spherical interpolation inequality in
+\href{https://arxiv.org/pdf/1210.1853\#page=1}{Dolbeault,
+Esteban, Kowalczyk and Loss, equation~(1)}~\cite{22} gives
+$\langle T^4\rangle^{1/2}\le D+\langle|\nabla_\omega T|^2\rangle$.
+By $|\nabla_\omega T|\le|\nabla_\omega^2 h_0|$ a.e. and the
+integrated Bochner identity on the unit sphere,
+\[
+                \langle T^4\rangle^{1/2}\le V .
+\]
+
+Write $A=1+cy\ge A_*=1-cL>0$, $\epsilon=(q-2)/2\le1/8$.
+Using the same field $\mathcal Z$, the mean value inequality
+for the power $1+\epsilon$ gives
+\begin{align*}
+ \langle\e^{-ay}|\mathcal Z|^q\rangle
+ &\le\langle\e^{-ay}A^q\rangle+
+       \frac q2 c^2\e^{aL}\langle T^2(A_*^2+c^2T^2)^\epsilon\rangle .
+\end{align*}
+Here the product norm is understood. At fixed $T$ the function
+$\e^{-ay}(A^2+c^2T^2)^\epsilon$ is decreasing in $y\ge-L$,
+since $2\epsilon c/A_*<a$.
+For $V>0$ put $\theta=2D/V\in(0,1]$. Then $V\le4/\theta^2$ by
+$D\le\sqrt V$. Jensen with weight $T^2$ gives
+\begin{align*}
+ \langle T^2(A_*^2+c^2T^2)^\epsilon\rangle
+ &\le D^{1-\epsilon}(A_*^2D+c^2 V^2)^\epsilon\\
+ &\le\frac V2\theta^{1-3\epsilon}(A_*^2+8c^2)^\epsilon
+ \le\frac V2\,2^{1/8}.
+\end{align*}
+Indeed $1<L<11/10$ and
+$(11/16)^2+8(10/23)^2<2$. For $V=0$ the estimate is immediate.
+
+\lead{The radial term.}
+For $s=\delta y>-6/5$ we have
+\[
+ \e^{-ay} A^q
+ =\e^{-s}\big[(1+5s/6)\e^{-5s/6}\big]^q
+ \le (1+5s/6)^2\e^{-8s/3}
+ \le 1-s+\min(s^2/2,s^4).
+\]
+For $s<0$ the ratio of the middle expression to $1-s$ is
+increasing up to zero. Its logarithmic derivative is
+$s(7-40s)/(3(5s^2+s-6))>0$ for $-6/5<s<0$.
+For $s\ge0$ the quadratic bound follows from
+$\e^{-s}\le1-s+s^2/2$. To check the quartic bound expand
+$(1-s+s^4)\e^{8s/3}-(1+5s/6)^2$. The coefficients from
+degree five on are positive, since
+$n(n-1)(n-2)(n-3)>(8/3)^3(n-8/3)$ for $n\ge5$.
+The degree-five coefficient is $6136/3645>3/2$, so the
+expansion is bounded below by
+\[
+ s^2\left(\frac7{36}-\frac{32}{81}s-\frac{13}{243}s^2+
+                             \frac32s^3\right)\ge0 .
+\]
+The bracket is positive up to $2/5$ even omitting its cubic
+term and is increasing thereafter.
+
+As $\langle y\rangle=0$, the same spherical inequality
+and Poincar\'e give $\langle y^4\rangle^{1/2}\le 3G/2$.
+Consequently
+\[
+ \langle\e^{-ay}A^q\rangle-1\le
+ \min\left(\frac{\delta^2}4G,\frac{9\delta^4}4G^2\right)
+ \le \tfrac12(G-xh).
+\]
+In fact $G-xh\ge G-1+\e^{-G}\ge\e^{-1}\min(G^2,G)$,
+using Taylor's integral remainder up to one and monotonicity
+of $(G-1+\e^{-G})/G$ thereafter. Both coefficients in the
+minimum are below $1/(2\e)$ by $\delta\le12/23$.
+
+\lead{Conclusion.}
+The dual trial and the two bounds imply
+\[
+ D_p\le\int_\R\psi\,\dd t+
+       \int_\R\psi\left[\tfrac12(G-xh)+C_a V\right]\dd t,
+ \qquad C_a=\frac{q c^2}4\e^{aL}2^{1/8}.
+\]
+We have $\max(1/2,C_a)<a/(1+a)$. Indeed $c^2/a$ is increasing
+on this interval, so
+\[
+ \frac{1+a}{a}C_a\le
+ \frac53\cdot\frac9{16}\left(\frac{10}{23}\right)^2
+         \frac{\e^3}4\,2^{1/8}<1 .
+\]
+Since $\mathcal E\ge V+G-xh$, \eqref{eq:xp-rn-largea} gives
+$D_p\le\int_\R f^{-a}\dd t$, strictly unless $\Delta_a=0$.
+In the latter case $v=0$ and the reference rigidity applies.
+\end{proof}
+
+\begin{corollary}\label{cor:xp-rn-gap}
+Under the hypotheses of Theorem~\ref{thm:xp-RN},
+for $9/5\le p<3$ and $a=a_p$ one has
+\[
+ \int_\R f^{-a}\dd t-D_p
+ \ge\frac1{40}\int_\R f^{-a}(1-\e^{-av})\,\dd t
+ \ge\frac{a}{100}\int_\R\psi\big[\mathcal E+(1+2a)v'^2\big]\,\dd t .
+\]
+\end{corollary}
+\begin{proof}
+If $0<a\le1$, repeat \eqref{eq:xp-charge-gap} with
+$y\ge-L$ from \eqref{eq:xp-rn-sphere}. Its coefficient $\eta$
+is replaced by
+\[
+  \frac{a}{2q}\e^{aL}(1-cL)^{q-2}
+   \le\frac{\e^L}4
+       \left(\e^L\sqrt{1-L/2}\right)^{a-1}
+   \le\frac{\e^L}4<\frac34 .
+\]
+If $1<a\le3/2$, the radial estimate in the proposition allows
+the coefficient $1/2$ of $G-xh$ to be replaced by $23/50$ since
+$\e\max(\delta^2/4,9\delta^4/4)<23/50$. Its tangential
+estimate gives $C_a(1+a)/a<39/40$. Consequently the loss
+from both terms together is at most $(39/40)\Delta_a$.
+Finally the weighted integration by parts in
+\eqref{eq:xp-charge-variance}, retaining the positive
+derivative term also in \eqref{eq:xp-rn-largea}, gives the
+last inequality since $\max(2,1+a)\le5/2$.
+\end{proof}
+
+\begin{remark}
+There is also an interval next to $p=1$ for each fixed bridge
+with $n=1$, even without the conformal chart. Indeed, the
+separating area comparison \eqref{eq:xp-screencritical} proved
+below gives $d_1>d_{1,\rm RN}$ unless the data are the reference
+data, where $d_{1,\rm RN}=(2\xi+\sqrt{4\xi^2+Q^2})/4$.
+By Theorem~\ref{thm:xp-limits} the strict inequality then
+persists for all $p>1$ sufficiently close to one. This argument
+does not give a uniform interval over different metrics.
+\end{remark}
+
+\section{Least separating area at fixed charge and capacity}
+\label{sec:xp-screens}
+
+We now drop the global conformal chart. Assume a bridge as in
+Section~\ref{sec:xp-intro} carries a smooth field $E$ with
+$\diver_g E=0$, $R_g\ge2|E|^2$ and flux $4\pi Q\ge0$ toward
+the positive end. Denote by $d_{p,\rm RN}(Q,\xi)$ the reference
+length in Section~\ref{sec:xp-charge} and put
+\[
+       r=\sqrt{\Amin/(4\pi)},\qquad
+       \beta=\frac{Q}{r\sqrt n},\qquad
+       \xi_*=\frac{r(1-\beta^2)}{4\sqrt n}.
+\]
+
+\begin{theorem}[Area and the critical length]\label{thm:xp-screen}
+One has $\beta<1$ and
+\begin{equation}
+ d_p\ \le\ n^{1/(3-p)}\,d_{p,\rm RN}(Q/n,\xi_*),
+                          \qquad 1<p<3 .
+ \label{eq:xp-screen}
+\end{equation}
+At $n=1$, in particular,
+\begin{equation}
+  \boxed{\displaystyle
+   \sqrt{\frac{\Amin}{4\pi}}\ \ge\ 2\xi+\sqrt{4\xi^2+Q^2}.}
+ \label{eq:xp-screencritical}
+\end{equation}
+Equality in either inequality characterizes the reference
+Reissner--Nordstr\"om data, with $n=1$. At each fixed $Q,n,d_p$
+the bound \eqref{eq:xp-screen}, solved for $r$, is the exact
+infimum. At fixed $Q,\xi$ and $n>1$ the infimum of separating
+areas is $4\pi Q^2/n$, never attained.
+\end{theorem}
+
+At $p=2$, \eqref{eq:xp-screen} reads
+$r\sqrt n\ge Q\coth(Q/(4K_2))$, with value $4K_2$ at zero charge.
+The argument extends the capacity trial of
+\href{https://arxiv.org/pdf/0707.3337\#page=3}{Bray and Miao,
+Theorem~1}~\cite{23} and its $p$-version in
+\href{https://arxiv.org/pdf/2305.01453\#page=12}{Benatti,
+Fogagnolo and Mazzieri, Proposition~2.13}~\cite{6}.
+For the charged curvature term compare
+\href{https://arxiv.org/pdf/1907.07967\#page=8}{McCormick,
+Section~3}~\cite{24}. We use the two flows also at the logarithmic
+endpoint, where a unit-flux test recovers rigidity.
+
+\subsection{The trial from the two sides}
+
+A least-area separator $S$ exists. Minimize perimeter between
+two sufficiently far strictly mean convex coordinate spheres
+with the prescribed end sides. Use
+\href{https://arxiv.org/pdf/2205.08428\#page=5}{Hu, Liu and
+Shi, Definition~2.2 and Lemma~2.3}~\cite{25} with prescribed mean curvature
+zero for existence and smoothness. The maximum principle keeps
+these minimal surfaces out of the foliations by far coordinate
+spheres, so enlarging the cuts gives a global minimum.
+Both sides are connected since a component missing the ends
+could be removed or filled at a strict saving. The separator
+is outward minimizing toward either end.
+
+For each side fill the other infinity smoothly by a ball and
+take the filled opposite side as initial region. The resulting
+manifold is complete without boundary. Outside a large compact
+set $\log |x|$ is a proper subsolution, since the coordinate
+spheres have outward mean curvature $(2+o(1))/|x|$ while
+$|\nabla\log|x||=(1+o(1))/|x|$. Apply the
+weak inverse mean curvature flow of
+\href{https://math.jhu.edu/~js/Math646/huisken-ilmanen.pdf\#page=28}{Huisken and Ilmanen, Theorem~3.1 and Remark~1}~\cite{26}.
+The proper locally Lipschitz arrival time $s$, zero on the
+initial region, has cuts $N_t$ of area $4\pi r^2\e^t$ with
+weak mean curvature $H=|\nabla s|$ a.e. on a.e. cut, by
+\href{https://math.jhu.edu/~js/Math646/huisken-ilmanen.pdf\#page=16}{their Lemmas~1.2, 1.4, 1.6}~\cite{26} and
+\href{https://math.jhu.edu/~js/Math646/huisken-ilmanen.pdf\#page=18}{(1.12)}~\cite{26}. This includes a possible
+initial jump with no area change. The sublevels and their open
+exteriors are connected for almost every time by the absence
+of detached compact components in
+\href{https://math.jhu.edu/~js/Math646/huisken-ilmanen.pdf\#page=42}{the proof of Lemma~4.2(i)}~\cite{26}, connectedness of the initial region
+and the single remaining end. Restoring the other end preserves
+connectedness. Thus $\chi(N_t)\le2n$ by the intersection
+argument of Section~\ref{sec:xp-levels}.
+
+Write $Z(t)=(16\pi)^{-1}\int_{N_t}H^2\dd S$, $Z(0)=0$.
+The flux on each cut has magnitude $4\pi Q$. By Cauchy--Schwarz,
+$\int_{N_t}R_g\dd S\ge8\pi Q^2/(r^2\e^t)$.
+\href{https://math.jhu.edu/~js/Math646/huisken-ilmanen.pdf\#page=53}{Huisken and Ilmanen, (5.22)}~\cite{26} therefore gives
+\[
+ Z(v)-Z(u)\le \frac12\int_u^v
+       \left[n-Z(t)-\frac{Q^2}{r^2\e^t}\right]\dd t,\qquad 0\le u<v .
+\]
+The integral inequality makes $Z$ minus the primitive of the
+right hand integrand nonincreasing. Multiplying the resulting
+measure inequality by $\e^{t/2}$ and using $Z(0)=0$ yields
+\[
+ 0\le Z(t)\le Z_*(t):=n(1-\e^{-t/2})(1-\beta^2\e^{-t/2})
+\]
+a.e., forcing $\beta\le1$.
+
+Fix $a=a_p>0$ and put $R(t)=r\e^{t/2}$. For a profile of
+$s$ the weight of its $p$-energy by coarea is bounded by
+\[
+  \frac1{4\pi}\int_{N_t}H^{p-1}\dd S
+     \le R(t)^{3-p}(2\sqrt{Z_*(t)})^{p-1}
+     =F_a'(t)^{1-p},\qquad
+  F_a(t)=\int_0^t\frac{R(v)^{-a}}{2\sqrt{Z_*(v)}}\dd v .
+\]
+First truncate the defining integral to a compact subinterval
+of $(0,\infty)$. Use the profile $+F_a$ on the positive side
+and $-F_a$ on the other. Its normalized energy is at most
+its total jump. Rescaling to unit jump and exhausting gives
+\begin{equation}
+ D_p\ \ge\ D_*:=2F_a(\infty)=\frac{2r^{-a}}{\sqrt n}
+       \int_0^1\frac{x^{a-1}\dd x}{\sqrt{(1-x)(1-\beta^2 x)}} .
+ \label{eq:xp-screenD}
+\end{equation}
+In particular $\beta=1$ is impossible. The integral is strictly
+decreasing after multiplication by $r^{-a}$ as $r$ increases
+from $Q/\sqrt n$ to infinity, with range $(0,\infty)$.
+For the reference data of charge $Q/n$ and critical length
+$\xi_*$ the central radius is $r/\sqrt n$. Its radial resistance
+is $n^{(1+a)/2}D_*$ by changing from the coordinate in
+\eqref{eq:xp-RN} to the area radius $R/\sqrt n$.
+Since $(1+a)/2=1/(p-1)$, this proves \eqref{eq:xp-screen}.
+At $n=1$, taking $p\uparrow3$ gives $\xi\le\xi_*$ and
+hence \eqref{eq:xp-screencritical}.
+
+\subsection{Rigidity through possible jumps}
+
+Denote the full signed profile by $T_a=\pm F_a(s)$, including
+$a=0$ on bounded flow intervals. It is continuous and locally
+Sobolev, with gradient $\pm F_a'(s)\nabla s$ for $s>0$ and
+zero a.e. on $\{s=0\}$. Indeed the truncated profiles converge
+locally uniformly and the energy omitted near zero is bounded
+by twice the omitted integral, which is finite also for
+$a=0$, $p=3$. For equality at $p<3$, \eqref{eq:xp-screenD}
+and uniqueness of the minimizer imply
+$T_a=D_*(u_p-1/2)$.
+
+Suppose instead that $n=1$ and $\xi=\xi_*$. Put $X=\flux_3$.
+The normalized integral of $X\cdot\nabla T_a$ equals $D_*$
+by truncation and unit flux. Thus
+\[
+ 0\le\fintM\left(\frac{|\nabla T_a|^p}p+
+                 \frac{|X|^{p'}}{p'}-X\cdot\nabla T_a\right)\dd V
+ \le \frac1{p'}\left(\fintM|X|^{p'}\dd V-D_*\right).
+\]
+The last difference tends to zero by the expansion of the
+upper trial in \eqref{eq:xp-residue}, applied to both the given
+and the reference metric. Their terms $I_p\xi^{-a}$ coincide.
+Fatou and equality in Young's inequality give
+$\nabla T_0=\nabla U$ a.e. Hence $T_0=U+c$.
+
+In either case $T=T_a$ is $p$-harmonic, taking $p=3$ for
+$a=0$. Write $R=r\e^{s/2}$ as a function of $T$.
+This is smooth, even at zero since $F_a(s)$ is a smooth odd
+function of $\sqrt s$ near zero with nonzero linear term.
+On the noncritical set of $T$ where $T\ne0$, $s$ is a smooth
+submersion. The mean curvature toward increasing $T$ is
+$H_T=(\dd s/\dd T)|\nabla T|$ by the weak flow identity,
+first a.e., then by smoothness. With $z=|\nabla T|$ the
+$p$-equation gives along each gradient trajectory
+\[
+     \frac{\dd\log z}{\dd T}=-\frac1{p-1}\frac{\dd s}{\dd T},
+           \qquad z R^{2/(p-1)}=\text{constant}.
+\]
+The identity extends across noncritical points with $T=0$
+by continuity. On a compact interior label interval the speed
+stays positive on each such trajectory. Properness and smooth
+continuation therefore take it to both ends.
+
+The constant is the same on every trajectory by
+\eqref{eq:xp-asym}. Indeed if $a>0$, the remaining jump of $T$
+toward the positive end is asymptotic both to
+$R^{-a}/(a\sqrt n)$ and to $|x|^{-a}/a$.
+Thus $R/|x|\to n^{-1/(2a)}$, while $z|x|^{1+a}\to1$ by
+\eqref{eq:xp-leading} and the normalization of $T_a$.
+For $a=0$, $R$ is exactly $f(T)$ of \eqref{eq:xp-RN}
+with $\xi=\xi_*$, by its defining integral. Hence
+$R\sim\xi_*\e^T$ and $R/|x|\to\e^c$ at the positive end
+since $T_0=U+c$ and $\xi=\xi_*$. In both cases the constant
+is positive.
+The noncritical set is now closed as well as open. As in
+Section~\ref{sec:xp-rigid} all levels are connected spheres
+and $n=1$. The transported area is $4\pi R^2$ by the flow
+area formula and continuity, so the unit flux of $T$ fixes
+$z=R^{-2/(p-1)}$.
+
+Consequently the metric has form \eqref{eq:xp-slice} with
+radius $R$ and
+\[
+ R_l^2=(1-r/R)(1-\beta^2 r/R).
+\]
+Its scalar curvature is
+$2K_{\gamma_l}/R^2-4R_{ll}/R-2R_l^2/R^2-
+|\partial_l\gamma_l|_{\gamma_l}^2/4$.
+The spherical average of the first three terms is
+$2Q^2/R^4$ by Gauss--Bonnet and the radial equation.
+The flux gives an average of $2|E|^2$ at least this large.
+Thus $\partial_l\gamma_l=0$, $E$ is the radial reference
+field, and the scalar equation gives $K_{\gamma_l}=1$.
+This proves rigidity. The radial model gives equality directly,
+since its central sphere minimizes separating area by projection.
+Sharpness for $n>1$ is proved in Section~\ref{sec:xp-topology}.
+
+\section{Sharp dependence on the number of components}
+\label{sec:xp-topology}
+
+We finish Theorem~\ref{thm:xp-main} with examples at each
+fixed $n\ge2$. Use the classical inversion construction of
+\href{https://www.sciencedirect.com/science/article/pii/0003491663900678}{Misner}~\cite{27} and
+Lindquist~\cite{28}.
+See also \href{https://arxiv.org/pdf/gr-qc/9804055\#page=12}{Giulini's account}~\cite{29} of the image series.
+The point here is the simultaneous behavior of the capacities
+at different exponents, including the logarithmic endpoint.
+
+Fix $n$ points $P_i=L b_i$ with the $b_i$ fixed and
+$|b_i-b_j|\ge1$ for $i\ne j$. Let $L$ tend to infinity and
+write $r_i=|x-P_i|$. On the common exterior $\Omega_L$
+of the open unit balls let
+\[
+ T_i u(x)=r_i^{-1}u\big(P_i+(x-P_i)/r_i^2\big),\qquad
+ \Phi=1+\sum_{j\ge1}
+        \sum_{\substack{i_1,\ldots,i_j\\ i_h\ne i_{h+1}}}
+                  T_{i_1}\cdots T_{i_j}1 .
+\]
+The inner sum uses distinct consecutive indices.
+On the enlarged exterior $r_i>1/2$ the first inversion
+lands within distance two of its center. Each subsequent
+factor is bounded above by $1/(L-2)$. There are
+$n(n-1)^{j-1}$ words of length $j$, giving a geometric
+majorant of ratio $(n-1)/(L-2)$. Thus the convergent
+positive harmonic series satisfies
+\[
+ 0\le \Phi-1-\sum_i r_i^{-1}\le
+                              C_n L^{-1}\sum_i r_i^{-1}.
+\]
+Convergence is smooth on compact subsets by interior estimates.
+The series gives the AF expansion $\Phi=1+c_L/r+O_2(r^{-2})$
+by inversion at infinity. Since $T_i^2=1$, pairing words with
+and without initial letter $i$ gives $T_i\Phi=\Phi$ on the
+corresponding collar.
+
+Set $g_L=\Phi^4\delta$. It is scalar flat.
+The boundary spheres are totally geodesic by inversion
+symmetry and the reflected double is smooth. Use either
+the exterior or its double. In the former $m=n$ and $b_1=0$.
+In the latter, filling each infinity leaves two copies of
+a three-sphere with $n$ balls removed, joined along their
+boundary spheres. Mayer--Vietoris gives $b_1=n-1$.
+The integer in Theorem~\ref{thm:xp-main} is therefore $n$
+in both cases.
+
+\subsection{A uniform estimate up to the critical power}
+
+Use subscripts $L$ to specify this family. For $2\le p<3$
+put $a=a_p$, $s=n^{-1/(p-1)}$ and
+\[
+ J=\frac{I_p}{k}=\int_1^\infty
+              (1+1/r)^{-2a}r^{-1-a}\dd r .
+\]
+This is the one-sided model resistance in isotropic radius.
+For the double, reflection and uniqueness force the middle
+value $1/2$ on every fixed sphere. Hence $D_{p,L}$ on
+the double equals twice the one-sided value. We will show
+\begin{equation}
+           \frac{D_{p,L}}k=sJ+(1-s)\frac{L^{-a}}a+O(L^{-a}),
+      \qquad 0<a\le1 ,
+ \label{eq:xp-uniform}
+\end{equation}
+uniformly in $a$ as $L\to\infty$. Constants may depend on the
+fixed configuration and $n$.
+
+Choose small fixed $c>0$ so that $1<r_i<cL$ are disjoint
+annuli, and fixed $B$ so large that these lie in $r<BL$.
+On an inner annulus
+$\Phi=1+1/r_i+O(L^{-1})$, while for $r>BL$ one has
+$\Phi=1+O(r^{-1})$. In either region a radial trial has
+normalized $p$-energy weight equal to the spherical average
+of $\Phi^{6-2p}$ times the squared radius.
+The radial resistance is the integral of this weight to
+the power $-1/(p-1)$. On an inner annulus it therefore equals
+\[
+ \big(1+O(a/L)\big)
+          \int_1^{cL}(1+1/r)^{-2a}r^{-1-a}\dd r
+       =J-\frac{(cL)^{-a}}a+O(L^{-a}).
+\]
+Indeed $aJ$ is bounded, $1/L\le L^{-a}$ and the tail
+integrand differs from $r^{-1-a}$ by $O(ar^{-2-a})$.
+For a common unit jump on these $n$ annuli their energies add,
+so the joint resistance is at least $s$ times the smallest
+individual resistance. In the outer region the corresponding
+radial resistance is $(BL)^{-a}/a+O(L^{-1-a})$.
+Join these trials by a constant in the intervening region,
+assigning the two jumps proportionally to the two resistances.
+The resulting resistance is their sum. The replacement
+of $(cL)^{-a}$ and $(BL)^{-a}$ by $L^{-a}$ incurs an error
+of order $aL^{-a}$ before division by $a$. This proves
+the lower bound in \eqref{eq:xp-uniform}.
+
+For the upper bound on the exterior use the unit field
+\[
+ X=\Phi^{-6}Y,\qquad Y=\frac1n\sum_i \frac{x-P_i}{r_i^3}.
+\]
+It is divergence free by the conformal volume formula,
+and $|X|_{g_L}=\Phi^{-4}|Y|$. Since $2p'=3+a$, its
+normalized dual integral is
+\[
+  \frac1{4\pi}\int_{\Omega_L}\Phi^{6-4p'}|Y|^{p'}\dd x
+    =\frac1{4\pi}\int_{\Omega_L}\Phi^{-2a}|Y|^{p'}\dd x .
+\]
+In an inner annulus
+$Y=(x-P_i)/(n r_i^3)+O(L^{-2})$. Replacing it by its
+leading part costs at most
+\[
+ C\left(L^{-2}\int_1^{cL} r^{\,1-a}\dd r+L^{3-2p'}\right)
+                    =O(L^{-a}),
+\]
+by the mean value inequality for the power $p'$. Summation
+and the estimate on $\Phi$ give
+$s[J-(cL)^{-a}/a]+O(L^{-a})$ on the inner annuli.
+In the intervening region $|Y|\le C L^{-2}$ and the
+volume is $O(L^3)$. For $r>BL$,
+$Y=x/r^3+O(L/r^3)$, so the outer contribution is
+$(BL)^{-a}/a+O(L^{-a})$ by integration against
+$r^{-1-a}\dd r$ with relative error $O(L/r)$.
+This proves \eqref{eq:xp-uniform} by \eqref{eq:xp-dual}.
+
+\subsection{Sharpness and the joint limit}
+
+Since $aJ=1+O(a^2)$ and stays bounded away from zero,
+\eqref{eq:xp-uniform} gives
+\begin{equation}
+      \log d_{p,L}=-\frac1a\log\big[s+(1-s)L^{-a}\big]+O(L^{-a})
+                  \qquad (2\le p<3).
+ \label{eq:xp-joint}
+\end{equation}
+Indeed $D_{p,L}/I_p$ differs from the quantity inside
+the logarithm by $O(aL^{-a})$, and that quantity is bounded
+below by $1/n$. For each fixed $p\ge2$ below three,
+$d_{p,L}\to n^{1/(3-p)}$.
+The fixed spheres have total area tending to $64\pi n$
+by smooth convergence on their collars. For an exterior
+push the spheres a vanishing distance outwards before using
+them as an interior separator. Thus
+$\limsup d_{1,L}\le\sqrt n$. Monotonicity of
+$\ell_{p,L}=n^{-1/(3-p)}d_{p,L}$ between $1$ and $2$ now
+gives, for every fixed $1\le p<3$,
+\begin{equation}
+                    d_{p,L}\longrightarrow n^{1/(3-p)} .
+ \label{eq:xp-sharp}
+\end{equation}
+
+Taking $p\uparrow3$ at fixed large $L$ in \eqref{eq:xp-joint}
+and using Theorem~\ref{thm:xp-limits} gives
+\begin{equation}
+            \log \xi_L=(1-n^{-1/2})\log L+O(1).
+ \label{eq:xp-growth}
+\end{equation}
+More generally if $L\to\infty$ and $a_p\log L\to\lambda$
+with $0<\lambda<\infty$, then
+\[
+ \frac{\log d_{p,L}}{\log L}\ \longrightarrow\
+   -\frac1\lambda\log\left[n^{-1/2}+(1-n^{-1/2})\e^{-\lambda}\right].
+\]
+Its continuous values at zero and infinity, $1-n^{-1/2}$
+and zero respectively, give the limits in those regimes as
+well for $2\le p<3$ by \eqref{eq:xp-joint}.
+
+Thus the same sequence approaches equality for every fixed
+pair of subcritical powers while its critical length tends
+to infinity. A common dilation can fix one subcritical length
+exactly since all the lengths scale in the same way.
+This proves sharpness and the endpoint obstruction asserted
+in Theorem~\ref{thm:xp-main}.
+
+\subsection{Relative homology and mass}
+
+The monopole bound for the image series gives
+$c_L=n+O(1/L)$ and hence $m_{\rm ADM}=2c_L\to2n$ at each end.
+Together with \eqref{eq:xp-sharp} this proves sharpness in
+Corollary~\ref{cor:xp-mass}. For every $2<p<3$ and $n>1$,
+\[
+      \lim_{L\to\infty}2d_{p,L}=2n^{1/(3-p)}>2n .
+\]
+The unadjusted comparison $m_{\rm ADM}\ge2d_p$ thus fails for
+these exteriors even though
+$H_2(M,\partial M;\mathbb Z)=0$.
+Indeed, for a compact truncation with outer sphere $S_R$,
+duality gives
+\[
+ H_2(M,\partial M;\mathbb Z)=H^1(M_R,S_R;\mathbb Z)
+                            =H^1(M_R;\mathbb Z),
+\]
+the last isomorphism using connectedness and simple connectedness
+of $S_R$. Here $M_R$ is simply connected. Nevertheless, the
+levels sufficiently close to the ground have $n$ components.
+This distinction matters when interpreting
+\href{https://arxiv.org/pdf/2305.19784v4\#page=4}{Mazurowski
+and Yao, Corollary~6 in arXiv version~4}~\cite{1}. Their
+\href{https://arxiv.org/pdf/2305.19784v4\#page=16}{argument on
+p.~16}~\cite{1} uses connected regular levels. Relative homology alone
+cannot ensure this in the presence of disconnected ground.
+This observation concerns the cited preprint version only.
+\href{https://arxiv.org/pdf/2306.00744\#page=4}{Xia, Yin and
+Zhou, Theorem~1.1}~\cite{5} impose boundary connectedness separately.
+
+\subsection{Prescribing a positive boundary parameter}
+
+For Theorem~\ref{thm:xp-ground} the preceding examples treat
+$h=0$. Fix $h>0$ and $\kappa=(1-h)/(1+h)$. On the same exteriors
+use instead
+\[
+             \Phi=1+\kappa_L\sum_i r_i^{-1}.
+\]
+For $\kappa_L$ in a compact neighborhood of $\kappa$ in $(-1,1)$,
+$\Phi$ is bounded below by a positive constant independent of
+large $L$, since at most one center is within $L/3$.
+Each boundary collar differs from its single-center model
+by $O(1/L)$ in $C^2$. On that model the boundary has area
+$4\pi(1+\kappa_L)^4$ and mean curvature
+$2(1-\kappa_L)/(1+\kappa_L)^3>0$.
+Thus the actual parameter is
+$(1-\kappa_L)/(1+\kappa_L)+O(1/L)$ uniformly.
+The first term has nonzero derivative. Continuity gives
+$\kappa_L=\kappa+O(1/L)$ realizing the prescribed $h$ exactly.
+
+The primal and dual estimates for \eqref{eq:xp-uniform}
+now hold with $J=I_p(\kappa)$, since the inner annuli have
+$\Phi=1+\kappa/r_i+O(1/L)$ and $aJ=1+O_\kappa(a^2)$.
+The boundary area tends to $4\pi n(1+\kappa)^4$, which
+gives $\limsup d_{1,L}(\kappa)\le\sqrt n$ by
+\eqref{eq:xp-ground-ends}. The same squeeze and joint
+estimate give \eqref{eq:xp-sharp} for $d_{p,L}(\kappa)$.
+The critical length is unchanged by this conformal adjustment.
+These are scalar-flat examples with $n$ components of the ground.
+
+\subsection{Exact tuning with charge}
+\label{sec:xp-tune}
+
+For the sharpness assertions of Theorem~\ref{thm:xp-screen}
+take $n\ge2$ and split the original image series for $\Phi$
+into even and odd word lengths, $P$ and $B$ respectively,
+including the empty word in $P$. For $\alpha\ge0$ put
+\[
+ u=P+\e^{-\alpha}B,\qquad v=P+\e^\alpha B,\qquad
+ g=(uv)^2\delta,\qquad E^\flat=\pm\dd\log(u/v)
+\]
+on the two sheets, with positive sign on the positive sheet.
+This is the charged image construction of
+Lindquist~\cite{28}. Compare
+\href{https://arxiv.org/pdf/hep-th/9501094\#page=31}{Ort\'in,
+Section~5.2}~\cite{30}. The relations $T_iP=B$, $T_iB=P$ ensure smooth
+reflection of the metric and the one-form. Harmonicity of
+$u,v$ gives $\diver_g E=0$ since
+$uv\nabla_\delta\log(u/v)=v\nabla_\delta u-u\nabla_\delta v$,
+and the conformal scalar curvature formula gives
+$R_g=2|\dd\log(u/v)|_g^2$. At infinity
+$B=b_L/|x|+O_1(|x|^{-2})$ with $b_L\to n$ by the image bound.
+Hence the charge is $2b_L\sinh\alpha$. The critical length
+is $\xi_L$ of \eqref{eq:xp-growth} independently of $\alpha$,
+by conformal invariance.
+
+First fix $1<p<3$. Uniformly for $\alpha$ in compact intervals,
+the lengths for these charged doubles satisfy
+\begin{equation}
+ d_{p,L}(\alpha)\ \longrightarrow\
+        n^{1/(3-p)}d_{p,\rm RN}(2\sinh\alpha,1).
+ \label{eq:xp-images-charged}
+\end{equation}
+Indeed, on an inner annulus $1<r_i<cL$ the factor $uv$ is
+$(1+\e^{-\alpha}/r_i)(1+\e^{\alpha}/r_i)+O(1/L)$.
+The radial resistance there tends to
+$\int_0^\infty[2(\cosh t+\cosh\alpha)]^{-a_p}\dd t$ by
+dominated convergence. Constant extension beyond the inner
+annuli gives the lower bound for the resistance. For the
+matching upper bound use the earlier field with
+$\Phi=\sqrt{uv}$. The error from omitting the other poles
+on each inner annulus is bounded by
+$C(L^{-2}\int_1^{cL}r^{1-a_p}\dd r+L^{-a_p})=o(1)$,
+valid also for $a_p>1$ at fixed $p$. Outside these annuli
+the integral is $O(L^{-a_p})$. Reflection and addition of
+parallel energies prove \eqref{eq:xp-images-charged}.
+On each fixed sphere $P=B=1+O(1/L)$, so its area radius
+tends to $2(1+\cosh\alpha)$.
+
+The limiting charge divided by the limiting length increases
+continuously from zero to infinity with $\alpha$.
+Indeed up to a positive constant depending on $n,p$ its
+$a_p$-th power is
+\[
+           \int_\R\left(\frac{\sinh\alpha}
+                                  {\cosh t+\cosh\alpha}\right)^{a_p}\dd t ,
+\]
+which increases strictly and diverges by monotone convergence.
+At finite $L$ the ratio depends continuously on $\alpha$ by
+uniform metric comparison at nearby parameters. Bracket its
+limiting solution on a compact interval and use continuity
+to tune the exact target ratio, taking $\alpha=0$ for zero
+charge. The tuned parameters converge to the limiting solution.
+Dilate to the desired $d_p$, retaining $E^\flat$, so that
+both $d_p$ and charge are exact. The union of the fixed spheres
+now approaches the area in \eqref{eq:xp-screen} by
+\eqref{eq:xp-images-charged}.
+
+Finally fix $Q,\xi$ and choose
+$\sinh\alpha_L=Q\xi_L/(2b_L\xi)$. Dilate by $\xi/\xi_L$
+to match both data. The resulting area radius of each fixed
+sphere is
+\[
+       \frac{\xi}{\xi_L}\,2(1+\cosh\alpha_L)(1+O(1/L))
+                    \ \longrightarrow\ Q/n .
+\]
+Here the relative error is uniform even as $\alpha_L$ diverges
+since $P=B$ on every fixed sphere. Thus the area infimum is
+$4\pi Q^2/n$, including zero when $Q=0$. Strictness follows
+from $\beta<1$. This proves the asserted formula for each
+topology at fixed charge and critical length.
+
+\section{Both signs of the derivative near the conformal exponent}
+\label{sec:xp-variation}
+
+Write $\mathcal D(g)=\left.\partial_p\log d_p\right|_{3-}$.
+Theorem~\ref{thm:xp-entropy} gives its sign when $n=1$. For
+$n>1$ even fixing the topology and the critical length leaves
+the derivative unrestricted.
+
+\begin{theorem}\label{thm:xp-both}
+For the scalar-flat inversion metrics of
+Section~\ref{sec:xp-topology}, set $s=n^{-1/2}$. Then
+\begin{equation}
+ \mathcal D(g_L)=\tfrac14s(1-s)(\log L)^2+O(\log L).
+ \label{eq:xp-der-L}
+\end{equation}
+On the same exterior and bridge topologies with $n\ge2$, for
+each $\xi>0$ and $D_*\in\R$ there is a metric of nonnegative
+scalar curvature with this critical length and $\mathcal D=D_*$,
+keeping the ground totally geodesic when present.
+There also exist fixed metrics for which $d_p$ is neither
+nonincreasing nor nondecreasing on $1<p<3$.
+\end{theorem}
+
+\begin{proof}
+The error in \eqref{eq:xp-joint} does not control a derivative.
+We use the critical potential directly. Reflection reduces
+the first assertion to the exterior, since the factors of two
+in $D_p$ and $I_p$ cancel. The potential $U$ is Euclidean
+$3$-harmonic. Set $T=\log L$, $T_i=\log(cL)$, $T_o=\log(BL)$
+with $c,B$ from the annular estimates. Use cylindrical coordinates
+$\rho=\log r_i$ on each inner annulus and $\rho=\log r$ on
+the outer annulus. Denote the product differential by $P=DU$,
+its length by $z$, and the normalized energy per unit length
+by $Q=\langle z^3\rangle$. The angular averages below are for
+the unit sphere.
+
+The inner fluxes $\theta_i=\langle z\partial_\rho U\rangle$
+are positive by the boundary point lemma and sum to one.
+The outer flux is one. Thus $Q\ge\theta_i^{3/2}$ on each inner
+annulus and $Q\ge1$ on the outer one. Let $E_m$ denote the
+normalized energy on the intervening region. Since the energy
+up to radius $R$ is $\log(R/\xi_L)+o_R(1)$, we have
+\begin{align}
+ E_m+\sum_i\int_0^{T_i}(Q-\theta_i^{3/2})\dd\rho
+      &+\int_{T_o}^\infty(Q-1)\dd\rho
+          +T_i\left(\sum_i\theta_i^{3/2}-s\right)\nonumber\\
+      &=T_o-\log\xi_L-sT_i=O(1)
+                  \label{eq:xp-distribute}
+\end{align}
+by \eqref{eq:xp-growth}. The length $T_i$ is common to all
+inner annuli. Each term on the left is nonnegative by convexity,
+so $\sum_i\theta_i^{3/2}=s+O(1/T)$. Also $z$ is bounded
+independently of $L$ on all the annuli. Indeed each unit slab
+has bounded energy by \eqref{eq:xp-distribute}, giving the
+local gradient bound of Section~\ref{sec:xp-pot} after reflection
+at the ground if necessary. On the middle region rescaling
+Euclidean coordinates by $L$ gives $L|\nabla_\delta U|\le C$
+from the bounded energy on a fixed enlargement into adjacent
+annuli. This also handles the interfaces.
+
+On the outer cylinder a first moment of the excess is needed.
+Put $w=U-\rho$, $F=zP-\dd\rho$, identifying product vectors
+and covectors. We have
+\[
+ \diver F=0,\quad \langle F^\rho\rangle=0,\quad
+ |F|\le C|Dw|,\quad F\cdot Dw\ge\tfrac12(z+1)|Dw|^2 .
+\]
+The elementary cylinder inequality of
+Section~\ref{sec:xp-ends} and \eqref{eq:xp-distribute}
+give $\int_{T_o}^\infty\langle|Dw|^2\rangle\dd\rho\le C$.
+Testing with $\eta^2(w-\langle w\rangle)$ for a cutoff in
+$\rho$, the mean derivative drops out by zero flux.
+Cauchy--Schwarz and spherical Poincar\'e then bound
+$\int\eta^2\langle|Dw|^2\rangle$ by
+$C\int|\eta'|^2\langle|Dw|^2\rangle$. Use cutoffs of width one
+starting at $a\ge T_o$, sending the upper cutoff to infinity,
+to get
+\[
+ \int_{a+1}^\infty\langle|Dw|^2\rangle\dd\rho
+      \le C\int_a^{a+1}\langle|Dw|^2\rangle\dd\rho .
+\]
+The square integral decays exponentially in $a-T_o$.
+Consequently $\int_{T_o}^\infty(1+\rho-T_o)
+\langle|Dw|\rangle\dd\rho\le C$ by summation on unit slabs.
+This bounds the first moment relative to $T_o$ of $Q-1$ and
+the absolute integral of $\langle z^3\log z\rangle$, since
+$z^3$ and $z^3\log z$ are Lipschitz on the bounded speed range.
+
+By coarea the integral of $Y$ has density on each cylinder
+\[
+             \left\langle z^3(\log z-\rho-2\log\Phi)\right\rangle
+                       \quad\text{in }\dd\rho .
+\]
+The inner contribution is
+$-\tfrac12\sum_i\theta_i^{3/2}T_i^2+O(T)=-sT^2/2+O(T)$
+by \eqref{eq:xp-distribute} and boundedness of $\Phi$.
+The middle contribution is $O(T)$ by the rescaled gradient
+estimate. The outer contribution up to radius $R$ is
+$-\tfrac12((\log R)^2-T_o^2)+O(T)$ by the first moment bound
+and $\log\Phi=O(1/r)$. For each fixed $L$ the radial cutoff
+can be replaced by the level $U=\log(R/\xi_L)$ with
+$o_R(1)$ error, by \eqref{eq:xp-log} and the logarithmic
+growth of the integrand. Hence
+\[
+ \int_0^{\log(R/\xi_L)}Y\,\dd t
+    =-\tfrac12(\log R)^2+\tfrac12(1-s)T^2+O(T)+o_R(1).
+\]
+For $\Ys=-\log\xi_L-t-2\log(1+\e^{-t})$ the integral is
+$-\tfrac12(\log R)^2+\tfrac12(\log\xi_L)^2+O(1)$.
+Subtracting, sending $R\to\infty$ first and using
+\eqref{eq:xp-growth} yields \eqref{eq:xp-der-L}
+by \eqref{eq:xp-terminal}.
+
+\lead{Varying the derivative.}Take $R$ large enough that all
+inner collars lie in $r<R$. Let $w_0$ be the Newton potential
+of a smooth nonzero nonnegative radial source in $R<r<2R$,
+normalized to equal one inside. Thus $0<w_0\le1$. Put
+\[
+ w=\Phi-1+w_0,\qquad
+ g_{\lambda,R}=(\Phi+\lambda w)^4\delta,\qquad \lambda\ge0 .
+\]
+Here $0<w/\Phi\le1$, with equality to one inside $r\le R$.
+The conformal factor is superharmonic, and the metric is a
+constant dilation of $g_L$ near the ground. It thus preserves
+nonnegative scalar curvature and has the same smooth reflection.
+On the double use the same deformation in both copies.
+The critical potential and $\xi_L$ are unchanged by conformal
+invariance. Only the logarithm of the speed changes in $Y$.
+Equation~\eqref{eq:xp-terminal} gives
+\begin{equation}
+ \mathcal D(g_L)-\mathcal D(g_{\lambda,R})
+ =\frac1{4\pi k}\int_M|\nabla U|_{g_L}^3
+                      \log(1+\lambda w/\Phi)\,\dd V_{g_L}.
+ \label{eq:xp-shell}
+\end{equation}
+The integral is finite and continuous in $\lambda$ by decay
+on each end. It increases strictly and diverges with $\lambda$
+by restriction to a fixed open set with positive speed. Given
+$D_*$, choose $L$ so that $\mathcal D(g_L)>D_*$, then tune
+$\lambda$ and dilate to fix $\xi$. A dilation leaves
+$\mathcal D$ unchanged.
+
+For the last assertion fix $1<p<q<3$ and choose $L$ large
+enough that $d_p(g_L)<d_q(g_L)$ by \eqref{eq:xp-sharp}.
+Since the length factor of the conformal change lies between
+one and $(1+\lambda)^2$, comparison of energies gives
+\[
+ d_v(g_L)\le d_v(g_{\lambda,R})\le(1+\lambda)^2d_v(g_L)
+                       \qquad(1<v<3).
+\]
+A fixed small $\lambda>0$ therefore preserves this strict pair
+for every $R$. On the other hand \eqref{eq:xp-shell} is at least
+$\log(1+\lambda)(\log(R/\xi_L)+o_R(1))$ by the truncated
+critical energy. Taking $R$ large forces
+$\mathcal D(g_{\lambda,R})<0$. Thus $d_{3-\epsilon}>d_3$
+for sufficiently small $\epsilon>0$. By continuity there is
+a strictly decreasing pair of subcritical exponents on this
+same metric.
+\end{proof}
+
+In particular one can prescribe any fixed $\mathcal D$ along
+a sequence still satisfying \eqref{eq:xp-sharp} and
+\eqref{eq:xp-growth}. For each sufficiently large $L$ choose $R$
+so the desired derivative is attained with $0\le\lambda\le1/L$.
+The metric comparison preserves every fixed subcritical limit.
+This construction gives no uniform mass bound for the deformations.
+
+\section{Discussion}
+The exponent comparison holds the metric
+and boundary data fixed. The relative entropy concerns two
+probability measures on a surface. The statements concern initial
+geometry and imply no causal properties of its evolution.
+
+\notestatus
+
+% Numeric references in order of first use.
+
+\begin{thebibliography}{99}
+
+\bibitem{1} Liam Mazurowski and Xuan Yao. Monotone quantities for $p$-harmonic functions and the sharp $p$-Penrose inequality. \href{https://doi.org/10.4310/MRL.250731120814}{Mathematical Research Letters}. We cite \href{https://arxiv.org/abs/2305.19784v4}{arXiv:\nolinkurl{2305.19784v4}}.
+
+\bibitem{2} Pengzi Miao. Monotonicity of harmonic functions on $3$-manifolds with an asymptotically flat end (2025). \href{https://arxiv.org/abs/2512.17222}{arXiv:\nolinkurl{2512.17222}}.
+
+\bibitem{3} Yukai Sun. Level sets of harmonic functions on three-dimensional manifolds with nonnegative scalar curvature (2025). \href{https://arxiv.org/abs/2509.07608}{arXiv:\nolinkurl{2509.07608}}.
+
+\bibitem{4} Francesca Oronzio. Area, Volume and Capacity in non--compact $3$--manifolds with non--negative scalar curvature (2025). \href{https://arxiv.org/abs/2504.04093}{arXiv:\nolinkurl{2504.04093}}.
+
+\bibitem{5} Chao Xia, Jiabin Yin and Xingjian Zhou. New monotonicity for $p$-capacitary functions in $3$-manifolds with nonnegative scalar curvature (2023). \href{https://arxiv.org/abs/2306.00744}{arXiv:\nolinkurl{2306.00744}}.
+
+\bibitem{6} Luca Benatti, Mattia Fogagnolo and Lorenzo Mazzieri. Nonlinear Isocapacitary Concepts of Mass in 3-Manifolds with Nonnegative Scalar Curvature (2023). \href{https://arxiv.org/abs/2305.01453}{arXiv:\nolinkurl{2305.01453}}.
+
+\bibitem{7} Sehong Park. Outward minimizing $p$-capacity, horizons, and Schwarzschild rigidity (2026). \href{https://arxiv.org/abs/2609.09813}{arXiv:\nolinkurl{2609.09813}}.
+
+\bibitem{8} Luca Benatti, Alessandra Pluda and Marco Pozzetta. Fine properties of nonlinear potentials and a unified perspective on monotonicity formulas (2024). \href{https://arxiv.org/abs/2411.06462}{arXiv:\nolinkurl{2411.06462}}.
+
+\bibitem{9} Mattia Fogagnolo and Lorenzo Mazzieri. Minimising hulls, p-capacity and isoperimetric inequality on complete Riemannian manifolds (2020). \href{https://arxiv.org/abs/2012.09490}{arXiv:\nolinkurl{2012.09490}}.
+
+\bibitem{10} Sehong Park. Endpoint capacity at strictly stable minimal boundaries: Gaussian layers and Schwarzschild deficits (2026). \href{https://arxiv.org/abs/2610.25444}{arXiv:\nolinkurl{2610.25444}}.
+
+\bibitem{11} Jie Xiao. Towards Conformal Capacities in Euclidean Spaces (2013). \href{https://arxiv.org/abs/1309.3648}{arXiv:\nolinkurl{1309.3648}}.
+
+\bibitem{12} Liam Mazurowski and Xuan Yao. Mass, conformal capacity, and the volumetric Penrose inequality. \href{https://doi.org/10.4310/CAG.260419225838}{Communications in Analysis and Geometry}. We cite \href{https://arxiv.org/abs/2410.09626}{arXiv:\nolinkurl{2410.09626}}.
+
+\bibitem{13} Vesa Julin, Tony Liimatainen and Mikko Salo. p-harmonic coordinates for Hölder metrics and applications (2015). \href{https://arxiv.org/abs/1507.03874}{arXiv:\nolinkurl{1507.03874}}.
+
+\bibitem{14} Luca Benatti, Mattia Fogagnolo and Lorenzo Mazzieri. The asymptotic behaviour of $p$-capacitary potentials in Asymptotically Conical manifolds (2022). \href{https://arxiv.org/abs/2207.08607}{arXiv:\nolinkurl{2207.08607}}.
+
+\bibitem{15} Hubert L. Bray. Proof of the Riemannian Penrose Conjecture Using the Positive Mass Theorem (1999). \href{https://arxiv.org/abs/math/9911173}{arXiv:\nolinkurl{math/9911173}}.
+
+\bibitem{16} Sven Hirsch and Pengzi Miao. A Positive Mass Theorem for Manifolds with Boundary (2018). \href{https://arxiv.org/abs/1812.03961}{arXiv:\nolinkurl{1812.03961}}.
+
+\bibitem{17} Yuchen Bi. Mass-Capacity Rigidity for Asymptotically Flat Manifolds with Arbitrary Ends (2026). \href{https://arxiv.org/abs/2609.08579}{arXiv:\nolinkurl{2609.08579}}.
+
+\bibitem{18} N. Aronszajn. A unique continuation theorem for solutions of elliptic partial differential equations or inequalities of second order. \url{https://sites.math.washington.edu/~blwilson/Nodal/Aronszajn.pdf}.
+
+\bibitem{19} Jiannan Chen and Haiping Fu. Harmonic functions and comparsion geometry for noncompact 3-manifolds with nonnegative scalar curvature (2026). \href{https://arxiv.org/abs/2611.11331}{arXiv:\nolinkurl{2611.11331}}.
+
+\bibitem{20} Sergio Dain, José Luis Jaramillo and Martín Reiris. Area-charge inequality for black holes (2011). \href{https://arxiv.org/abs/1109.5602}{arXiv:\nolinkurl{1109.5602}}.
+
+\bibitem{21} Jean Dolbeault, Maria J. Esteban and Gaspard Jankowiak. The Moser-Trudinger-Onofri inequality (2014). \href{https://arxiv.org/abs/1403.5042}{arXiv:\nolinkurl{1403.5042}}.
+
+\bibitem{22} Jean Dolbeault, Maria J. Esteban, Michal Kowalczyk and Michael Loss. Sharp interpolation inequalities on the sphere : new methods and consequences (2012). \href{https://arxiv.org/abs/1210.1853}{arXiv:\nolinkurl{1210.1853}}.
+
+\bibitem{23} Hubert Bray and Pengzi Miao. On The Capacity of Surfaces in Manifolds with Nonnegative Scalar Curvature (2007). \href{https://arxiv.org/abs/0707.3337}{arXiv:\nolinkurl{0707.3337}}.
+
+\bibitem{24} Stephen McCormick. On the charged Riemannian Penrose inequality with charged matter (2019). \href{https://arxiv.org/abs/1907.07967}{arXiv:\nolinkurl{1907.07967}}.
+
+\bibitem{25} Yuhao Hu, Peng Liu and Yuguang Shi. Rigidity of 3D spherical caps via $\mu$-bubbles (2022). \href{https://arxiv.org/abs/2205.08428}{arXiv:\nolinkurl{2205.08428}}.
+
+\bibitem{26} G. Huisken and T. Ilmanen. The inverse mean curvature flow and the Riemannian Penrose inequality (2001). \url{https://math.jhu.edu/~js/Math646/huisken-ilmanen.pdf}.
+
+\bibitem{27} Charles W Misner. The method of images in geometrostatics (1963). \href{https://doi.org/10.1016/0003-4916(63)90067-8}{doi:\nolinkurl{10.1016/0003-4916(63)90067-8}}.
+
+\bibitem{28} Richard W. Lindquist. Initial-Value Problem on Einstein-Rosen Manifolds (1963). \href{https://doi.org/10.1063/1.1704020}{doi:\nolinkurl{10.1063/1.1704020}}.
+
+\bibitem{29} Domenico Giulini. On the Construction of Time-Symmetric Black Hole Initial Data (1998). \href{https://arxiv.org/abs/gr-qc/9804055}{arXiv:\nolinkurl{gr-qc/9804055}}.
+
+\bibitem{30} T. Ortín. TIME-SYMMETRIC INITIAL DATA SETS IN 4--D DILATON GRAVITY (1995). \href{https://arxiv.org/abs/hep-th/9501094}{arXiv:\nolinkurl{hep-th/9501094}}.
+
+\end{thebibliography}
+\end{document}

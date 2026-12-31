@@ -1,0 +1,5 @@
+Five directions 0.001 H 0.10203732151137934 min half chord 9.313422830395528e-05
+Five directions 0.01 H 0.38064289783566535 min half chord 5.449731343654382e-05
+Five directions 0.95 H 0.35737748809061354 min half chord 2.242887834902322e-07
+Five percent worst-case certified margin 0.003966500583604482
+Independent checks passed.

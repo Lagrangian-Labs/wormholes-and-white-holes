@@ -1,0 +1,653 @@
+\documentclass[11pt]{article}
+\def\shorttitle{A sharp mass bound at fixed electric charge and harmonic capacity}
+\def\runningtitle{A SHORT PROOF}
+\input{format}
+\begin{document}
+\startpage{}{A sharp mass bound at fixed\\electric charge and harmonic capacity}{A selected asymptotically flat end and a one-sided condition on charge density}
+
+\section*{Abstract}
+On a complete three-manifold with several asymptotically
+flat ends, fix the ordinary harmonic capacity $C$ between one end and
+the others. Let $m$ be the ADM mass of this end and orient the electric
+field so that the chosen charge $q$ is nonnegative. For a divergence-free
+field with $R_g\ge2|E|^2$, we obtain
+\[
+ \boxed{\displaystyle m\ge q\coth\!\left(\frac q{2C}\right).}
+\]
+The limiting value at $q=0$ is $2C$. For two ends the equality case
+is the spatial Reissner--Nordstr\"om bridge. For several ends we give
+all equality cases in terms of proportional harmonic pole data.
+
+Allowing sources under $R_g\ge2|E|^2+4\sigma(\operatorname{div}E)_+$
+with $0\le\sigma<1$ leaves the bound unchanged up to the charge at
+which the derivative equals $\sigma$. Thereafter the sharp bound
+is the tangent line of slope $\sigma$. Strictly beyond the contact
+point, smooth spherical data approach the bound at exactly the prescribed
+capacity and charge, and equality is impossible. We also compute
+the sharp mass cost of limiting the positive charge beyond a high
+harmonic level. Every minimizing sequence must carry at least
+the excess charge toward the selected end in this coordinate.
+
+\subsection*{Idea of the proof}
+A conformal comparison bounds the mass by the energy of the positive
+solution $U$ of $(-\Delta_g+R_g/8)U=0$ with prescribed end values.
+The substitution
+\[
+ U=f(H),\qquad f(t)=\frac{\sinh(kt)}{\sinh k},\qquad f(t)=t\ \text{at }k=0
+\]
+retains those end values and splits the energy into ordinary Dirichlet
+energy, a nonnegative field term and a flux term. The choice of $k$
+picks a tangent to the mass curve. The decomposition keeps track of all
+equality conditions.
+
+\section{Introduction}\subsection*{The sharp bound at fixed capacity and charge}
+\label{sec:general-main}
+
+Let $(\mathcal M,g)$ be a smooth, connected, complete, orientable
+Riemannian three-manifold without boundary. Suppose it has finitely
+many ends, at least two, all asymptotically flat. Choose one end,
+write $m$ for its ADM mass in geometric units, and let $E$ be a
+smooth electric field. We assume in asymptotic coordinates on each end
+\[
+ g_{ij}-\delta_{ij}=O_3(r^{-1}),\qquad R_g=O_1(r^{-4}),\qquad
+ E=O_1(r^{-2}),\qquad \operatorname{div}_g E=O(r^{-4}).
+\]
+Here $O_j$ allows up to $j$ derivatives with one extra power of
+decay per derivative. These convenient hypotheses cover the model
+metrics and the examples below. All derivatives, norms and volume
+elements are for $g$ unless indicated otherwise.
+
+Let $h$ be harmonic, tending to one on the chosen end and zero on the
+others. Define the capacity $C$ and the charge $q$ by
+\begin{equation}
+ C=\frac{1}{4\pi}\int_{\mathcal M}|\nabla h|^2\,\dd V
+   =\lim_{r\to\infty}\frac{1}{4\pi}\int_{S_r}\partial_\nu h\,\dd S,
+ \qquad
+ q=\lim_{r\to\infty}\frac{1}{4\pi}\int_{S_r}\langle E,\nu\rangle\,\dd S .
+ \label{eq:gen-flux}
+\end{equation}
+The spheres $S_r$ are on the chosen end and $\nu$ points outward.
+We use the sign of $E$ for which $q\ge0$, and write $d=\operatorname{div}E$
+and $d_\pm=\max(\pm d,0)$. The sign is fixed before imposing the
+curvature condition. Consider the hypothesis
+\begin{equation}
+ R_g\ \ge\ 2|E|^2+4\sigma d_+,\qquad 0\le\sigma\le1 .
+ \label{eq:gen-curv}
+\end{equation}
+All the bounds and optimal constants also apply with $|d|$ in
+place of $d_+$. In particular, source-free fields with $R_g\ge2|E|^2$
+allow $\sigma=1$.
+
+For $C>0$ put
+\[
+ F_C(p)=p\coth\!\left(\frac{p}{2C}\right)\quad(p>0),
+ \qquad F_C(0)=2C.
+\]
+For $0\le\sigma<1$, let $p_\sigma$ be the unique nonnegative solution
+of $F_C'(p_\sigma)=\sigma$, and set $p_1=+\infty$. Define
+\begin{equation}
+ p=\min(q,p_\sigma),\qquad
+ \mathcal B_\sigma(C,q)=F_C(p)+\sigma(q-p).
+ \label{eq:gen-envelope}
+\end{equation}
+
+\begin{theorem}[Mass, capacity and charge]\label{thm:gen-main}
+Under \eqref{eq:gen-curv},
+\[
+ \boxed{\displaystyle m\ \ge\ \mathcal B_\sigma(C,q).}
+\]
+For each fixed $C,q,\sigma$ the right side is the infimum of $m$,
+even when restricted to two ends and spherical symmetry. In the
+equality descriptions the electric field is part of the data.
+\begin{itemize}
+ \item When $q\le p_\sigma$ the infimum is attained. With two ends,
+ equality holds exactly on the spatial Reissner--Nordstr\"om bridge
+ of mass $F_C(q)$ and charge $q$, including Schwarzschild at $q=0$.
+ With more ends, the full equality family is given by
+ \eqref{eq:gen-model} below.
+ \item When $q>p_\sigma$ the infimum is unattained. Smooth spherical
+ data approach it with the additional charge $q-p_\sigma$ carried
+ by a shell receding along the chosen end.
+\end{itemize}
+\end{theorem}
+
+For $\sigma=1$ and $q>0$ this gives $m\ge q\coth(q/(2C))$,
+strictly above both $q$ and $2C$. For $\sigma=0$ the optimal bound
+is $2C$ for every $q$. Intermediate values of $\sigma$ select the
+Reissner--Nordstr\"om curve up to the point where its slope reaches
+$\sigma$, followed by its tangent line. No assumptions on a minimal
+surface or its area enter the theorem.
+
+\subsection{Relation to earlier inequalities}
+Bray's \href{https://arxiv.org/pdf/math/9911173\#page=23}{Theorem~8}~\cite{1}
+gives $m\ge2C$ under nonnegative scalar curvature.
+For a version allowing arbitrary geometry on the remaining ends see
+\href{https://arxiv.org/pdf/2609.08579\#page=2}{Bi, Theorem~1.1}~\cite{2}.
+\href{https://link.springer.com/article/10.1007/s12220-024-01686-7}{Miao,
+after Corollary~3.1}~\cite{3}, spells out the capacity normalization.
+\href{https://arxiv.org/pdf/1101.1226\#page=6}{Haslhofer, Theorem~2.6
+and Remark~2.8}~\cite{4}, gives the stronger lower bound using the conformal
+Laplacian energy, with mass normalization $16\pi m$ in dimension three.
+We obtain the conformal energy term together with the exact uncharged
+deficit, using the multi-end normalization of Bray.
+
+A related approach uses the $X$-ADM mass introduced by
+Mantegazza and Oronzio~\cite{5}.
+See \href{https://arxiv.org/pdf/2607.03629\#page=2}{McCormick, Eq.~(1.3)}~\cite{6}
+for the local square and Oronzio~\cite{7}
+for a weighted decomposition in the one-ended setting.
+Our trial parameter is determined by the ordinary capacity of a
+selected end. The comparison below allows nonzero divergence and
+requires no global potential for the electric field.
+
+The enhanced condition $R_g\ge2|E|^2+4|d|$ and the role of remote
+charge distributions in the area problem are discussed in
+\href{https://arxiv.org/pdf/1907.07967}{McCormick, Theorem~3.3 and
+equation~(3.16)}~\cite{8}. In particular
+\href{https://arxiv.org/pdf/1907.07967\#page=14}{McCormick, \S3.3}~\cite{8}
+explains the missing density hypothesis in
+\href{https://arxiv.org/pdf/1410.5027\#page=2}{Khuri, Weinstein and
+Yamada, Theorem~1.3}~\cite{9}. See also
+\href{https://arxiv.org/pdf/2002.04557\#page=7}{Chen and McCormick,
+Remark~2.1}~\cite{10}. Here the prescribed geometric quantity is the
+capacity between ends. The parameter $\sigma$ measures how much
+curvature is required per unit positive charge density. The theorem
+is about initial data. No lapse, static evolution or traversability
+is assumed.
+
+\section{Methods}\subsection*{Conformal reduction and an exact deficit}
+\label{sec:gen-proof}
+
+\subsection{The contribution from the uncharged inequality}
+
+Set $L_g=-\Delta_g+R_g/8$ with $\Delta_g=\operatorname{div}\nabla$.
+Let $U$ and $V$ solve $L_g U=L_g V=0$ with the same end values as
+$h$ and $1-h$, respectively. Thus $U$ tends to one on the chosen end
+and $V$ tends to one on all other ends.
+
+\begin{lemma}\label{lem:gen-conformal}
+The functions $h,U,V$ exist uniquely and lie strictly between zero
+and one. Write $T=U+V$, $\widehat g=T^4g$, and use hats for the
+mass and capacity of $\widehat g$ at the chosen end. Then
+\begin{equation}
+ m=\widehat m-2\widehat C+
+ \frac{1}{2\pi}\int_{\mathcal M}
+ \left(|\nabla U|^2+\frac{R_g}{8}U^2\right)\dd V_g ,
+ \qquad \widehat m-2\widehat C\ge0 .
+ \label{eq:gen-conformal}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For completeness, exhaust the ends by coordinate spheres and solve
+the Dirichlet problems there with the indicated constant boundary
+values. The maximum principle gives bounds in $[0,1]$ since $R_g\ge0$.
+On each end, for either operator, a sufficiently large multiple of
+$r^{-1/2}$ is a barrier for the deviation from the prescribed value.
+Indeed its negative Laplacian is asymptotic to $r^{-5/2}/4$, which
+dominates the forcing $O(r^{-4})$ from a constant end value.
+Taking an interior limit gives the solutions. The strong maximum
+principle and comparison give strict bounds and uniqueness.
+
+We detail the decay needed in the flux calculations. For
+a deviation $u$ from the end value, scaled interior elliptic estimates
+give $u=O_2(r^{-1/2})$ with the corresponding scaled H\"older bounds.
+Consequently $\Delta_{\rm flat}u=O(r^{-7/2})$. Cut $u$ off to zero
+inside a large sphere and use its Euclidean Newton potential. The
+source is integrable, and the remainder after the monopole is
+$O(r^{-3/2})$. Indeed, on $|y|<r/2$ the kernel error is
+$O(|y|/r^2)$, and on the complement scaling by $r$ gives the same
+bound after integration. The decaying entire harmonic ambiguity
+vanishes. On annuli rescaled to unit size the flat Poisson source,
+including the factor $r^2$ from rescaling, is $O(r^{-3/2})$ in
+$C^{0,\alpha}$ for any fixed $0<\alpha<1$ by the initial scaled
+estimates. Applying the interior Schauder estimate to the remainder
+therefore gives the first two derivative bounds. On the chosen end
+\[
+ h=1-C/r+O_2(r^{-3/2}),\qquad
+ U=1-c/r+O_2(r^{-3/2}),\qquad V=b/r+O_2(r^{-3/2}).
+\]
+On each other end $h$ has a strictly positive coefficient of $1/r$.
+For example, a small positive multiple of $r^{-1}+r^{-3/2}$ is
+subharmonic sufficiently far out and bounds $h$ from below there
+by comparison. These expansions justify \eqref{eq:gen-flux} by
+integration by parts, and $C>0$ since $h$ is nonconstant.
+
+The conformal metric is complete since $T>0$ and $T\to1$ on every
+end. Conformal covariance gives $R_{\widehat g}=0$ and
+$\widehat h=U/T$ harmonic for $\widehat g$ with the required end
+values. The expansions give $\widehat C=b$ and the ADM flux gives
+$\widehat m=m-2c+2b$. Indeed the additional ADM surface term
+from $T^4$ tends to $-2\lim (4\pi)^{-1}\int_{S_r}\partial_\nu T
+\,\dd S$. Multiplying $L_gU=0$ by $U$ and integrating yields the
+energy $4\pi c$ before the factor $1/(2\pi)$, since the other ends
+contribute zero. The conformal metric is smooth, scalar flat and
+asymptotically flat with $O_2(r^{-1})$ metric decay on all ends.
+In Bray's normalization the energy is $2\widehat C$. One may apply
+Bi's Theorem~1.1~\cite{2} directly at this decay. Indeed, cutting off
+$\widehat h$ minus its limiting constants on annuli of radii $R,2R$
+costs $O(R^{-1})$ in squared gradient norm, and harmonicity makes it
+the minimizer in that affine energy class.
+\end{proof}
+
+
+\subsection{A bounded change of the dependent variable}
+Consider an arbitrary trial charge $p\ge0$. Put
+\[
+ k=\frac{p}{2C},\quad a=\frac{k}{\sinh k},\quad
+ f(t)=\frac{\sinh(kt)}{\sinh k},\quad
+ B(t)=k\int_0^t f(v)^2\,\dd v,\quad \beta(t)=\frac{B(t)}{f(t)^2}.
+\]
+Use $a=1,\ f(t)=t,\ B=\beta=0$ at $k=0$ and $\beta(0)=0$.
+At positive arguments and $k>0$,
+\[
+ 2\beta(t)=\coth(kt)-\frac{kt}{\sinh^2(kt)},\quad
+ 2B(1)=F_C'(p),\quad 2Ca^2=F_C(p)-pF_C'(p).
+\]
+The derivative of $\coth u-u/\sinh^2 u$ is
+$2(u\coth u-1)/\sinh^2 u>0$. Its limits are zero and one.
+This proves strict convexity of $F_C$ and uniqueness of $p_\sigma$
+for $0\le\sigma<1$. If $F_C'(p)\le\sigma$, then
+$0\le\beta(t)\le\sigma/2$ throughout $[0,1]$.
+
+\begin{proposition}[A remainder formula]\label{prop:short}
+Write $H=f^{-1}(U)$ and $A_\sigma=(R_g-2|E|^2-4\sigma d_+)/8$.
+For $F_C'(p)\le\sigma$ we have
+\begin{align}
+ &m-F_C(p)-F_C'(p)(q-p) =\widehat m-2\widehat C\nonumber\\
+ &\quad+\frac1{2\pi}\int_{\mathcal M}
+ \left(a^2|\nabla(H-h)|^2+\frac{U^2}{4}|E-2k\nabla H|^2\right)\dd V_g
+ \nonumber\\
+ &\quad+\frac1{2\pi}\int_{\mathcal M}U^2
+ \left(A_\sigma+[\sigma/2-\beta(H)]d_+ +\beta(H)d_-\right)\dd V_g .
+ \label{eq:short-identity}
+\end{align}
+\end{proposition}
+
+\begin{proof}
+The derivative $f'\ge a>0$ makes the inverse smooth on $[0,1]$.
+Both $H$ and $h$ have the same limiting values. The identity
+$f'^2=a^2+k^2 f^2$ gives, pointwise,
+\[
+ |\nabla U|^2+U^2|E|^2/4
+ =a^2|\nabla H|^2 + U^2|E-2k\nabla H|^2/4+E\cdot\nabla B(H).
+\]
+In the cross term $\int\nabla h\cdot\nabla(H-h)$, integration
+by parts gives only boundary terms. They vanish since $H-h=O(r^{-1})$
+and $\partial_\nu h=O(r^{-2})$. Hence
+$\int|\nabla H|^2=4\pi C+\int|\nabla(H-h)|^2$.
+The last term in the pointwise identity integrates to
+$4\pi qB(1)-\int B(H)d$. Indeed $B(0)=0$, the field has the
+assumed decay and there are finitely many ends.
+Substitute into \eqref{eq:gen-conformal} and collect terms.
+\end{proof}
+
+Every term on the right of \eqref{eq:short-identity} is nonnegative.
+Choosing $p=\min(q,p_\sigma)$ gives the largest admissible tangent,
+since the derivative of the tangent bound in $p$ is $F_C''(p)(q-p)$.
+This proves the claimed inequality. In particular the argument does
+not choose an electric potential for $E$.
+
+\section{Results}\subsection*{Equality and the geometry of the ends}\label{sec:gen-equality}
+
+Equality in the nonnegative remainder formula forces
+$H=h$ by the end values and then $E=2k\nabla h$ since $U>0$.
+In particular $d=0$, $q=p$, $R_g=2|E|^2$ and
+$\widehat m=2\widehat C$. This rules out attainment on the open
+linear branch.
+Now $R_g/8=k^2|\nabla h|^2$, so uniqueness gives
+$U=f(h)$ and $V=f(1-h)$ by direct substitution into $L_g$.
+
+We spell out the finite-puncture conclusion of Bray's Theorem~8
+using the equality statement of Bi~\cite{2}. The metric
+$\widehat h^4\widehat g$ is Euclidean off a compact set of Hausdorff
+dimension at most $1/2$. Each nonselected end adds one point to
+the metric completion, since the conformally rescaled lengths there
+are comparable to $r^{-2}$ times Euclidean lengths. The chosen end
+remains complete. Thus only finitely many points are added. Euclidean
+inclusion is $1$-Lipschitz for the intrinsic distance, and extends to
+the completion. Every nearest point of the missing set from an exterior
+point is the image of an added point, by the open straight segment to
+it. Such nearest points are dense in the missing set since it has
+empty interior. The set is therefore finite, with the chosen end at
+infinity. A positive
+harmonic conformal factor has only simple Newton poles at the
+punctures, by the isolated singularity theorem for positive harmonic
+functions. Completeness excludes removable punctures. At infinity
+the Kelvin transform has at most a simple pole. Its coefficient
+must be positive, since a factor $O(|x|^{-1})$ before inversion
+would give finite length to a ray escaping to infinity. Normalize
+the constant to one by dilation. Subtracting all poles now leaves
+a bounded entire harmonic function, so
+\[
+ \widehat g=(1+P)^4g_{\rm flat},\qquad
+ P(x)=\sum_{i=1}^n\frac{a_i}{|x-x_i|},\qquad a_i>0,
+\]
+where the $x_i$ are distinct, one for each other end.
+The function $(1+P)^{-1}$ is harmonic for $\widehat g$ with
+the prescribed limits. Since $\widehat h=U/T$, we obtain
+$V=PU$ and $g=\psi^4g_{\rm flat}$ with $\psi=1/U$.
+
+The identity $U^2+V^2+2\cosh(k)UV=1$ now gives the full family
+\begin{equation}
+ \boxed{\displaystyle
+ \psi^2=(1+\e^k P)(1+\e^{-k} P),\qquad
+ E^\flat=\dd\log\!\left(\frac{1+\e^{-k}P}{1+\e^k P}\right) .}
+ \label{eq:gen-model}
+\end{equation}
+Here $E^\flat=g(E,\cdot)$, and the electric formula follows from
+$V/U=P$ and $E^\flat=2k\,\dd h$. At $k=0$ the field vanishes.
+These metrics belong to the familiar charged Brill--Lindquist
+class. Compare
+\href{https://arxiv.org/pdf/0907.1151\#page=11}{Alcubierre, Degollado
+and Salgado, equation~(3.24)}~\cite{11} and
+\href{https://arxiv.org/pdf/1707.03008}{Sormani and Stavrov
+Allen, equations~(1.2)--(1.4)}~\cite{12}. Here the two harmonic factors have proportional
+pole coefficients.
+
+Conversely, put $a=\sum_i a_i$. The metric in \eqref{eq:gen-model}
+is complete with asymptotically flat ends, as seen by inversion
+about each pole. For $k>0$ the function
+\[
+ h=1+\frac{1}{2k}\log\!\left(\frac{1+\e^{-k}P}{1+\e^k P}\right)
+\]
+has the correct end values, with limit $(1+P)^{-1}$ at $k=0$.
+It is harmonic because
+$\psi^2\,\dd h=-(\sinh k/k)\,\dd P$ and
+$\Delta_g h=\psi^{-6}\operatorname{div}_{\rm flat}
+(\psi^2\nabla_{\rm flat}h)$. Also
+$\Delta_{\rm flat}\psi=-(\sinh k)^2\psi^{-3}|\nabla_{\rm flat}P|^2$,
+so $R_g=-8\psi^{-5}\Delta_{\rm flat}\psi=2|E|^2$.
+Reading off the asymptotic coefficients yields
+\begin{equation}
+ C=a\,\frac{\sinh k}{k},\qquad
+ q=2a\sinh k,\qquad m=2a\cosh k ,
+ \label{eq:gen-model-data}
+\end{equation}
+with the quotient interpreted by continuity. Thus every prescribed
+$C,q$ is realized by choosing $k=q/(2C)$ and $a=Ck/\sinh k$.
+The mass equals $F_C(q)$, giving equality when $q\le p_\sigma$.
+For one pole, $\psi^2=1+m/r+(m^2-q^2)/(4r^2)$ after translation,
+the isotropic spatial Reissner--Nordstr\"om metric. The two ends
+are distinct for every finite $k$ since $m>q$.
+
+\section{How much charge must move outward?}
+\label{sec:gen-sharp}
+On the open linear branch the absence of equality raises a
+quantitative question. Can a minimizing sequence keep some of
+the excess positive charge away from the selected end? Measure
+location by the ordinary harmonic potential $h$. For $0<\tau<1$ put
+\[
+ Q_+(\tau)=\frac1{4\pi}\int_{\{h>\tau\}}d_+\,\dd V_g .
+\]
+This measures positive sources in the outer region even if negative
+sources occur there too. The zero-allowance comparison and the
+spherical parametrization below occur in our
+\href{https://github.com/Lagrangian-Labs/wormholes-and-white-holes/blob/cab0375b28ac6f58fbe6d3d330073db28c39582f/papers/Mass-charge-capacity.pdf}{working paper on source location}.
+We now allow a prescribed amount $\Lambda$ beyond the level.
+
+\begin{theorem}[A partial bound on exterior charge]\label{thm:outer}
+Fix $0\le\sigma<1$, $q>p_\sigma$, $C>0$ and
+$0\le\Lambda\le q-p_\sigma$. Write
+\[
+ k=\frac{p_\sigma}{2C},\quad x=\frac{q}{2C},\quad
+ y=\frac{q-\Lambda}{2C},\quad \ell=1-\tau,\quad
+ b=\min(y,k/\tau).
+\]
+Assume $2x\ell<1-\sigma$. Under \eqref{eq:gen-curv} and
+$Q_+(\tau)\le\Lambda$, the exact infimum is
+\begin{equation}
+ \inf m=\sigma\Lambda+
+ 2C\,\frac{y\tanh(y\ell)+s_0}{1+(s_0/y)\tanh(y\ell)},
+ \qquad s_0=b\coth(b\tau)+\sigma(y-b).
+ \label{eq:outer-envelope}
+\end{equation}
+Use continuous limits at zero. Smooth spherical bridges with two
+ends approach this value at the prescribed $C,q$ and
+$Q_+(\tau)=\Lambda$. The infimum is attained exactly when
+$\Lambda=0$ and $y=b$.
+
+If $\Lambda<q-p_\sigma$ is fixed and $\tau\uparrow1$, put
+$a=k(\coth k-\sigma)$, with $a=1$ at $k=0$. Then
+\begin{equation}
+ \frac{\inf m-\mathcal B_\sigma(C,q)}{2C}
+ =\big[a+y^2-(a+\sigma y)^2\big]\ell+O(\ell^2),
+ \label{eq:outer-rate}
+\end{equation}
+where the coefficient is strictly positive.
+\end{theorem}
+
+\begin{proof}
+\lead{Lower bound.}Put $B(t)=b$ for $0<t\le\tau$ and $B(t)=y$
+thereafter. The symbols $B,\beta$ here are local to this proof.
+Up to $\tau$ set
+\[
+ s(t)=b\coth(bt),\qquad
+ 2\beta(t)=\coth(bt)-bt/\sinh^2(bt)
+\]
+with $s(t)=1/t$, $\beta(t)=0$ if $b=0$. Continue $\beta$
+continuously, set $s(\tau+)=s_0$, and solve on the outer interval
+\[
+ s'=y^2-s^2,\qquad \beta'=y-2s\beta .
+\]
+The value $s(1)$ is the fraction in \eqref{eq:outer-envelope}.
+Inside, $0\le2\beta\le\sigma$. When $b=y$ the original formulas
+continue and $2\beta(1)\ge\sigma$ since $y\ge k$.
+When $b<y$, $2\beta(\tau)=\sigma$ and $s(\tau+)=a/\tau+\sigma y$.
+Here $\beta'(\tau+)>0$ since
+\[
+ (1-\sigma^2)y-\sigma a/\tau>
+ \big[(1-\sigma^2)k-\sigma a\big]/\tau\ge0 .
+\]
+For $k>0$ the numerator on the right is
+$k(1-\sigma\coth k)=k(k\coth k-1)/\sinh^2 k>0$.
+Positivity of $s$ gives $0\le 2\beta\le\sigma+2y\ell<1$ outside
+in this case. If $s<y$ then $\beta'>0$. If $s\ge y$ then $s$
+is nonincreasing and the target $y/(2s)$ is nondecreasing, so
+$\beta$ stays below it. In both cases $\beta(t)\le\beta(1)<1/2$.
+
+With coefficients evaluated at $h$, set
+\[
+ X=(s-2B\beta)\nabla h+\beta E .
+\]
+Both coefficients are continuous through $\tau$, including when
+$B$ jumps. Differentiation on the two intervals gives the weak identity
+\[
+ \operatorname{div}X+|X|^2
+ =|E|^2/4+\beta d-(1/4-\beta^2)|E-2B\nabla h|^2 .
+\]
+Indeed $s'=B^2-s^2$ and $\beta'=B-2s\beta$ on each piece.
+The chain rule applies also on the level where $\nabla h=0$
+almost everywhere with respect to volume. Complete the square
+$|\nabla U-UX|^2$ in \eqref{eq:gen-conformal}. The outward flux
+of $U^2X$ divided by $4\pi$ is $Cs(1)+\beta(1)\Lambda$ at
+the chosen end. It vanishes at the others since $U=O(r^{-1})$
+and $X=O(r^{-1})$ there. By $0<U<1$,
+\[
+ m\ge 2Cs(1)+2\beta(1)\Lambda-
+ (2\beta(1)-\sigma)Q_+(\tau)
+ \ge 2Cs(1)+\sigma\Lambda .
+\]
+Here the only possible loss comes from
+$U^2(\sigma/2-\beta)d_+$ outside. Equality requires
+$E=2B(h)\nabla h$ in both open regions and $E=0$ on any
+interior of the separating level. Thus $d=0$ by continuity.
+Harmonic flux through regular levels on both sides gives
+$q=2Cb=2Cy$, so $\Lambda=0$ and $b=y$. Conversely the
+one-pole example attains the bound in this case.
+
+\lead{Sharpness.}Let $B_j$ be smooth nondecreasing step
+approximations on $[0,1]$, rising from $b$ to $y$ just below
+$\tau$ and from $y$ to $x$ just below one. Each rise is confined
+to a shrinking interval strictly below its indicated level,
+with the second above $\tau$. Omit zero jumps. Solve
+\[
+ u''=(B_j^2+\sigma B_j')u
+\]
+for $u,v$ with endpoint values $(0,1)$ and $(1,0)$ respectively.
+Both solutions are positive inside by the maximum principle and
+$W=u'v-uv'>0$ is constant. On $(0,1)\times S^2$ define
+\[
+ r=\frac{CW}{uv},\qquad
+ g=\frac{r^4}{C^2}\dd t^2+r^2\dd\Omega_2^2,\qquad E=2B_j\nabla t.
+\]
+Then $h=t$ is harmonic with flux $4\pi C$, $q=2Cx$ and
+$d=2B_j'C^2/r^4\ge0$. The normalized source integral on an
+interval is $2C$ times the increment of $B_j$, as required.
+With $\rho=CW u/v$ and $\psi=1/u$ one has
+$g=\psi^4g_{\rm flat}$ and $\rho^2\partial_\rho\psi=-Cu'$.
+The simple endpoint zeros give complete asymptotically flat ends
+by expansion at infinity and inversion at zero. In particular
+\[
+ m=2Cu'(1),\qquad
+ R_g/8=-\psi^{-5}\Delta_{\rm flat}\psi
+       =(B_j^2+\sigma B_j')C^2/r^4=|E|^2/4+\sigma d/2 .
+\]
+To pass through each rise, normalize the increasing solution
+initially by $u(0)=0$, $u'(0)=1$. The coefficient has uniformly
+bounded integral, so $u,u'$ are uniformly bounded by Gronwall's
+inequality. Across a rise $u$ changes by $o(1)$ and $u'$ by
+$\sigma u\,\Delta B_j+o(1)$. Since $u(t)\ge t$, its logarithmic
+derivative gains $\sigma\Delta B_j+o(1)$. Between rises this
+derivative solves the stated Riccati equation. Hence after
+renormalizing to $u(1)=1$, the mass tends to
+$2Cs(1)+\sigma\Lambda$.
+
+\lead{Rate.}For fixed $y>k$ and small $\ell$,
+$s_0=a/(1-\ell)+\sigma y$. Taylor expansion gives
+\eqref{eq:outer-rate}. The coefficient vanishes at $y=k$ and
+its derivative $2[(1-\sigma^2)y-\sigma a]$ is positive for
+$y>k$ by the preceding calculation.
+\end{proof}
+
+At $\Lambda=q-p_\sigma$ we have $y=b=k$. The construction has
+only the outer rise, recovers $\mathcal B_\sigma(C,q)$ and
+completes the proof of Theorem~\ref{thm:gen-main}. The sources
+in this rise recede in areal radius since $r\sim C/(1-t)$
+uniformly near one. Indeed $v(t)/W=(1-t)+O((1-t)^2)$ uniformly
+by the integral equation for $v/W$ with derivative $-1$ at one
+and the uniformly bounded integral of the coefficient,
+while $u(t)=1+O(1-t)$.
+
+\begin{corollary}[Necessary escape of positive charge]\label{cor:escape}
+At fixed $C,q,\sigma$ on the open linear branch, let
+$D_j=m_j-\mathcal B_\sigma(C,q)\to0$. For any $0<\tau_j<1$
+with $D_j/[C(1-\tau_j)]\to0$,
+\[
+ \liminf_j Q_{+,j}(\tau_j)\ge q-p_\sigma .
+\]
+\end{corollary}
+\begin{proof}
+Otherwise some fixed $\Lambda<q-p_\sigma$ bounds these integrals
+on a subsequence. Increase $\tau_j$ if necessary so that
+$1-\tau_j$ is at most a fixed small constant. The integrals can
+only decrease, and the ratio still tends to zero. The positive
+linear lower bound in \eqref{eq:outer-rate} gives a contradiction.
+\end{proof}
+The scale is sharp. For each smaller fixed allowance the step
+constructions attain the coefficient in \eqref{eq:outer-rate} along a
+diagonal sequence. This localization concerns the harmonic level.
+For example, at $\sigma=0$ the leading excess mass is
+$(q-\Lambda)^2(1-\tau)/(2C)$. At $q=2C$, $\Lambda=C$ and
+$\tau=0.9$, \eqref{eq:outer-envelope} gives $\inf m/(2C)\simeq1.0225664$.
+The supplement \texttt{outer\_charge.py} checks the algebra and
+integrates smooth profiles approaching this value.
+
+\section{Discussion}
+\lead{Electric and magnetic fields.}For a vector of fluxes $\mathbf q$,
+Theorem~\ref{thm:gen-main} holds with $q=|\mathbf q|$ if
+$R_g\ge2\sum_i|E_i|^2+4\sigma(\sum_i|\operatorname{div}E_i|^2)^{1/2}$.
+Project the fields onto $\mathbf q/q$, or any unit vector if $q=0$.
+Cauchy--Schwarz gives \eqref{eq:gen-curv}. At equality the orthogonal
+components vanish by the curvature identity. Parallel copies scaled
+by the components of a unit vector give sharpness.
+
+\lead{Comparison with a boundary capacity.}Consider a connected
+outermost minimal sphere separating the chosen end from the others.
+Assume smooth exhausting inverse mean curvature flow by connected
+leaves, limiting Hawking mass at most $m$, initial area radius $r_0>q>0$,
+$R_g\ge2|E|^2$ and $\operatorname{div}E=0$ outside. Every leaf
+carries the chosen flux. With $m_0=(r_0+q^2/r_0)/2$ and
+$P(r)=1-2m_0/r+q^2/r^2$, charged Hawking monotonicity gives
+$\int H_{\rm flow}^2\,\dd S\le16\pi P(r)$ at area radius $r$ and
+$m_0\le m$~\cite[Theorem~3.1]{8}. Since
+$|\nabla r|=r H_{\rm flow}/2$, coarea and Cauchy--Schwarz bound
+the normalized energy of $v(r)$ by
+$\int r^2\sqrt{P(r)}\,v'(r)^2\dd r$. Minimizing from zero on the
+sphere to one at infinity by truncation as in
+\href{https://arxiv.org/pdf/0707.3337\#page=8}{Bray and Miao}~\cite{13}
+gives the boundary capacity estimate
+\[
+ C_\Sigma^{-1}\ge\int_{r_0}^\infty
+ \frac{\dd r}{r^2\sqrt{P(r)}}=\frac1q\operatorname{arctanh}(q/m_0),
+ \qquad m\ge q\coth(q/C_\Sigma).
+\]
+The charged conformal flow of
+\href{https://arxiv.org/pdf/1409.3271\#page=17}{Khuri, Weinstein and
+Yamada}~\cite[Eq.~(5.25) and Theorem~5.4]{14} controls an energy
+with operator $-\Delta+|E|^2$. Our selected-end bound needs no
+flow or prescribed surface. These initial-data results do not
+establish traversability or dynamical stability.
+
+\lead{Related manuscripts.}
+The longer working papers on \href{https://github.com/Lagrangian-Labs/wormholes-and-white-holes/blob/cab0375b28ac6f58fbe6d3d330073db28c39582f/papers/Mass-charge-and-harmonic-capacity.pdf}{the general ADM inequality} and on the
+\href{https://github.com/Lagrangian-Labs/wormholes-and-white-holes/blob/cab0375b28ac6f58fbe6d3d330073db28c39582f/papers/Mass-charge-capacity.pdf}{location of charge} in the same collection contain overlapping versions
+of the mass bound. The zero exterior allowance and the spherical construction
+overlap with those studies. Theorem~\ref{thm:outer} treats a
+partial allowance and quantifies the necessary escape of charge.
+
+\notestatus
+
+% Numeric references in order of first use.
+
+\begin{thebibliography}{99}
+
+\bibitem{1} H.~L.~Bray. \href{https://arxiv.org/abs/math/9911173}{Proof of the Riemannian
+Penrose conjecture using the positive mass theorem} (1999). \href{https://arxiv.org/abs/math/9911173}{arXiv:\nolinkurl{math/9911173}}.
+
+\bibitem{2} Y.~Bi. \href{https://arxiv.org/abs/2609.08579}{Mass-capacity rigidity for
+asymptotically flat manifolds with arbitrary ends} (2026). \href{https://arxiv.org/abs/2609.08579}{arXiv:\nolinkurl{2609.08579}}.
+
+\bibitem{3} P.~Miao. \href{https://doi.org/10.1007/s12220-024-01686-7}{Implications
+of some mass-capacity inequalities} (2024). \href{https://doi.org/10.1007/s12220-024-01686-7}{doi:\nolinkurl{10.1007/s12220-024-01686-7}}.
+
+\bibitem{4} R.~Haslhofer. \href{https://arxiv.org/abs/1101.1226}{A renormalized Perelman-functional
+and a lower bound for the ADM-mass} (2011). \href{https://arxiv.org/abs/1101.1226}{arXiv:\nolinkurl{1101.1226}}.
+
+\bibitem{5} C.~Mantegazza and F.~Oronzio.
+\href{https://arxiv.org/abs/2602.11372}{$X$-ADM mass and $X$-positive mass theorem} (2026). \href{https://arxiv.org/abs/2602.11372}{arXiv:\nolinkurl{2602.11372}}.
+
+\bibitem{6} S.~McCormick.
+\href{https://arxiv.org/abs/2607.03629}{A conformal reduction for the X-ADM mass} (2026). \href{https://arxiv.org/abs/2607.03629}{arXiv:\nolinkurl{2607.03629}}.
+
+\bibitem{7} F.~Oronzio. \href{https://arxiv.org/abs/2608.22395}{Weighted decomposition of vector
+fields, $X$-ADM mass, and higher-dimensional mass-charge inequalities}
+(2026). \href{https://arxiv.org/abs/2608.22395}{arXiv:\nolinkurl{2608.22395}}.
+
+\bibitem{8} S.~McCormick. \href{https://arxiv.org/abs/1907.07967}{On the charged Riemannian
+Penrose inequality with charged matter} (2019). \href{https://arxiv.org/abs/1907.07967}{arXiv:\nolinkurl{1907.07967}}.
+
+\bibitem{9} M.~Khuri, G.~Weinstein and S.~Yamada.
+\href{https://arxiv.org/abs/1410.5027}{Extensions of the charged Riemannian Penrose
+inequality} (2014). See also McCormick (2019), \S3.3. \href{https://arxiv.org/abs/1410.5027}{arXiv:\nolinkurl{1410.5027}}.
+
+\bibitem{10} P.-N.~Chen and S.~McCormick.
+\href{https://arxiv.org/abs/2002.04557}{Quasi-local Penrose inequalities with electric
+charge} (2020). \href{https://arxiv.org/abs/2002.04557}{arXiv:\nolinkurl{2002.04557}}.
+
+\bibitem{11} M.~Alcubierre, J.~C.~Degollado and M.~Salgado.
+\href{https://arxiv.org/abs/0907.1151}{The Einstein--Maxwell system in $3+1$ form and
+initial data for multiple charged black holes} (2009). \href{https://arxiv.org/abs/0907.1151}{arXiv:\nolinkurl{0907.1151}}.
+
+\bibitem{12} C.~Sormani and I.~Stavrov Allen. \href{https://arxiv.org/abs/1707.03008}{Geometrostatic
+manifolds of small ADM mass} (2017). \href{https://arxiv.org/abs/1707.03008}{arXiv:\nolinkurl{1707.03008}}.
+
+\bibitem{13} H.~Bray and P.~Miao. \href{https://arxiv.org/abs/0707.3337}{On the capacity of
+surfaces in manifolds with nonnegative scalar curvature} (2007). \href{https://arxiv.org/abs/0707.3337}{arXiv:\nolinkurl{0707.3337}}.
+
+\bibitem{14} M.~Khuri, G.~Weinstein and S.~Yamada.
+\href{https://arxiv.org/abs/1409.3271}{Proof of the Riemannian Penrose inequality with
+charge for multiple black holes} (2014). \href{https://arxiv.org/abs/1409.3271}{arXiv:\nolinkurl{1409.3271}}.
+
+\end{thebibliography}
+\end{document}

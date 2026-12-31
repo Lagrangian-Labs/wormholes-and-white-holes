@@ -1,0 +1,9 @@
+critical factor in (0.02283619180, 0.02283619181)
+derivative signs 414 positive coefficients
+positive-rational angular comparison OK
+fixed numerical cutoffs OK
+moving-source two-return bound 76 79 5.66525134987495
+moving-source two-return bound 79 86 5.32833749712415
+moving-source two-return bound 86 96 5.598610664208304
+moving-source constants OK
+scaled coefficient (5*a - 2)/(32*a**2)

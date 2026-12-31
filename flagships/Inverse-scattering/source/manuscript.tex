@@ -1,0 +1,1680 @@
+\documentclass[11pt]{article}
+\def\shorttitle{Which wormholes share an extremal black hole's transmission probabilities?}
+\def\paperdate{19 December 2026}
+\input{format}
+\setcounter{secnumdepth}{2}
+\titleformat{\subsection}{\bfseries\fontsize{11.5bp}{15bp}\selectfont}{\thesubsection}{.55em}{}
+\begin{document}
+\startpage{}{Which wormholes share an extremal\\black hole's transmission probabilities?}{Five low-frequency coefficients suffice in spherical symmetry}
+
+\section*{Abstract}
+We characterized the static spherical wormholes whose leading
+low-frequency transmission coefficients agree with those of an extremal
+Reissner--Nordström black hole of fixed mass. Three distinct multipoles
+of one test field and two of the other determined the Barceló--Visser
+family. The two fields were a neutral minimally coupled massless scalar
+and source-free Maxwell radiation. Every member of the family reproduced
+both test potentials at all angular orders. For every choice of four
+individual coefficients we found counterexamples when the optical
+offset was free. With a nonnegative offset, two modes of each field suffice.
+
+We also constructed geometries with arbitrarily large throats and
+uniformly small wave errors. With the optical potential fixed exactly,
+equal asymptotic clocks and additional bounds on the lapse and the
+integrated radial null deficit, two scalar coefficients instead confined
+the minimum areal radius to a finite interval. We quantified the edges
+of that interval and their dependence on measurement error.
+
+\section{Introduction}
+A known wormhole family shares the scalar wave potential of an extremal Reissner--Nordstr\"om black hole (ERN)~\cite{BV,Vidal}. We investigated the converse using only leading low-frequency powers.
+We imposed no common exterior, scattering phase or prescribed throat
+shape. The main question is how many individual coefficients suffice
+when both the areal radius and the lapse are unknown. A second question
+is how far either function can vary when the measured coefficients
+carry small errors.
+
+For each coefficient we fixed the field and the angular order
+and took the low-frequency limit of the transmitted fraction of
+Killing flux. The finite-data classification uses a concavity
+property of two auxiliary scattering problems. We also examined
+sequences of geometries with increasingly distant changes to the
+exterior. These sequences separate uniqueness at zero error from
+stability under small perturbations of the data.
+
+The forward equivalence is explicit in Eqs.~(4.8)--(4.9) of
+Vidal~\cite{Vidal}. The inverse assertion here concerns exact leading
+powers, with a freely varying optical offset, within the end conditions
+of Section~\ref{sec:geometry}. There is a separate literature on local
+inverse scattering at a fixed nonzero energy. For example, Daudé,
+Gobin and Nicoleau~\cite{DGN} use angular reflection data for massless
+Dirac waves on manifolds with asymptotically hyperbolic ends.
+
+The proof of Theorem~\ref{thm:rigidity} and the construction proving
+sharpness end in Section~\ref{sec:rigidity7}. Subsequent sections ask
+what persists at finite accuracy. The appendices give independent
+full-spectrum tests under separate regularity assumptions.
+
+\section{Methods}
+\subsection{Geometry and data}\label{sec:geometry}
+Set the speed of light to one. On a four-dimensional, static, spherically symmetric spacetime let
+\begin{equation}
+ \dd s_{\rm geom}^2=A(x)(-\dd t^2+\dd x^2)+r(x)^2\dd\Omega_2^2,\qquad
+ B=\frac{A}{r^2},\qquad Q=\frac{r''}{r}.                       \label{eq:metric}
+\end{equation}
+The optical coordinate $x$ covers $\R$. Require positive $C^2$ functions $A,r$, with
+\[
+  (\sqrt{A},r/|x|,r')\ \longrightarrow\
+  \begin{cases}
+  (1,1,1) & x\to+\infty,\\
+  (\alpha,\alpha,-\alpha),\quad \alpha>0 & x\to-\infty .
+  \end{cases}
+\]
+For $X=|x|\to\infty$ assume at each end, for $j=0,1,2$,
+\[
+ \partial_x^j(B-X^{-2})=O(X^{-3-j}\log(X/M)),\qquad Q=O(X^{-3}\log(X/M)).
+\]
+With time dependence $\e^{-i\omega t}$ and $n=\sqrt{\ell(\ell+1)}$, separation gives~\cite{KZ}
+\begin{equation}
+ -\psi''+(n^2B+U)\psi=\omega^2\psi,\qquad
+ U=\begin{cases}
+ 0 & \text{source-free Maxwell},\quad \ell\ge 1,\\
+ Q & \text{minimally coupled massless scalar},\quad \ell\ge 0.
+ \end{cases}                                                    \label{eq:radial}
+\end{equation}
+The scalar mode has radial factor $\psi/r$. For incidence only from the right, $\Gamma_\ell=|T_\ell|^2$ is the transmitted fraction of Killing flux. The left boundary for ERN is the future horizon. The probes leave the metric and its sources fixed.
+
+\subsection{What power fixes on the imaginary axis}\label{sec:rigidity1}
+\label{sec:imag}
+For a real potential $V$ on the line, use the scattering convention
+\begin{equation}
+ \psi(x)\ \sim\
+ \begin{cases}
+ \e^{-ikx}+R(k)\e^{ikx} & x\to+\infty,\\
+ T(k)\e^{-ikx} & x\to-\infty,
+ \end{cases}
+ \qquad k=\omega>0 .                                          \label{eq:scattering}
+\end{equation}
+The right Jost solution $f_+\sim\e^{ikx}$ at $+\infty$ has coefficient $a_V(k)=1/T(k)$ of $\e^{ikx}$ at $-\infty$ by the conserved Wronskian. Flux conservation gives $|R|^2+\Gamma=1$.
+
+\subsubsection*{Absence of negative eigenvalues}
+Write $h=r'/r$. For the scalar on either geometry,
+\[
+ -\partial_x^2+Q=(-\partial_x-h)(\partial_x-h),\qquad Q=h'+h^2 .
+\]
+The form is nonnegative by closure from compactly supported smooth functions. Adding $n^2B\ge0$ preserves this. Both fields therefore have no negative eigenvalues.
+
+The $L^1$ Poisson--Schwarz formula of Hryniv and Mykytyuk~\cite{HM} rules out a hidden term at zero. Since $a_V(i\kappa)$ is positive by continuity and absence of zeros, it gives
+\begin{equation}
+ \displaystyle
+ \log a_V(i\kappa)=-\frac{\kappa}{\pi}\int_0^\infty
+ \frac{\log \Gamma(k)}{k^2+\kappa^2}\,\dd k ,\qquad \kappa>0 . \label{eq:poisson}
+\end{equation}
+The coefficient uses the evenness of $|a_V(k)|$ and $\log|a_V|=-\half\log\Gamma$. This step accommodates the inverse-square tails of $B$, for which a finite first spatial moment would be too restrictive.
+
+\subsubsection*{Two coefficients for any fixed potential}
+For real $V\in L^1\cap L^\infty$, as $\kappa\to\infty$,
+\begin{equation}
+ \log a_V(i\kappa)=\frac{1}{2\kappa}\intx V\,\dd x
+ -\frac{1}{8\kappa^3}\intx V^2\,\dd x+o(\kappa^{-3}).           \label{eq:expansion}
+\end{equation}
+To see this, let $K_\kappa F(x)=\int_x^\infty\e^{-2\kappa(t-x)}F(t)\,\dd t$. Its operator norm on each $L^p$, $1\le p\le\infty$, is at most $(2\kappa)^{-1}$. Thus $N=K_\kappa(V-N^2)$ has a unique small solution by contraction on a ball of radius $O(\kappa^{-1})$ in $L^1\cap L^\infty$. The formula
+\[
+ f_+(x,i\kappa)=\exp\!\left(-\kappa x+\int_x^\infty N(t)\,\dd t\right)
+\]
+solves the wave equation with the required normalization. Consequently $\log a_V(i\kappa)=\int N=(\int V-\int N^2)/(2\kappa)$. The kernels $2\kappa K_\kappa$ form an approximate identity, so $2\kappa N\to V$ in $L^2$. For the nonnegative operators above, comparing \eqref{eq:poisson} and \eqref{eq:expansion} now yields
+\begin{equation}
+ \intx V\,\dd x=\frac{2}{\pi}\int_0^\infty(-\log\Gamma)\,\dd k,\qquad
+ \intx V^2\,\dd x=\frac{8}{\pi}\int_0^\infty k^2(-\log\Gamma)\,\dd k . \label{eq:trace}
+\end{equation}
+Apply monotone convergence first to $\kappa\log a_V(i\kappa)$, then to $\kappa^2$ times the difference between its limit and its value. The second integrand tends upward to $-k^2\log\Gamma/\pi$.
+
+\subsection{Two auxiliary problems at zero frequency}\label{sec:rigidity2}
+The angular dependence becomes especially simple after a change of radial variable. Let $X=|x|$ and define
+\begin{equation}
+ y'=\sqrt B,\quad u=B^{1/4},\quad v=ur,\quad
+ d_\pm=\lim_{x\to\pm\infty}\left[y(x)\mp\log(X/M)\right],\quad D=d_+-d_- .
+ \label{eq:y}
+\end{equation}
+The assumed tails give finite limits. Both shifts change by the same amount if the origin of $y$ changes. A prime denotes $\partial_x$, and a subscript $y$ denotes differentiation in $y$. The coordinate $y$ runs over $\R$.
+
+Set $f=u\psi$, $\nu=\ell+1/2$ and $z=\nu^2$. Equation \eqref{eq:radial} at zero physical frequency gives
+\begin{equation}
+ -f_{yy}+U_j f=-\nu^2 f,\qquad
+ U_{\rm e}=\frac{u_{yy}}u-\frac14,\qquad
+ U_{\rm s}=\frac{v_{yy}}v-\frac14=U_{\rm e}+\frac{Q}{B} .       \label{eq:aux}
+\end{equation}
+Here $\mathrm{e}$ denotes Maxwell and $\mathrm{s}$ the scalar. The identity follows from $\psi'=u f_y-u_y f$ and $\psi''=u^3 f_{yy}-u^2u_{yy} f$. This transformation preserves Wronskians, $\mathcal W_x(\psi_1,\psi_2)=\mathcal W_y(f_1,f_2)$, with $\mathcal W(a,b)=ab'-a'b$ in the indicated variable.
+
+\subsubsection*{Removing one bound state}
+Write $h=u_y/u=B'/(4B^{3/2})$. As $x\to\pm\infty$, $h\to\mp1/2$. The errors in $h$, $h_y$ and $Q/B$ are $O(\log(X/M)/X)$ by assumption. Thus the potentials in \eqref{eq:aux} decay exponentially in $|y|$ up to polynomial factors. The same holds for
+\begin{equation}
+ W_{\rm e}=h^2-h_y-\frac14,\qquad W_{\rm s}=U_{\rm s}.         \label{eq:partners}
+\end{equation}
+Write $\mathcal D=\partial_y-h$. To check the transformation at the stated regularity, for
+$F$ solving $F_{yy}=(\nu^2+U_{\rm e})F$, set $G=\mathcal D F$. Then $G$
+satisfies $G'=(\nu^2-1/4)F-hG$ in the $y$ variable. Differentiating
+this identity once needs only $h\in C^1$.
+The operator with $U_{\rm e}+1/4$ is $\mathcal D^\dagger\mathcal D$, and $W_{\rm e}+1/4$ gives $\mathcal D\mathcal D^\dagger$. A Darboux transformation~\cite{Darboux} sends the right Jost solution for $U_{\rm e}$ at $i\nu$ to that for $W_{\rm e}$ by applying $\mathcal D$ and dividing by $-\nu+1/2$. At the other end the growing coefficient is multiplied by $-\nu-1/2$ before normalization. Hence for $\nu>1/2$,
+\begin{equation}
+ a_{U_{\rm e}}(i\nu)=\frac{\nu-1/2}{\nu+1/2}\,a_{W_{\rm e}}(i\nu).
+ \label{eq:darboux}
+\end{equation}
+In fact $W_j+1/4=b_{yy}/b$ with $b=1/u$ or $v$, respectively. Both positive functions grow at both ends. Factorization by $\partial_y-b_y/b$ excludes eigenvalues below $-1/4$, and any eigenfunction at $-1/4$ would be proportional to $b$, which is outside $L^2$. This also makes the scalar monopole $\nu=1/2$ admissible.
+
+\subsubsection*{The reference spacetime}
+For ERN let $s=1-M/r_*$, $p=s(1-s)$ and $r_*'=s^2$, where $r_*$ is the reference areal radius. Then
+\begin{equation}
+ s'=\frac{p^2}{M},\quad B_*=\frac{p^2}{M^2},\quad
+ Q_*=\frac{2p^3}{M^2},\quad y_*=\log\frac{s}{1-s},\quad u_*=\sqrt{p/M}.
+ \label{eq:ref}
+\end{equation}
+It follows that $D_*=0$, $h_*=-\tfrac12\tanh(y_*/2)$, $U_{{\rm e},*}=-2p$ and $W_{{\rm e},*}=W_{{\rm s},*}=0$.
+
+\subsection{Relation between the scattering problems}\label{sec:rigidity3}
+Kov\'a\v{c}ik~\cite[Eq.~(41)]{Kov} gives the threshold power and zero-energy connection coefficient for extremal regular black holes. Equal tail indices $\ell+1/2$ give the same exponent here. We derive the normalization needed for the inverse problem, including the nonresonance check relevant to inverse-square scattering~\cite{CSST}.
+
+\subsubsection*{An outgoing solution on each tail}
+Fix $\ell$ and use $X=|x|$ on either tail. Write the physical potential as $\ell(\ell+1)/X^2+E(X)$, where $\int^\infty X|E(X)|\,\dd X<\infty$. The outgoing solution of the pure centrifugal problem for $k>0$ is
+\[
+ P_\ell(X,k)=\e^{ikX}\sum_{j=0}^{\ell}
+ \frac{(\ell+j)!}{j!(\ell-j)!(-2ikX)^j}.
+\]
+Its current is $k$, so it has no zero for positive $kX$. Its modulus is comparable, with constants depending only on $\ell$, to $1+(kX)^{-\ell}$ by the two endpoint limits and compactness. Thus $|P_\ell(t,k)/P_\ell(w,k)|$ is uniformly bounded for $t\ge w>0$.
+
+Write the outgoing Jost solution as $P_\ell m$. Integrating $(P_\ell^2 m_X)_X=P_\ell^2 E m$ with the outgoing normalization yields
+\[
+ m(X,k)=1+\int_X^\infty
+ \left[\int_X^t\frac{P_\ell(t,k)^2}{P_\ell(w,k)^2}\,\dd w\right] E(t)m(t,k)\,\dd t .
+\]
+The bracket is bounded by $C_\ell(t-X)$. Volterra iteration is dominated at order $j$ by $(C_\ell\int_X^\infty t|E(t)|\,\dd t)^j/j!$. The ratio inside tends to $(w/t)^{2\ell}$. Dominated convergence gives the zero-frequency limit for $m$ and, by differentiating the lower limit, for $m_X$. The limiting $m$ tends to $1$ at infinity. At a fixed large $X$ this gives Cauchy data for the scaled Jost
+solution by multiplying by $(kM)^\ell P_\ell$. Continuous dependence
+for the original wave equation propagates these data to any fixed
+$x$, including points across the throat.
+
+With $b_\ell=(2\ell-1)!!$ and $b_0=1$, the physical Jost solutions $f_\pm^{\,x}$ therefore obey
+\[
+ (kM)^\ell f_\pm^{\,x}(x,k)\ \longrightarrow\ i^\ell b_\ell\,\psi_\pm^0(x),\qquad
+ \psi_\pm^0\sim(X/M)^{-\ell}\quad\text{at the respective ends}.
+\]
+The same limit holds for first derivatives after differentiating the right side.
+
+\subsubsection*{The coefficient of transmitted power}
+Let $f_\pm^{\,y}(y,i\nu)\sim\e^{\mp\nu y}$ be the two auxiliary Jost solutions for $U_j$. By \eqref{eq:y},
+\[
+ \psi_\pm^0=M^{-1/2}\e^{\pm\nu d_\pm} f_\pm^{\,y}/u,\qquad
+ \mathcal W_x(\psi_-^0,\psi_+^0)=-\frac{2\nu}{M}\e^{\nu D}a_{U_j}(i\nu).
+\]
+Factorization excludes a zero Wronskian. Substituting in $T=2ik/\mathcal W_x(f_-^{\,x},f_+^{\,x})$ gives
+\begin{equation}
+ \displaystyle
+ \Gamma_{\ell,j}(k)\sim\frac{(kM)^{4\ell+2}}
+ {\nu^2 b_\ell^4\,\e^{2\nu D}\,a_{U_j}(i\nu)^2}.             \label{eq:threshold}
+\end{equation}
+The ERN powers agree with Mondal and Sadhukhan~\cite[Eq.~(56) and Appendix~D]{mondal}. The scalar monopole, scalar dipole and Maxwell dipole give $4(kM)^2$, $4(kM)^6/9$ and $16(kM)^6/9$.
+
+\section{Results}
+
+\begin{theorem}[Threshold classification]\label{thm:rigidity}
+Consider a wormhole satisfying Section~\ref{sec:geometry}.
+Fix an ERN reference of geometric mass $M>0$. Suppose
+\[
+ \lim_{\omega\downarrow0}\frac{\Gamma_\ell(\omega)}{\Gamma_{\ell,\rm ERN}(\omega)}=1
+\]
+at three distinct allowed multipoles of one field and two distinct allowed multipoles of the other. Then, up to translating $x$, every such wormhole satisfies
+\[
+ \sqrt{A}=s+c(1-s),\qquad r=\frac{M\sqrt A}{s(1-s)},\qquad
+ \frac{\dd s}{\dd x}=\frac{s^2(1-s)^2}{M},\quad 0<s<1,\quad c=\alpha>0 .
+\]
+Conversely, every member gives the ERN test potentials for both fields at every allowed $\ell$.
+\end{theorem}
+
+\begin{theorem}[Sharpness for individual coefficients]\label{thm:sharp}
+For any choice of at most four individual leading coefficients, a
+smooth equal-clock geometry outside the classified family matches them and has a single
+nondegenerate throat. Here $D$ is unrestricted.
+If $D\ge0$ is imposed, two coefficients from each field suffice and
+no three suffice.
+\end{theorem}
+Sections~\ref{sec:minimal}--\ref{sec:rigidity7} construct the examples.
+Arbitrarily accurate wave data can also coexist with unbounded throat
+radii (Sections~\ref{sec:large}--\ref{sec:curvature}).
+
+\subsection{Why five threshold coefficients suffice}\label{sec:rigidity4}
+Let $\mathcal R_{\ell,j}$ be the limiting ratio of the candidate transmission probability to the ERN probability at the same $M$ and mode. This is a positive real number by \eqref{eq:threshold}. Define
+\begin{equation}
+ F_j(z)=Dz+H_{W_j}(z),\qquad H_W(z)=\sqrt{z}\log a_W(i\sqrt{z}),\qquad z\ge\tfrac14 .
+ \label{eq:F}
+\end{equation}
+The reference factors in \eqref{eq:darboux} cancel. At the measured angular values, \eqref{eq:threshold} gives
+\begin{equation}
+ \displaystyle F_j((\ell+1/2)^2)=-\frac{\ell+1/2}{2}\log\mathcal R_{\ell,j}. \label{eq:ratio}
+\end{equation}
+The same unknown constant $D$ occurs for both fields. It depends only on the optical geometry and the reference scale. In particular, changing $M$ alters $F_j$ only by a linear function of $z$.
+
+\subsubsection*{A strict concavity test}
+For either auxiliary $W$, write the negative eigenvalues as $-\beta_m^2$ with $0<\beta_m<1/2$. There are finitely many by the one-dimensional Bargmann bound, since the auxiliary tails have a finite first moment. The representation in~\cite{HM}, now retaining its bound-state factors, reads
+\begin{align}
+ H_W(z)&=\sum_m\sqrt{z}\log\frac{\sqrt z-\beta_m}{\sqrt z+\beta_m}
+  +\frac1\pi\int_0^\infty\frac{z}{t^2+z}\,[-\log\Gamma_W(t)]\,\dd t,     \label{eq:H}\\
+ \sqrt{z}\log\frac{\sqrt z-\beta}{\sqrt z+\beta}
+   &=-2\int_0^\beta\frac{z}{z-t^2}\,\dd t .                            \label{eq:Bl}
+\end{align}
+Here $\Gamma_W$ denotes the transmission probability of the auxiliary problem on the $y$ line. Each continuous-spectrum kernel $z/(t^2+z)$ and each signed discrete kernel $-z/(z-t^2)$ is strictly increasing and strictly concave in $z$ for $t>0$ on the indicated domain. All weights are nonnegative. Thus $H_W$ is strictly increasing and strictly concave unless the sum is empty and $\Gamma_W=1$ almost everywhere. In that case \eqref{eq:expansion} forces $\int W^2=0$, so $W=0$ and $H_W=0$ identically.
+
+\subsubsection*{Three modes followed by two}
+Suppose the threshold ratio is $1$ at three distinct allowed multipoles of either field. Then $F_j$ vanishes at three distinct points. A strictly concave function cannot do this. Thus $W_j=0$, and the vanishing of $Dz$ fixes $D=0$. For the other field, $F_j=H_{W_j}$ is now strictly increasing unless its potential vanishes. Two distinct unit ratios therefore force the remaining $W_j$ to vanish.
+
+The two sets of multipole numbers may overlap. For example, Maxwell $\ell=1,2,3$ and scalar $\ell=0,1$ suffice. Interchanging which field supplies three values is equally valid. Section~\ref{sec:minimal} proves sharpness for individual threshold measurements. If independent information gives $D\ge0$, two values per field suffice by monotonicity.
+
+\subsection{Residual freedom in the geometry}\label{sec:rigidity5}
+Since $W_{\rm e}=0$, $b=1/u$ satisfies $b_{yy}=b/4$ with growth at both ends. Thus $b=2\sqrt{m}\cosh((y-y_0)/2)$ for some $m>0$. Integrating $\dd x/\dd y=b^2$ gives
+\[
+ x-x_0=2m[\sinh(y-y_0)+y-y_0],\qquad D=2\log(M/m).
+\]
+Hence $D=0$ sets $m=M$ and $B=b^{-4}=B_*$ up to translation. From $W_{\rm s}=0$ we now get $Q=Q_*$ by \eqref{eq:aux}. Write $w=\sqrt A$ and $r=Mw/p$. Differentiation gives
+\[
+  r'=p w_s-p_s w,\qquad M^2Q=2p^3+p^4\frac{w_{ss}}{w}.
+\]
+The relation $Q=Q_*$ reduces the metric freedom to $w_{ss}=0$. Right time normalization sets $w(1)=1$, and flatness on the left sets $w(0)=\alpha>0$. Hence
+\begin{equation}
+  w(s)=s+c(1-s),\qquad c=\alpha>0.                              \label{eq:w}
+\end{equation}
+Conversely, every such $w$ gives \eqref{eq:ref}. With the same $x$ origin the radial equations give identical complex scattering coefficients. The outgoing wave on the left has a different geometric interpretation in the two spacetimes.
+
+\subsubsection*{Recognizing the solution}
+With $\rho=M s/(1-s)$ one has $\dd x/\dd\rho=(1+M/\rho)^2$. The metric becomes
+\begin{equation}
+ \dd s_{\rm geom}^2=
+ \left(\frac{\rho+cM}{\rho+M}\right)^2
+ \left[-\dd t^2+\left(1+\frac{M}{\rho}\right)^4
+       \big(\dd\rho^2+\rho^2\dd\Omega_2^2\big)\right].           \label{eq:BV}
+\end{equation}
+This is the Barcel\'o--Visser geometry~\cite{BV}. In Eq.~(1.4) of Vidal~\cite{Vidal}, set $D=4$, $\mu=M$, $b=-c$ and use $\rho$ for the isotropic radial coordinate. Its areal radius is
+\[
+ r=\rho+(1+c)M+\frac{c M^2}{\rho},\qquad
+ r_{\min}=M(1+\sqrt c)^2 \quad\text{at }\rho=M\sqrt c .
+\]
+The lapse stays positive for every $c>0$. The minimum is unique and nondegenerate. Each end is asymptotically flat, with the left end described by the radial variable $c M^2/\rho$ and time $ct$. The limiting value $c=0$ gives the ERN exterior, where the left end is a degenerate Killing horizon.
+
+\subsubsection*{Two ways of breaking the ambiguity}
+At right infinity, $A=1-2(1-c)M/\rho+O(\rho^{-2})$, while the spatial factor in front of the flat isotropic metric is $1+2(1+c)M/\rho+O(\rho^{-2})$. The right ADM mass in geometric units is $(1+c)M$. Requiring this independently measured mass to be $M$ excludes every $c>0$. So does prescribing an exact ERN exterior for any finite radius outward. If instead the only extra information fixes equal clock rates at the two infinities, $c=1$ survives, with $A=1$ and throat radius $4M$.
+
+\subsubsection*{Scope}
+The classification fixes test-field propagation. It gives no stability test or prediction for the coupled gravitational and electromagnetic perturbations of a charged black hole.
+
+\subsection{Why four coefficients cannot suffice}\label{sec:rigidity6}
+\label{sec:minimal}
+For any fixed choice of four or fewer distinct field and angular-mode pairs we can match their ERN threshold coefficients while changing at least one of the auxiliary potentials. The examples are smooth, symmetric and have a single throat with $\alpha=1$. This sharpness statement concerns the specified leading coefficients alone.
+
+\subsubsection*{Matching two values with one small potential}
+Choose real even functions $f,g\in C_c^\infty(\R)$ with $\int f=0$, $f\ne0$ and $\int g=1$. Let $W=t f+t^2 b g$ for a small real parameter $t$ and bounded $b$. For any fixed $\nu\ge1/2$ define
+\[
+ P_\nu(W)=\nu^{-1}\log a_W(i\nu)
+ =\frac{1}{2\nu^2}\left(\int W-\int N^2\right).
+\]
+The equation $N=K_\nu(W-N^2)$ from Section~\ref{sec:imag} is an analytic implicit equation in $L^1\cap L^\infty$ near $N=W=0$ with identity linearization in $N$. Hence $N=tK_\nu f+O(t^2)$, with analytic dependence on $t,b$. With the unitary Fourier transform, Plancherel gives
+\begin{equation}
+ P_\nu=t^2 A_\nu (b-C_\nu)+O(t^3),\quad
+ A_\nu=\frac1{2\nu^2},\qquad
+ C_\nu=\intx\frac{|\widehat f(\xi)|^2}{4\nu^2+\xi^2}\,\dd\xi . \label{eq:perturb}
+\end{equation}
+Both $C_\nu$ and $A_\nu$ strictly decrease. For $\nu_1<\nu_2$, the equation $(P_{\nu_1}-P_{\nu_2})/t^2=0$ extends analytically to $t=0$ with simple root
+\[
+ b_0=\frac{A_1 C_1-A_2 C_2}{A_1-A_2}>C_1,\qquad
+ (A_i,C_i)=(A_{\nu_i},C_{\nu_i}).
+\]
+The implicit function theorem gives an exact branch $b(t)$. The common $P$ has a positive quadratic leading coefficient, so every sufficiently small $\eta>0$ occurs as its value. For a single prescribed mode one can instead impose $P_\nu=0$ by the same theorem at $b_0=C_\nu$.
+
+\subsubsection*{Choosing the two fields}
+Equation \eqref{eq:ratio} requires $P_\nu(W_j)=-D$ for each matching mode. With two modes in each field choose the two nonzero potentials independently at the same small $\eta>0$ and prescribe $D=-\eta$. If three or more modes are in one field, take its potential to vanish and set $D=0$. There is at most one mode left. Give that field a nonzero small potential with $P_\nu=0$, using any allowed mode if none was prescribed. Smaller data sets can be extended to four. These cases cover every selection. In particular every selection of at most three
+measurements has a field contributing at most one. Taking $D=0$ and
+perturbing only that field proves the last assertion of
+Theorem~\ref{thm:sharp}.
+
+\subsubsection*{Role of the geometry}
+A pair of abstract potentials could be incompatible with a single metric. The next step constructs that metric while fixing both asymptotic clocks, the common optical shift and the number of throats.
+
+\subsection{Realizing the counterexamples}\label{sec:rigidity7}
+Put $a=\sqrt{M}\,\e^{-D/4}$ and use two positive functions $q,v$ in the $y$ coordinate. They will be $1/u$ and $ur$ respectively. For either pair $(b,W)=(q,W_{\rm e}),(v,W_{\rm s})$, solve
+\begin{equation}
+ b(y)=2a\cosh(y/2)-\intx\e^{-|y-t|/2}W(t)b(t)\,\dd t .         \label{eq:metricconstruction}
+\end{equation}
+The kernel is the Green function of $-\partial_y^2+1/4$. On a fixed compact interval containing the supports, $\|W\|_1<1$ gives a contraction in the supremum norm. Equation \eqref{eq:metricconstruction} then extends the solution to the line. It solves $b_{yy}=(1/4+W)b$ and is even by uniqueness. As both potentials tend to zero and $D\to0$, the solutions converge in $C^2$ on the compact interval to $2\sqrt{M}\cosh(y/2)$. Outside it,
+\[
+ b(y)=a\,\e^{|y|/2}+b_1\,\e^{-|y|/2},
+\]
+with $b_1$ positive and close to $a$. Thus both functions stay positive everywhere.
+
+\subsubsection*{Recovering the optical coordinate and the throat}
+Define
+\begin{equation}
+ x(y)=\int_0^y q(t)^2\,\dd t,\qquad r=qv,\qquad A=(v/q)^2 .       \label{eq:construction}
+\end{equation}
+Then $B=q^{-4}$ and $u=1/q$, reproducing the prescribed $W_j$. Both ends have $A\to1$. As $|y|\to\infty$, $|x|=a^2\e^{|y|}+O(1+|y|)$ and $r=a^2\e^{|y|}+O(1)$. On each exterior component the tails are finite sums of
+$\exp(\pm y/2)$. Thus $q^2=a^2\e^{|y|}+O(1)$ and the same estimate
+holds for $qv$, with bounded remainders after any fixed number of
+$y$ derivatives. Substituting $\partial_x=q^{-2}\partial_y$ into
+$B=q^{-4}$ and $Q=r''/r$ gives $r'\to\pm1$, the derivative bounds of the theorem and
+\[
+ d_+=-\log(a^2/M),\qquad d_-=\log(a^2/M),\qquad d_+-d_-=D .
+\]
+On the compact interval $r_{yy}$ stays positive by convergence to the reference $2M(1+\cosh y)$. Outside, the product of the two tails has positive second derivative. Evenness and strict convexity give one nondegenerate minimum at $y=0$. The change $x(y)$ preserves it.
+
+A nonzero $W_j$ excludes membership in the classified family. The perturbations may be arbitrarily small.
+
+\subsubsection*{Exact data requirements}
+Any list of individual threshold coefficients containing three modes from one field and two from the other succeeds. Two plus two fail. Arbitrarily many modes from one field and only one from the other also fail.
+
+\subsubsection*{An analytic check outside the classified family}
+For the Ellis wormhole~\cite{ALM}, $A=1$ and $r=\sqrt{x^2+a^2}$ with throat radius $a$. Then $y=\operatorname{arsinh}(x/a)$, $D=2\log(2M/a)$ and $W_{\rm e}=W_{\rm s}=1/(4\cosh^2 y)$. Direct substitution verifies the right Jost solution $\e^{-\nu y}{}_2F_1\big(\genfrac{}{}{0pt}{}{1/2,\,1/2}{1+\nu}\,\big|\,(1-\tanh y)/2\big)$. Gauss summation at argument one gives
+\[
+ a_W(i\nu)=\frac{\Gamma(\nu)\Gamma(\nu+1)}{\Gamma(\nu+1/2)^2}.
+\]
+In particular $a_W(i/2)=\pi/2$ and the physical scalar monopole obeys $\Gamma_{0,\rm s}\sim4(ka)^2/\pi^2$, in agreement with~\cite{ALM}.
+
+\subsection{Additional tests from the same calculation}\label{sec:rigidity8}
+\subsubsection*{One extra point from the optical integral}
+Define the geometric quantities
+\[
+ S_B=\intx B(x)\,\dd x,\qquad C=\left(\intx\frac{\dd x}{r(x)^2}\right)^{-1}.
+\]
+For $W+1/4=b_{yy}/b$, the solutions decaying at the two respective ends are proportional to $b\int_{-\infty}^y b^{-2}\,\dd y$ and $b\int_y^\infty b^{-2}\,\dd y$. If $b\sim b_\pm\e^{\pm y/2}$, their unit normalizations multiply them by $b_-$ and $b_+$. Taking the Wronskian gives
+\[
+ a_W(i/2)= b_- b_+\intx b^{-2}\,\dd y .
+\]
+For $b=1/u$ the product is $M\e^{-D/2}$ and the integral is $S_B$. For $b=v$ the product is $\alpha M\e^{-D/2}$ and the integral is $1/C$. In particular
+\begin{equation}
+ F_{\rm e}(1/4)=\tfrac12\log(M S_B),\qquad
+ F_{\rm s}(1/4)=\tfrac12\log(\alpha M/C).                        \label{eq:point}
+\end{equation}
+The first value is a continuation in angular order. Maxwell has no radiating monopole. By \eqref{eq:trace}, any one full Maxwell power spectrum gives $S_B$ after dividing the first trace by $\ell(\ell+1)$. Thus $S_B=1/M$ can replace the third Maxwell threshold match. The second value yields $\Gamma_{0,\rm s}\sim4(kC/\alpha)^2$, consistent with the equal-clock low-energy results of Azad, Loran and Mostafazadeh~\cite{ALM}.
+
+\subsubsection*{A consistency inequality for three angular modes}
+Choose one field and let $z_1<z_2<z_3$ be three allowed values. Write $F_i=F_j(z_i)$ for that field and define the negative second divided difference
+\[
+ \Delta=\frac{1}{z_3-z_1}
+ \left(\frac{F_2-F_1}{z_2-z_1}-\frac{F_3-F_2}{z_3-z_2}\right).
+\]
+The unknown optical shift cancels, as does any change of the comparison scale $M$. Subtracting the kernels in \eqref{eq:H}--\eqref{eq:Bl} gives
+\begin{equation}
+ \Delta=2\sum_m\int_0^{\beta_m}\frac{t^2\,\dd t}{\prod_{i=1}^3(z_i-t^2)}
+ +\frac1\pi\int_0^\infty\frac{t^2[-\log\Gamma_W(t)]\,\dd t}{\prod_{i=1}^3(z_i+t^2)}\ge0.
+ \label{eq:secant}
+\end{equation}
+Equality holds exactly when that field's $W$ vanishes. More generally, $\sum_m\beta_m^3\le(3/2)z_1z_2z_3\Delta$ and the integral of $t^2[-\log\Gamma_W(t)]$ over $0<t<K$ is at most $\pi\Delta\prod_i(z_i+K^2)$.
+
+\subsubsection*{Limits of the test}
+The bounds concern an auxiliary operator. They do not give a uniform distance between metrics. At high $\ell$, transmitted powers fall like $k^{4\ell+2}$ at threshold. Estimating the coefficient from noisy finite-band measurements can be difficult.
+
+\subsection{Numerical test of the four-mode construction}\label{sec:rigidity9}
+We set $M=1$ and implemented the construction in Section~\ref{sec:minimal} with the even bump
+\[
+ g(y)=c_0\exp\!\left(1-\frac1{1-y^2/9}\right)\mathbf{1}_{|y|<3},
+ \quad \intx g=1,\quad f(y)=\left(\intx t^2g(t)\,\dd t-y^2\right)g(y).
+\]
+The bump is understood to vanish outside its open support. For both fields,
+solve $\log a_W(i\nu)=\eta\nu$ at two angular orders with $W=t f+c_1g$.
+Here $c_1$ is the entire coefficient $t^2 b$ of the proof. The growing
+amplitude of each recovered $q,v$ is $a=\exp(\eta/4)$ at both ends.
+
+At $\eta=0.005$ we found $(t,c_1)=(1.51858742,0.09140741)$ for Maxwell. For
+the scalar the same calculation gave $(0.48498407,0.02967512)$. The computed throat
+radius was $3.32032M$. Table~\ref{tab:rigidity1} uses unrounded parameters.
+Figure~\ref{fig:rigidity1} compares the static ratios with direct wave propagation.
+An independent Taylor integration of the stored coefficients
+(\texttt{check\_four.py}) found a maximum absolute residual below
+$2.6\times10^{-15}$ across the twelve fitted ratios.
+These finite examples test the matching calculation. For instance,
+at $\eta=0.010$ the sampled minimum of $r_{yy}/M$ is about $-2.99$.
+The strict convexity argument above applies for sufficiently small
+perturbations and gives no threshold for the tabulated examples.
+
+\begin{table}[!htbp]
+\centering
+\caption{Threshold power ratios from the auxiliary
+equations. Displayed unit entries differ from one by less than $5\times10^{-14}$
+in the calculation. The proof of exact agreement for sufficiently small
+$\eta$ uses the implicit function theorem.}\label{tab:rigidity1}
+\fontsize{9bp}{11.5bp}\selectfont
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+ &\multicolumn{3}{c}{Scalar $\ell$}& \multicolumn{3}{c}{Maxwell $\ell$}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+$\eta$&0&1&2&1&2&3\\
+\midrule
+$0.001$&1&1&1.002873&1&1&1.002675\\
+$0.005$&1&1&1.014423&1&1&1.013401\\
+$0.010$&1&1&1.029012&1&1&1.026917\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/five_modes.pdf}
+\caption{Panel A uses $\eta=0.005$. Panel B compares the six
+power ratios from direct propagation in the original physical wave equation
+with their respective threshold values, at ten frequencies per geometry.
+The plotted error includes the physical frequency dependence.}\label{fig:rigidity1}
+\end{figure}
+
+At $\omega M=10^{-11}$ the largest absolute difference from its predicted
+limit is below $9\times10^{-10}$. The reference Maxwell $\ell=3$ transmitted
+power there is about $2.87\times10^{-160}$. This illustrates how little of the
+incident flux carries the higher-order information. The code
+\texttt{five\_modes.py} tests a numerical example, without certifying an
+instrument's ability to resolve these coefficients.
+
+\subsection{How a narrow throat evades finite tests}\label{sec:rigidity10}
+\label{sec:shrink}
+Start from the equal-clock solution $A_0=1$, $r_0=M/p$ centered at $x=0$.
+Put $X=x/M$, $k=\omega M$ in this section. Let $\chi(t)=\exp[1-1/(1-t^2)]$
+on $|t|<1$ and zero elsewhere. For $0<\varepsilon<1$ set
+\[
+ \delta=\varepsilon^4,\qquad
+ \Omega^{-1}=1+(\varepsilon^{-1}-1)\chi(X/\delta),\qquad
+ A=\Omega^2,\qquad r=\Omega r_0 .
+\]
+These smooth metrics preserve $B=B_*$ and all Maxwell scattering. Both
+factors of $r$ increase away from the center, so its sole minimum is
+$4M\varepsilon$. The asymptotic clocks agree.
+
+\subsubsection*{Finite-band convergence}
+For every fixed scalar $\ell$ and
+$k_{\max}<\infty$, the power ratio $\Gamma_\varepsilon/\Gamma_*$
+equals $1+O_{\ell,k_{\max}}(\varepsilon^2)$ uniformly on
+$0\le k\le k_{\max}$. At zero the ratio denotes its threshold limit.
+
+\subsubsection*{Proof by a change of dependent variable}
+The potential $r''/r$ can become very large. Instead use $\rho=r/M$,
+$\phi=\psi/\rho$ and $\Pi=\rho^2\partial_X\phi$. Then
+\[
+ \partial_X\phi=\rho^{-2}\Pi,\qquad
+ \partial_X\Pi=\big[n^2M^2 B_*-k^2\big]\rho^2\phi.
+\]
+On $|X|\le\delta$, $\rho$ is bounded above and $\rho\ge4\varepsilon$.
+The coefficient matrix has integral norm $O_{\ell,k_{\max}}(\varepsilon^2)$.
+By integral iteration the transfer differs from identity by this order,
+as does its difference from the reference transfer. The change of state
+from $(\psi,\partial_X\psi)$ to $(\phi,\Pi)$ has determinant one, and is
+the same for both geometries at the two endpoints. Thus it preserves the
+Wronskian used for transmission.
+
+Outside the core the Jost solutions from their respective ends are
+unchanged. Their edge data multiplied by $k^\ell$ are uniformly bounded,
+by Section~\ref{sec:rigidity3} and continuous dependence on compact sets. The corresponding
+scaled reference Wronskian stays bounded away from zero on the closed band,
+by \eqref{eq:threshold} at zero and flux conservation elsewhere.
+Consequently the ratio of Wronskians differs from one by
+$O_{\ell,k_{\max}}(\varepsilon^2)$, proving the claim.
+The same argument with one conjugated solution bounds the absolute error in
+each complex reflection amplitude.
+
+\subsubsection*{The geometric cost}
+The radial null energy deficit $K$ defined in Section~\ref{sec:lower-radius}
+satisfies
+\[
+ K=\intx\frac{(\partial_X\log r)^2}{A}\,\dd X
+ \ge \intx\big[\partial_X(\Omega^{-1})\big]^2\,\dd X
+ \ge\frac{2(\varepsilon^{-1}-1)^2}{\delta}.
+\]
+The first inequality uses the common signs of the two logarithmic slopes.
+The second is Cauchy--Schwarz on each half of the core.
+
+\subsection{A numerical check with no thin shells}\label{sec:rigidity11}
+The shape used above is smooth for every positive $\varepsilon$. Integrating
+the divergence-form equation in $t=X/\delta$ avoids subtracting large
+terms from the second derivative of $r$. On the right, propagate the
+reference outgoing wave to the edge of the perturbation. At zero use
+$y=\log(s/(1-s))$, $X=2(\sinh y+y)$ and the reference static wave
+$\psi^0_+=p^{-1/2}\e^{-\nu y}$ instead. For an even geometry the Wronskian
+at the center is twice the product $\phi(0)\Pi(0)$. Its sign is immaterial
+to the power. With identical initial normalization this gives
+\[
+ \frac{\Gamma_\varepsilon}{\Gamma_*}
+ =\left|\frac{\phi_*(0)\Pi_*(0)}
+             {\phi_\varepsilon(0)\Pi_\varepsilon(0)}\right|^2 .
+\]
+The static monopole is also available from the integral $C$ in
+\eqref{eq:point}. The two evaluations agreed to within $10^{-12}$ in ratio.
+Figure~\ref{fig:rigidity2} and Table~\ref{tab:rigidity2} show the resulting errors and radial deficit.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/shrinking.pdf}
+\caption{Six smooth narrow cores. Panel A shows the largest
+relative power error on a grid of 20 mode and frequency pairs and the individual
+monopole threshold error. Panel B compares the dimensionless radial deficit to its
+elementary lower bound. Each horizontal axis shows $\varepsilon$.}\label{fig:rigidity2}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Throat radius, largest sampled power error and radial deficit computed with \texttt{shrink.py} for
+$\ell=0,1,2,3$ and $\omega M=0,0.03,0.3,1,3$. The grid checks the proof
+at selected points only. The analytic result covers any fixed finite list of modes
+and any bounded frequency interval.}\label{tab:rigidity2}
+\fontsize{9bp}{11.5bp}\selectfont
+\renewcommand{\arraystretch}{1.19}
+\begin{tabular*}{.95\linewidth}{@{\extracolsep{\fill}}rrrr@{}}
+\toprule
+$\varepsilon$ & $r_{\min}/M$ & Largest sampled error & $K$\\
+\midrule
+$0.1$   & $0.4$ & $8.67\times10^{-3}$ & $2.45\times10^6$\\
+$0.01$  & $0.04$ & $8.64\times10^{-5}$ & $2.97\times10^{12}$\\
+$0.001$ & $0.004$ & $8.61\times10^{-7}$ & $3.02\times10^{18}$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+A restriction on the energy deficit can rule out this shrinking sequence.
+Sections~\ref{sec:lower-radius} and~\ref{sec:lower-green} give a bound for every shape with exact ERN optics.
+The complementary question of very large throats needs a separate argument.
+
+\subsection{A lower bound on the throat from two scalar modes}\label{sec:rigidity12}
+\label{sec:lower-radius}
+
+Assume exact ERN optics $B=B_*$ up to translation, equal end clocks $\alpha=1$ and the tails in Section~\ref{sec:geometry}. There is no common-exterior assumption. Abbreviate the two scalar threshold ratios by $\mathcal R_\ell=\mathcal R_{\ell,\rm s}$ for $\ell=0,1$. Now $D=0$, so $H=H_{W_{\rm s}}=F_{\rm s}$. At $z_1=1/4$ and $z_2=9/4$, \eqref{eq:ratio} gives
+\begin{equation}
+ S=\frac{H(z_2)-H(z_1)}{z_2-z_1}
+   =\frac18\log\frac{\mathcal R_0}{\mathcal R_1^3}\ge0,\qquad
+ Z_0=\frac{\mathcal R_0^{-1/4}}4 .
+ \label{eq:scalar-slope}
+\end{equation}
+
+The extra geometric datum is a bound on the dimensionless radial null energy deficit $K$. On a complete radial ray of unit Killing energy, take $\dd\lambda=A\,\dd x$ and write dots for affine derivatives. Spherical symmetry gives $R_{\mu\nu}k^\mu k^\nu=-2\ddot r/r$, $k^\mu=\dd x^\mu/\dd\lambda$. Integrating by parts with $\dot r/r\to0$ at both ends yields
+\[
+ K=-\frac M2\intx R_{\mu\nu}k^\mu k^\nu\,\dd\lambda
+   =M\intx\left(\frac{\dot r}{r}\right)^2\dd\lambda
+   =\int_0^1 Z_s^2\,\dd s,\qquad Z(s)=\frac{M}{r}.
+\]
+Indeed $\dd\lambda=M\,\dd s/Z^2$ by \eqref{eq:ref}. In Einstein gravity $K=-4\pi GM\intx T_{\mu\nu}k^\mu k^\nu\,\dd\lambda$.
+
+\subsubsection*{Conditional radius bound}
+For $0\le S<4/27$ set
+\[
+ b=\left(\frac{3z_1z_2 S}{2}\right)^{1/3}<\half,\qquad
+ P(S)=\frac{z_2-b^2}{z_1-b^2}\,S .
+\]
+Then, allowing any number of throats,
+\[
+ \frac{r_{\min}}{M}\ \ge\
+ \left[Z_0+\sqrt{Z_0}\left(\frac{K\,P(S)}{2}\right)^{1/4}\right]^{-1}.
+\]
+In particular $\liminf r_{\min}/M\ge4$ if both ratios tend to one and $K$ stays bounded.
+
+\subsubsection*{Why the secant controls the derivative}
+In \eqref{eq:H}--\eqref{eq:Bl}, the contribution of a bound state to $S$ is
+\[
+ 2\int_0^{\beta_m}\frac{t^2\,\dd t}{(z_1-t^2)(z_2-t^2)}
+ \ \ge\ \frac{2\beta_m^3}{3z_1z_2} .
+\]
+Thus every $\beta_m\le b$. For the derivative $H'(z_1)$ the corresponding integrand is multiplied by $(z_2-t^2)/(z_1-t^2)$. For the nonnegative continuous part the multiplier is $(z_2+t^2)/(z_1+t^2)$. Both are at most $(z_2-b^2)/(z_1-b^2)$, giving $H'(z_1)\le P(S)$. With interval data one can use upper bounds on $S$, $Z_0$ and $K$ separately, provided the bound on $S$ stays below $4/27$.
+
+\subsubsection*{An example with imperfect data}
+Suppose $K\le1$ and both leading power ratios lie in $[0.999,1.001]$. Then $Z_0<0.250063$ and $P(S)<0.004594$. The explicit bound gives $r_{\min}>2.78M$. The stronger intermediate inequality \eqref{eq:throat-log} gives $r_{\min}>3.02M$. Indeed, if $\max Z\ge1/3.02$, the integral there is at least $0.02398$ even using $Z_0=0.250063$, while $\sqrt{K P(S)/8}<0.02397$.
+
+\subsection{From the scalar spectrum to inverse radius}\label{sec:rigidity13}
+\label{sec:lower-green}
+
+Set $M=1$ for the calculation. Then $p=s(1-s)$, $y=\log[s/(1-s)]$, $q=1/\sqrt p=2\cosh(y/2)$ and $v=r/q=q w$, with $w=\sqrt A$. Put $W=W_{\rm s}=v_{yy}/v-1/4$.
+
+\subsubsection*{A diagonal Green function identity}
+For $z$ near $z_1$, put $\kappa=\sqrt z$, $a=a_W(i\kappa)$ and $f_\pm\sim\e^{\mp\kappa y}$ at their respective ends. The operator $-\partial_y^2+W+z$ is strictly positive. Neither decaying solution can vanish, since extending it by zero from a first zero would give a nonzero function of zero quadratic form. The diagonal of its inverse is
+\[
+ g(y,z)=\frac{f_- f_+}{2\kappa a},\qquad
+ \frac1g=\partial_y\log(f_-/f_+),\qquad
+ \mathcal W_y(f_-,f_+)=-2\kappa a .
+\]
+The growing coefficient at either opposite end is $a$. Integrating the log derivative gives the first of the identities
+\begin{equation}
+ \log a=\intx\left(\frac1{2g}-\kappa\right)\dd y,\qquad
+ \partial_z\log a=\intx\left(g-\frac1{2\kappa}\right)\dd y .
+ \label{eq:green-pair}
+\end{equation}
+For the second, $\partial_y\mathcal W_y(f_-,\partial_z f_+)=f_-f_+$. At $y=R$ the Wronskian equals $a(R-1/(2\kappa))+o(1)$, and at $-R$ it equals $a(-R-1/(2\kappa))-2\kappa\,\partial_z a+o(1)$. Subtract and divide by $2\kappa a$.
+
+Exponential decay of $W$ gives exponentially small relative errors by Volterra iteration on the decaying end and reduction of order on the other. Uniformity for complex $\kappa$ near $1/2$ permits differentiation by analyticity. Compare Killip and Vișan~\cite[Eqs.~(2.18)--(2.21)]{KV}.
+
+\subsubsection*{The cost of a smaller throat}
+Since $v\sim\e^{\pm y/2}$ at the two ends, set $I=\intx v^{-2}\,\dd y=\int_0^1 w^{-2}\,\dd s$ and $\Pi(y)=I^{-1}\int_{-\infty}^y v^{-2}\,\dd t$. At $z_1$ the unit Jost solutions are $f_-=v I\Pi$, $f_+=v I(1-\Pi)$. Their Wronskian gives $a=I=\mathcal R_0^{-1/2}$, so $g=v^2 I\Pi(1-\Pi)\le I/(16Z^2)=(Z_0/Z)^2$. Differentiating $H=\kappa\log a$ using \eqref{eq:green-pair} and $\dd y=\dd s/p\ge4\,\dd s$ gives
+\[
+ H'(z_1)=\half\intx(g+g^{-1}-2)\,\dd y
+ \ \ge\ 2\int_{Z\ge Z_0}\left(\frac Z{Z_0}-\frac{Z_0}Z\right)^2\dd s .
+\]
+If $m=\max Z/Z_0\ge1$, both sides of a maximum traverse $[Z_0,mZ_0]$ since $Z(0)=Z(1)=0$. Cauchy--Schwarz applied to $|Z_s|$ and the positive part of the bracket gives
+\begin{equation}
+ \sqrt{K H'(z_1)/8}\ \ge\int_{Z_0}^{mZ_0}\left(\frac t{Z_0}-\frac{Z_0}t\right)\dd t
+ = Z_0\left(\frac{m^2-1}{2}-\log m\right)\ge \frac{Z_0}2(m-1)^2 .
+ \label{eq:throat-log}
+\end{equation}
+This proves the bound, immediate also for $m<1$. The two ratios and a deficit budget limit how far the minimum radius can fall below the equal-clock value.
+
+\subsubsection*{Relation to the Camassa--Holm equation}
+The identity for $H'(1/4)$ also follows in the class of Boutet de Monvel, Kostenko, Shepelsky and Teschl~\cite[Eqs.~(3.1)--(3.6), (3.31)--(3.32)]{BKST}. In their notation put $\rho=w_{\rm CH}/\kappa_{\rm CH}$. Then $\dd y=\sqrt\rho\,\dd X$, $g(y,1/4)=\sqrt\rho$ and $a_W(i\kappa)=\e^{-\kappa H_{-1}}/T_{\rm CH}(i\kappa)$. Their weighted expansion gives $H'(1/4)=H_0/(2\kappa_{\rm CH})-H_{-1}=\half\intx(\sqrt\rho-1)^2\dd X$. The radius estimate uses the extra geometric constraint on $g$.
+
+\subsection{No corresponding upper bound}\label{sec:rigidity14}
+\label{sec:large}
+Use $M=1$ and the exact optical coordinate $y$ of ERN.
+Fix an even smooth $h$ with $0\le h\le1$, equal to one for $|t|\le1$,
+nonincreasing on $t>0$ and zero for $|t|\ge2$. For $d\ge1$ take $N$
+so large that $\epsilon=d^2/N$ is small. Introduce
+\begin{align}
+ \tau(y)&=y-d\,h(y/N),\qquad q=2\cosh(y/2),\qquad
+ v=\frac{2\cosh(\tau/2)}{\sqrt{\tau'}},\nonumber\\
+ x&=2(\sinh y+y),\qquad r=qv,\qquad w=\sqrt A=v/q .          \label{eq:shifted}
+\end{align}
+In this section primes mean $y$ derivatives. We have $\tau'=1+O(d/N)>0$.
+Outside $|y|\le2N$ the metric coincides with the equal-clock exact solution.
+Inside $|y|\le N$ the radius is $2[\cosh(y-d/2)+\cosh(d/2)]$.
+On the transition intervals
+\[
+ 2\,\partial_y\log r=\tanh(y/2)+\tau'\tanh(\tau/2)-\tau''/\tau'
+\]
+has the sign of $y$. Thus $y=d/2$ is the unique minimum.
+Every geometry retains the full Maxwell potential.
+
+\subsubsection*{Large-throat sequence}
+Let $d\to\infty$ and $d^2/N\to0$.
+Both end clocks agree, the scalar monopole threshold is exact, and
+\[
+ r_{\min}/M=4\cosh^2(d/4)\to\infty,\qquad K\longrightarrow\tfrac13.
+\]
+All scalar threshold ratios tend to one uniformly in $\ell$. Sections
+\ref{sec:fullaxis}--\ref{sec:reflection} extend this to complex scattering
+at all positive frequencies. Section~\ref{sec:caps} also fixes both exterior masses.
+
+\subsubsection*{Threshold proof}
+Since $v^{-2}=\partial_y(1+\e^{-\tau})^{-1}$, its integral is one.
+Thus \eqref{eq:point} gives $H_{W_{\rm s}}(1/4)=0$. Differentiation yields
+\begin{equation}
+ W_{\rm s}=\frac{\tau'^2-1}{4}-\frac{\tau'''}{2\tau'}
+                       +\frac{3\tau''^2}{4\tau'^2},\quad
+ \intx W_{\rm s}\,\dd y
+ =\frac14\intx\left[(\tau'-1)^2+\frac{\tau''^2}{\tau'^2}\right]\dd y .
+ \label{eq:schwarzian}
+\end{equation}
+For the integral, use $\int(\tau'-1)=0$ and integrate the second term by
+parts. The pointwise bound is $O(d/N)$ and the even part is $O(d^2/N^2)$
+because $h'$ is odd. The integral is $O(d^2/N)$. By monotonicity and
+\eqref{eq:expansion}, $0\le H_{W_{\rm s}}(z)\le\half\int W_{\rm s}$ on
+$z\ge1/4$. Equation~\eqref{eq:ratio} proves the threshold assertion.
+
+\subsubsection*{Related mathematical results}
+ This change of variable and its
+Schwarzian term occur in the Camassa--Holm scattering transform
+of Boutet de Monvel and collaborators~\cite[Eqs.~(3.1)--(3.6)]{BKST}. See also Constantin, Gerdjikov and Ivanov~\cite[Eqs.~(43)--(47)]{CGI} for the special normalization.
+Here the change acts on $v$ with $q$ and hence $B$ fixed.
+
+\subsection{What changes as the throat grows}\label{sec:rigidity15}
+The radius and the lapse change markedly while the propagation equations
+remain nearly unchanged. In $|y|\le N$, write
+\[
+ w=w_c(s)=a s+b(1-s),\quad a=\e^{-d/2},\quad b=\e^{d/2},\quad
+ s=(1+\e^{-y})^{-1}.
+\]
+Thus $w_{ss}=0$ and the physical scalar potential is identical to that of
+ERN in this whole region. This central lapse alone would set different
+asymptotic clocks. The two smooth transitions restore the prescribed clocks.
+Figure~\ref{fig:rigidity3} compares the three profiles in this region.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/same_core.pdf}
+\caption{The ERN exterior, the exact $c=1$ wormhole
+and the large-throat example with $d=8$. Panel A shows the areal radius at the same
+optical coordinate. The circles mark minima. B shows their common monopole
+potential in the central region. The remote transition intervals lie outside
+the displayed range.}\label{fig:rigidity3}
+\end{figure}
+
+\subsubsection*{The integrated null deficit}
+On extending $w_c$ to the full interval in $s$, the corresponding
+$Z_c=p/w_c$ satisfies $Z_{c,ss}=-2ab/w_c^3$. The endpoints vanish. Hence
+\[
+ \int_0^1 Z_{c,s}^2\,\dd s
+ =2ab\int_0^1\frac{p}{w_c^4}\,\dd s
+ =\frac{2}{ab}\int_0^1 \sigma(1-\sigma)\,\dd\sigma=\frac13,\qquad
+ \sigma=\frac{as}{w_c(s)} .
+\]
+On the true ends, $|\partial_y\log r|$ is bounded and $1/w\le C\e^{d/2}$,
+so $|Z_s|\le C\e^{d/2}$. The same estimate holds for $Z_c$. The interval
+$|y|>N$ has total $s$ length $O(\e^{-N})$. It follows that
+$K=1/3+O(\e^{d-N})$ uniformly in the stated limit.
+
+\subsubsection*{Physical limitation}
+These smooth metrics require a negative averaged
+radial null energy in Einstein gravity. The bound concerns one normalized null
+integral. It gives no control of the total stress over space. The smallest lapse
+can approach zero, and the allowed transition radii grow very rapidly. No fixed
+material theory is assumed to sustain this family.
+
+\subsection{Uniform control at every positive frequency}\label{sec:rigidity16}
+\label{sec:fullaxis}
+The large throats in Section~\ref{sec:large} also approximate the scalar transmission away from threshold. Fix a scalar multipole $\ell\ge0$, set $M=1$ and use the common optical coordinate with $x=0$ at $y=0$. The perturbation is far from the maximum of the reference potential, and its leading part is odd in $x$. The odd part cancels in the first variation of transmission. The even part of the auxiliary potential is $O(d^2/N^2)$.
+
+\subsubsection*{Uniform estimate}
+There are constants $C_\ell,\epsilon_\ell>0$ depending only on the fixed multipole and cutoff. For $d\ge1$ and $\epsilon=d^2/N<\epsilon_\ell$, the scalar amplitudes and powers obey
+\begin{equation}
+ \sup_{k>0}\left|\frac{T_N(k)}{T_*(k)}-1\right|
+ +\sup_{k>0}\left|\log\frac{\Gamma_N(k)}{\Gamma_*(k)}\right|
+ \le C_\ell\,\epsilon .                                      \label{eq:fullaxis}
+\end{equation}
+This includes frequencies where the transmitted power is arbitrarily small. The same conclusion holds simultaneously for any fixed finite list of modes.
+
+Write $V_*=n^2B_*+Q_*$, $n^2=\ell(\ell+1)$, and $V_N=V_*+V$ with $V(x)=B_*(x)W_{\rm s}(y(x))$ by \eqref{eq:aux}. The exact relations $x=2(\sinh y+y)$ and $B_*=1/(16\cosh^4(y/2))$ make $V_*$ even. On $X=|x|$, the support of $V$ is contained in $a_N\le X\le b_N$, with $a_N=2(\sinh N+N)$ and $b_N=2(\sinh(2N)+2N)$. The bounds from Section~\ref{sec:large} give
+\begin{equation}
+ |V(x)|\le C\frac{d}{NX^2},\qquad
+ \left|\frac{V(x)+V(-x)}2\right|\le C\frac{d^2}{N^2X^2}
+ \quad (a_N\le X\le b_N).                                    \label{eq:Vtails}
+\end{equation}
+
+\subsubsection*{A uniform outgoing Green function bound}
+For $0\le t\le1$ let $G_t$ denote the outgoing Green kernel of
+$-\partial_x^2+V_*+tV-k^2$. In terms of the ordered arguments $x_<,x_>$
+and the Wronskian $\mathcal W_t=\mathcal W_x(f_{-,t},f_{+,t})$,
+the kernel equals $-f_{-,t}(x_<) f_{+,t}(x_>)/\mathcal W_t$. The real potential conserves current, so $\mathcal W_t\ne0$ for $k>0$. We show for some fixed $X_0$ and all $k>0$ that
+\begin{equation}
+ |G_0(x,x')|\le C_\ell\big(1+\min(|x|,|x'|)\big),
+ \qquad |x|,|x'|\ge X_0.                                     \label{eq:Greenbound}
+\end{equation}
+First, the four values $G_0(\pm X_0,\pm X_0)$ are uniformly bounded at any fixed $X_0$. The scaled Jost limits used in \eqref{eq:threshold} make the low-frequency quotient finite. On compact positive frequency intervals use continuity and nonvanishing of the Wronskian. At large $k$ the ordinary Jost equation has Volterra kernel bounded by $1/k$, so the solutions are bounded at fixed points. Flux conservation gives $|\mathcal W_0|\ge2k$.
+
+\subsubsection*{Extending the bound to both ends}
+Use the outward solution $f(X)$ of the reference problem at either end. The centrifugal Volterra argument leading to \eqref{eq:threshold} gives $f=P_\ell m$ with $|m-1|\le1/2$ for all $X\ge X_0$ and all $k>0$ if $X_0$ is large enough. The same polynomial comparison thus gives $|f(Y)/f(X)|\le C_\ell$ for $Y\ge X\ge X_0$. On the same end, with outward coordinates $X_0\le X\le Y$, reduction of order gives
+\[
+ G_0(X,Y)=f(X)f(Y)\left[\frac{G_0(X_0,X_0)}{f(X_0)^2}
+                          +\int_{X_0}^{X}\frac{\dd w}{f(w)^2}\right].
+\]
+The two ratios under the integral are bounded, proving \eqref{eq:Greenbound} there. On opposite ends, the kernel is $G_0(-X_0,X_0)$ times the two outward Jost ratios. This proves the bound in all cases.
+
+\subsubsection*{Estimating the change in transmission}
+On the compact support of $V$ set $K_t=|V|^{1/2}G_t|V|^{1/2}$ as an integral operator and $J=\operatorname{sgn} V$ as a multiplier. By \eqref{eq:Vtails}--\eqref{eq:Greenbound}, the Hilbert--Schmidt norm satisfies
+\begin{align}
+ \|K_0\|_{\rm HS}^2
+ &\le C_\ell\frac{d^2}{N^2}\int_{a_N}^{b_N}\int_{a_N}^{b_N}
+                    \frac{\min(X,Y)^2}{X^2Y^2}\,\dd X\,\dd Y
+ \le C_\ell\frac{d^2}{N^2}\log(b_N/a_N)\le C_\ell\epsilon .
+\end{align}
+The identity $G_t-G_0=-tG_0 V G_t$ follows by solving the inhomogeneous equation with outgoing conditions. Thus $K_t=K_0-tK_0 J K_t$, giving $\|K_t\|_{\rm HS}\le2\|K_0\|_{\rm HS}$ once $\|K_0\|_{\rm HS}<1/2$. These calculations involve kernels on a finite set of intervals, without any boundedness assumption on the full-line outgoing inverse in $L^2$.
+
+The Jost data outside the perturbation on their respective ends are fixed. Differentiating the matching Wronskian and using $\partial_x\mathcal W_x(\partial_t f_{-,t},f_{+,t})=-V f_{-,t} f_{+,t}$ yields
+\[
+ \partial_t\log\frac{\mathcal W_t}{\mathcal W_0}
+    =\intx V(x)G_t(x,x)\,\dd x ,
+\]
+with a continuous logarithm along $t$ starting at zero. At $t=0$ the diagonal kernel is even. The second estimate in \eqref{eq:Vtails} bounds the integral by $C_\ell(d^2/N^2)\log(b_N/a_N)$. Its change from $t=0$ is exactly
+\[
+ -t\iint V(x)G_0(x,x')V(x')G_t(x',x)\,\dd x'\,\dd x .
+\]
+Cauchy--Schwarz bounds this by $\|K_0\|_{\rm HS}\|K_t\|_{\rm HS}\le C_\ell\epsilon$. Integrating in $t$ and using $T_N/T_*=\mathcal W_0/\mathcal W_1$ proves \eqref{eq:fullaxis}.
+
+All multipole dependence in this estimate enters through $X_0$ and $C_\ell$ in \eqref{eq:Greenbound}. Sections~\ref{sec:uniform} and~\ref{sec:reflection} make these constants uniform and add an absolute error estimate for complex reflection.
+
+\subsection{Uniformity in the angular order}\label{sec:rigidity17}
+\label{sec:uniform}
+In fact \eqref{eq:Greenbound} holds with $C$ and $X_0$ independent of
+$\ell$ and $k$. It suffices to treat $\ell\ge1$ by a second argument.
+The reference potential $V_*$ is even, strictly decreasing for $X=x>0$ and
+positive. Uniformly in $\ell\ge1$ there are constants $c,C>0$ such that
+\begin{equation}
+ X^2 V_*(X)\ge c,\qquad c\le-X V_*'(X)/V_*(X)\le C,\qquad X\ge X_0 .
+ \label{eq:repulsive}
+\end{equation}
+Indeed $V_*=n^2p^2+2p^3$, with $Xp\to1$ and $X p_X/p\to-1$.
+
+\subsubsection*{The allowed region}
+Take $X\ge X_0$ with $V_*(X)\le k^2$. Let $f$ be the outgoing right Jost
+solution. On $Y\ge X$, the quantity
+\[
+ |f'(Y)|^2+[k^2-V_*(Y)]|f(Y)|^2
+\]
+is increasing to $2k^2$ since its derivative is $-V_*'|f|^2$. In particular
+$|f'|\le\sqrt2 k$. Take $L=\sqrt{X/k}$. By \eqref{eq:repulsive},
+$1-V_*(X+L)/k^2\ge 1-(1+L/X)^{-c}\ge c_1\min(1,L/X)$.
+For $Y\ge X+L$ we get $|f(Y)|\le C(1+(kX)^{1/4})$. Integrating the
+derivative estimate back to $X$ and using $kX\ge\sqrt c$ gives
+\[
+ \sup_{Y\ge X}|f(Y)|\le C\sqrt{kX},\qquad
+ \sup_{Y\ge 2X}|f(Y)|\le C .
+\]
+The second assertion also follows directly from $V_*(2X)/k^2\le2^{-c}$.
+
+Decompose the full-line Green kernel by even and odd parity.
+For either Neumann or Dirichlet conditions at zero a complex multiple of the real regular solution $u$ equals $\overline f+S f$, $|S|=1$, by reality.
+The Wronskian of that normalized combination with $f$ is $2ik$. Thus for
+$Y\ge X$ each half-line kernel has modulus at most $C X$. The full kernel
+is half the sum or difference of these kernels on the absolute coordinates.
+
+\subsubsection*{The forbidden region}
+If $V_*(X_0)>k^2$ there is a unique turn $T>X_0$ with $V_*(T)=k^2$.
+Normalize $u$ at zero by $(u,u')=(0,1)$ or $(1,0)$. It is positive,
+increasing and convex for $0<X\le T$. For Neumann data
+\[
+ u'(X_0)\ge u(0)\int_0^{X_0}[V_*(t)-V_*(X_0)]\,\dd t\ge c_2 u(0),
+\]
+where $c_2>0$ is independent of $\ell$. Thus $u(X)\le C X u'(X)$
+for $X_0\le X\le T$ under either boundary condition. Convexity now
+implies $u(X)/u(Y)\le C X/Y$ for $X_0\le X\le Y\le T$. Indeed if
+$Y\le2X$, monotonicity suffices. If $Y>2X$, use
+$u(Y)\ge(Y-X)u'(X)\ge Yu'(X)/2$.
+
+\subsection{Uniform convergence of complex reflection}\label{sec:rigidity18}
+\label{sec:reflection}
+We first complete the Green function estimate for either half-line
+kernel $G$. When $X\le T\le Y$ the kernel satisfies
+$G(X,Y)=u(X)G(T,Y)/u(T)$. If $X\le Y\le T$, reduction of order gives
+\[
+ G(X,Y)=u(X)u(Y)
+ \left[\frac{G(T,T)}{u(T)^2}+\int_Y^T\frac{\dd v}{u(v)^2}\right].
+\]
+The first term is bounded by $C X Y/T$ and the second by
+$C X Y\int_Y^T v^{-2}\dd v$. Both are at most $C X$. This proves
+\eqref{eq:Greenbound} simultaneously in all modes, completing the upgrade of
+\eqref{eq:fullaxis}.
+
+\subsubsection*{A bound for unit incident waves}
+For incidence from either side let $U_t$ be the scattering solution for
+$V_*+tV$ with incoming amplitude one. We claim
+\begin{equation}
+ \int_{|x|\ge X_0}\frac{|U_0(x)|^2}{|x|^2}\,\dd x\le C k
+ \label{eq:unitincoming}
+\end{equation}
+uniformly in $\ell,k$. For $\ell\ge1$ decompose into the two parity solutions
+of Section~\ref{sec:uniform} with incoming coefficients of magnitude $1/2$.
+Take $T=X_0$ if $V_*(X_0)\le k^2$, otherwise the turning point. On each end,
+$|U_0|$ is at most $C\sqrt{kT}$ for $T\le X\le2T$ and $C$ beyond $2T$.
+For $X_0\le X\le T$ it is at most $C(X/T)\sqrt{kT}$. Integration and
+$kT\ge\sqrt c$ give \eqref{eq:unitincoming}.
+
+For $\ell=0$ the outgoing $f$ and $1/f$ are bounded on the outer half-lines
+by the Volterra argument. The reference transmission is $O(k)$ at zero
+so $U_0(\pm X_0)=O(k)$ by the Jost formula. In the outward variable
+$|\mathcal W(f,U_0)|\le2k$. Integrating $(U_0/f)'=\mathcal W(f,U_0)/f^2$
+and using flux conservation gives $|U_0|\le C\min(kX,1)$ there.
+This suffices also for \eqref{eq:unitincoming}.
+
+\subsubsection*{Varying the reflection amplitude}
+The identity $U_t=U_0-tG_0 VU_t$ and the preceding norm bound imply
+$\|\sqrt{|V|}U_t\|_2\le2\|\sqrt{|V|}U_0\|_2$ for small $\epsilon$.
+The square of the latter norm is at most $Ckd/N$ by
+\eqref{eq:Vtails} and \eqref{eq:unitincoming}. Integration of the
+differentiated Wronskian gives $2ik\,\partial_t R_t^\pm=\int VU_t^2\dd x$.
+Thus, with the common optical origin,
+\begin{equation}
+ \displaystyle
+ \sup_{\ell\ge0,\,k>0}\left|\frac{T_N}{T_*}-1\right|\le C\frac{d^2}{N},
+ \qquad
+ \sup_{\ell\ge0,\,k>0}|R_N^\pm-R_*^\pm|\le C\frac dN .
+ \label{eq:allchannels}
+\end{equation}
+These are bounds for each partial wave. They do not license an unweighted
+sum over infinitely many modes or control the phase of a vanishing reflection.
+
+\subsection{Sharp rates for the large throats}\label{sec:rigidity19}
+\label{sec:rates}
+Let $d\ge1$ and $\epsilon=d^2/N\to0$. The orders of the uniform transmission and reflection bounds are attained at different low frequencies within this family. Put $A_h=\intx h'(s)^2\,\dd s>0$.
+
+\subsubsection*{Transmission at threshold}
+With $W=W_{\rm s}$ and $\nu=\ell+1/2$, the scalar threshold ratio satisfies
+\begin{equation}
+ \log\mathcal R_{\ell,\rm s}
+ =-\frac{A_h}{4\nu}\left(1-\frac{1}{4\nu^2}\right)\frac{d^2}{N}
+    +O(d^3/N^2).                                             \label{eq:rateT}
+\end{equation}
+In particular, the dipole coefficient is $-4A_h/27$. To prove this, use $P=K_\nu(W-P^2)$ as in Section~\ref{sec:imag}. Although $\|W\|_1$ may grow, $\eta=\|W\|_\infty=O(d/N)$ is small. Iteration from zero stays in the sup norm ball of radius $2\eta$. Successive differences contract by $4\eta$ in each of $L^1,L^2,L^\infty$ since $\|K_\nu\|\le1$. Thus $\|P\|_p\le2\|W\|_p$ in these spaces and $2\nu\log a_W(i\nu)=\int W-\int P^2$ holds even for integrable tails of unbounded support.
+
+From Section~\ref{sec:large}, $W=(\tau'^2-1)/4-\tfrac12(\tau''/\tau')'+\tfrac14(\tau''/\tau')^2$. The linear term in $\tau'-1$ integrates to zero. Substituting $\tau'-1=-(d/N)h'(y/N)$ gives
+\[
+ \int W=\frac{A_h d^2}{4N}+O(d^2/N^3),\qquad
+ \left\|W+\frac d{2N}h'(\cdot/N)\right\|_2+\|W'\|_2=O(d^2/N^{3/2}).
+\]
+Integration by parts gives $\|P-W/(2\nu)\|_2\le\|W'\|_2+\|P\|_\infty\|P\|_2=O(d^2/N^{3/2})$. Squaring in $L^2$ gives $\int P^2=A_hd^2/(16\nu^2N)+O(d^3/N^2)$. Now \eqref{eq:ratio} with $D=0$ proves \eqref{eq:rateT}. Smooth corrections to $W$ of $C^1$ norm $O(\e^{-3N})$ on intervals of bounded total length near $|y|=3N$ leave the expansion unchanged.
+
+\subsubsection*{Reflection within the shell}
+Let $R_N^+,R_*^+$ denote amplitudes for right incidence. Take $\ell=0$ and $k=\e^{-Ns}$ for fixed $1<s<2$ with $h'(s)\ne0$. The resolvent identity and the reflection estimate give
+\[
+ \|\sqrt{|V|}(U_t-U_0)\|_2\le C\sqrt\epsilon\,\|\sqrt{|V|}U_0\|_2,
+ \qquad \|\sqrt{|V|}U_0\|_2^2\le Ckd/N.
+\]
+Thus replacing $U_t$ by $U_0$ in the reflection variation costs $O((d/N)\sqrt\epsilon)$. We obtain
+\begin{equation}
+ \frac Nd(R_N^+-R_*^+)=\frac{N}{2ikd}\intx V(x)U_0(x)^2\,\dd x+o(1)
+ \ \longrightarrow\ -\frac{i\pi}{2}h'(s).                    \label{eq:rateR}
+\end{equation}
+Indeed, set $X=u/k$ for $u>0$. Then $y(X)=Ns+\log u+o(1)$ and $(N/d)X^2 V(X)\to-h'(s)/2$. At $X$ the outward monopole Jost wave tends to $\e^{iu}$ by the tail Volterra estimate. At the fixed position $X_0$ the Jost wave has a real, nonzero limit, while $U_0(X_0)=\overline{f(X_0)}+R_*^+ f(X_0)=O(k)$. Hence $R_*^+\to-1$. Thus $U_0(X)\to-2i\sin u$ and $U_0(-X)\to0$. The bound $|U_0(\pm X)|\le C\min(u,1)$ on the support supplies an integrable majorant $C\min(u,1)^2/u^2$. The limit follows by dominated convergence and $\int_0^\infty(\sin u/u)^2\,\dd u=\pi/2$. Left incidence reverses the sign as the leading perturbation is odd.
+
+\subsection{Fixing both exterior masses}\label{sec:rigidity20}
+\label{sec:caps}
+The uncapped construction has ADM mass $2M$ on each end. An independent
+mass measurement would reveal that difference. We can also impose an
+\emph{exact} exterior of ERN mass $M$ on each end, beyond a radius that
+increases along the sequence. Retain $M=1$ in the formulas.
+
+Use $u=\min(s,1-s)$ and $\delta=\e^{-3N}$. Choose a nonnegative
+$\zeta\in C_c^\infty(2,3)$ with integral one. For $u\le3\delta$ the
+previous lapse $w$ is one. Replace it there by
+\begin{align}
+ \widetilde w^{-2}
+ &=1+h(u/\delta)\big[(1-u)^{-2}-1\big]-b_\delta\zeta(u/\delta),
+ \nonumber\\
+ b_\delta&=\int_0^2 h(t)\big[(1-\delta t)^{-2}-1\big]\,\dd t=O(\delta).
+ \label{eq:caps}
+\end{align}
+Keep $r=\widetilde w/p$ so the optics are unchanged. This is a smooth
+positive replacement for small $\delta$. For $u\le\delta$ we have exactly
+$\widetilde w=1-u$ and $r=1/u$, the desired exterior with time normalized
+at infinity. The change to $\int_0^1 w^{-2}\,\dd s$ is zero on each end.
+The scalar monopole threshold is still exact.
+
+\subsubsection*{Preserving the estimates}
+The constants here may depend on the fixed cutoffs $h,\zeta$. In the scaled variable $u/\delta$, the change of lapse is $O(\delta)$
+with any fixed number of derivatives. Consequently $\partial_y\log r$
+on the new end regions differs from its unperturbed value by $O(\delta)$,
+preserving monotonicity. In $K$ the change is $O(\delta)$ by the bounded
+$Z_s$ on these intervals. Equation~\eqref{eq:aux} and $B=B_*$ give the
+additional auxiliary perturbation
+\[
+ W_{\rm cap}=p^2\widetilde w_{ss}/\widetilde w .
+\]
+It vanishes for $u<\delta$ and is $O(\delta)$ together with its $y$
+derivative for $\delta\le u\le3\delta$, intervals of bounded $y$ length
+near $|y|=3N$. Thus \eqref{eq:Vtails} still holds after enlarging $b_N$
+to $2[\sinh(3N+1)+3N+1]$. Since $\log(b_N/a_N)=O(N)$, this preserves
+the proofs of \eqref{eq:allchannels} and the rates in Section~\ref{sec:rates}.
+
+\subsubsection*{Order of quantifiers}
+For any lower bound on throat radius and positive
+scattering tolerance there is a smooth one-throat example satisfying both,
+with exact ERN optics, equal end clocks, both ADM masses equal to $M$ and
+$K$ as close to $1/3$ as desired. Its exterior matching radius is
+$b=M\e^{3N}$. A prescribed finite matching radius common to the sequence
+would preclude this construction.
+
+An incoming wave only on the right models loss down a black-hole horizon
+or escape through the other end. The left-incident channel on ERN is a formal scattering solution.
+Right incidence suffices for the comparison. The Einstein equations with a specified source,
+dynamical formation and stability are separate problems.
+
+\subsection{Testing the two asymptotic rates}\label{sec:rigidity21}
+We tested the uncapped metrics with
+$h(t)=[1+\exp(-1/(|t|-1)+1/(2-|t|))]^{-1}$ on $1<|t|<2$.
+Then $A_h=3.27654116\ldots$ and $h'(1.5)=-2$. Figure~\ref{fig:rigidity4} tests the predictions
+$N\log\mathcal R_{1,\rm s}/d^2\to-0.48541351\ldots$ and
+$(N/d)\,\operatorname{Im}(R_N^+-R_*^+)\to\pi$ at $k=\exp(-1.5N)$.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/large_rates.pdf}
+\caption{Panel A shows $100(1-\mathcal R_{1,\rm s})$
+from the static auxiliary problem. Panel B uses a direct positive-frequency wave
+calculation at the exponentially small frequencies in \eqref{eq:rateR}.
+The dashed line is the predicted limit. The theorem uses uniform estimates,
+independently of the displayed sample points.}\label{fig:rigidity4}
+\end{figure}
+
+\subsubsection*{Holding a large throat fixed}
+For $d=8$, the throat radius is $56.6165M$. Table~\ref{tab:rigidity3} quantifies convergence in units of the original radius.
+
+\begin{table}[!htbp]
+\centering
+\caption{Scalar dipole threshold ratio and rescaled monopole reflection at $d=8$ and $k=\exp(-1.5N)$. The limiting values in the last two columns are $-0.48541351\ldots$ and $\pi$.}\label{tab:rigidity3}
+\fontsize{9bp}{11.5bp}\selectfont
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{.95\linewidth}{@{\extracolsep{\fill}}rrrr@{}}
+\toprule
+$N$ & $\mathcal R_{1,\rm s}$ & $(N/d^2)\log\mathcal R_{1,\rm s}$ &
+ $(N/d)\operatorname{Im}(R_N^+-R_*^+)$\\
+\midrule
+64   & 0.614429 & $-0.487062$ & 3.060911\\
+256  & 0.885700 & $-0.485509$ & 3.136554\\
+1024 & 0.970117 & $-0.485419$ & 3.141278\\
+2048 & 0.984945 & $-0.485415$ & 3.141514\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+In \texttt{large\_throats.py} we integrated the auxiliary Riccati
+equation on the switch intervals, crossing the free region analytically.
+We compared $\int P$ with $(\int W-\int P^2)/(2\nu)$. For the wave test we set
+$Y=|y|$ and propagated $m=\e^{\nu Y}k^\ell\psi/q$ on either end using
+$m''=2\nu m'+[W_{\rm s}-(kq^2)^2]m$. This keeps $\log k$ explicit.
+We started at $k\e^Y=135$ or $290$ with two transport corrections to the outgoing
+wave. All sampled complex changes in repeating the wave run were below
+$3\times10^{-8}$ in absolute units. The reflection calculation tests the
+monopole and a sequence of frequencies, with no claim of an interval enclosure.
+
+\subsection{Curvature and the normalization of null rays}\label{sec:rigidity22}
+\label{sec:curvature}
+A large curvature somewhere would give a simple reason to discard the
+large-throat limit. In fact one can control the static orthonormal components
+of the curvature. What grows without bound is the range of clock rates and
+the distance required to join the prescribed exterior.
+
+\subsubsection*{Curvature and the lapse}
+In the common $y$ coordinate the line element is
+\[
+ \dd s_{\rm geom}^2=-\e^{2a}\dd t^2+\e^{2b}(\dd y^2+\dd\Omega_2^2),
+ \quad a=\log w,\quad b=\log r .
+\]
+Restore $M$ here. Up to the overall curvature convention and angular
+symmetries, the nonzero components in the static orthonormal frame are
+the following quantities divided by $r^2$,
+\[
+ a_{yy}+a_y^2-a_y b_y,\qquad a_y b_y,\qquad -b_{yy},\qquad 1-b_y^2 .
+\]
+These follow by taking proper radial derivative $r^{-1}\partial_y$.
+For the metrics in \eqref{eq:shifted} the derivatives of $\log q$ and
+$\log v$ through order two are uniformly bounded, since $\tau'$
+is bounded above and away from zero and $\tau'',\tau'''$ are bounded.
+The caps have the same property. Hence the supremum of each component is
+$O(r_{\min}^{-2})$, tending to zero at fixed $M$. This statement concerns
+the static frame. An arbitrary Lorentz boost need not preserve this bound.
+
+For $|y|\le N$ one still has $w(0)=\cosh(d/2)$ and
+$w(N)=\e^{-d/2}[1+O(\e^{d-N})]$. The combination $r w=M v^2$ on
+the uncapped solution, using the dimensionless $v$ of \eqref{eq:shifted},
+is bounded below by a positive multiple of $M$. A unit-energy ray has
+static-frame energy $1/w$, which can become very large. There is no
+contradiction between small static curvature and a fixed null integral.
+
+\subsubsection*{Additional lapse information}
+Under exact ERN optics the radius at $s=1/2$ is $4M w(1/2)$, viewing
+$w$ as a function of $s$. Consequently $r_{\min}/M\le4\sup w$.
+If $w\le1$, the clocks agree and $K$ is bounded, the two scalar
+threshold ratios tending to one force $r_{\min}/M\to4$ by
+Section~\ref{sec:lower-radius}. The restriction on $w$ is additional
+physical information. It does not follow from asymptotic flatness.
+
+\subsection{The minimum radial null deficit}\label{sec:rigidity23}
+\label{sec:cost-sharp}
+Keep exact ERN optics and equal end clocks as in Section~\ref{sec:lower-radius}. The two scalar ratios also give a lower bound on $K$ itself. No lapse or curvature bound is needed. Set $M=1$, $W=W_{\rm s}$, $H=H_W$ and use $I=\mathcal R_0^{-1/2}$, $S$ and $P=P(S)$ from that section, with $0\le S<4/27$.
+
+\subsubsection*{Finite errors and the sharp leading coefficient}
+With $a_+=\max(a,0)$,
+\begin{equation}
+ \frac KI\ge\frac14+3\left(\frac16-\sqrt{\frac P{70}}\right)_+^2,\qquad
+ \frac KI\ge\frac13-\sqrt{\frac{13}{126}}\,\sqrt S-O(S)
+ \quad(S\downarrow0).                                       \label{eq:cost}
+\end{equation}
+The coefficient of $\sqrt S$ cannot be decreased, even if $\mathcal R_0=1$.
+
+\subsubsection*{Using the monopole as a coordinate}
+Write $q(t)=2\cosh(t/2)$ and $p(t)=q(t)^{-2}$. With $\Pi$ from Section~\ref{sec:lower-green} define
+\[
+ \tau=\log\frac{\Pi}{1-\Pi},\qquad
+ \chi(\tau)=y-\tau,\qquad g=\frac{\dd y}{\dd\tau},\qquad u=g-1=\chi_\tau .
+\]
+Here $u$ denotes the derivative of the displacement. The optical offset $D$ of \eqref{eq:y} remains zero. Since $\Pi_y=1/(Iv^2)$ and $\Pi(1-\Pi)=p(\tau)$, this $g=Iv^2p(\tau)$ is precisely the diagonal Green function at $z_1=1/4$. In particular,
+\begin{equation}
+ v=q(\tau)\sqrt{g/I},\quad w=\frac{v}{q(y)},\quad r=q(y)v,\qquad
+ \intx u^2\,\dd\tau=2H'(z_1)\le2P.                             \label{eq:displacement}
+\end{equation}
+The integral follows by changing variables in Section~\ref{sec:lower-green}. The asymptotics $v\sim\e^{|y|/2}$ give $\chi(\pm\infty)=\mp\log I$. The Jost estimates there give exponential decay of $g-1$ and $g_\tau$ up to polynomial factors. No uniform tail constants are required.
+
+\subsubsection*{A positive remainder}
+Put $f=1/(v\sqrt I)=\sqrt{p(\tau)/g}$ and $T=\tanh(\tau/2)$. Since $Z=\sqrt I f/q(y)$ and $\dd s=p(y)\,\dd y$, integration by parts using $q_{yy}=q/4$ gives
+\[
+ \frac KI=\intx(f_y-f q_y/q)^2\,\dd y
+          =\frac14+\intx f_y^2\,\dd y,\qquad f^2\,\dd y=p(\tau)\,\dd\tau.
+\]
+Now $\int f^2T^2\,\dd y=1/3$ and $-\int ff_yT\,\dd y=\int p^2/g\,\dd\tau$. The latter is at least $1/6-\sqrt{P/70}$ by $1/g\ge1-u$, \eqref{eq:displacement} and $\int p^4\,\dd\tau=1/140$. Cauchy--Schwarz proves the first bound in \eqref{eq:cost}. For the sharp estimate retain the identity
+\begin{equation}
+ \frac KI=\frac13-\langle p^2,u\rangle
+  +\intx\frac{p^2u^2}{g}\,\dd\tau+\intx(f_y+Tf/2)^2\,\dd y ,    \label{eq:cost-rem}
+\end{equation}
+where inner products are in $L^2(\dd\tau)$. This uses $1/g=1-u+u^2/g$.
+
+\subsubsection*{Classical inequality}
+ Since $\int p^2/g\,\dd\tau=\int f^4\dd y$, the Cauchy--Schwarz step gives the sharp one-dimensional Gagliardo--Nirenberg inequality for $\|f\|_2=1$, with a hyperbolic secant optimizer. See Dolbeault, Esteban, Laptev and Loss~\cite[Eq.~(1.1) and Theorem 1.2, exponent four]{DELL}. The spectral constraint on $u$ is additional.
+
+\subsection{The quadratic form measured by the dipole}\label{sec:rigidity24}
+\label{sec:cost-dipole}
+Put $\nu=3/2$. In $(-\partial_y^2+W+\nu^2)F=0$, set $F=\sqrt g\,\psi(\tau)$. Since the same substitution at $\nu=1/2$ sends $v$ to $q(\tau)/\sqrt I$, differentiation gives
+\[
+ -\psi_{\tau\tau}+(\nu^2+V)\psi=0,\qquad V=2(g^2-1)=4u+2u^2,
+ \qquad a_W(i\nu)=\e^{-\nu\int u\,\dd\tau}a_V(i\nu).
+\]
+For $\psi\sim\e^{-\nu\tau}$ on the right, normalize $F$ there by multiplying by $\e^{-\nu\chi(+\infty)}$. The coefficient of $\e^{-\nu y}$ on the left then gains the factor $\e^{\nu(\chi(-\infty)-\chi(+\infty))}$ above. Since $\nu^2+V=1/4+2g^2>0$, this solution stays positive and grows on the left. Thus $\rho=-\psi_\tau/\psi-\nu$ decays at both ends by the exponential tail estimates. As in Section~\ref{sec:imag}, $\rho=K_\nu(V-\rho^2)$ and $2\nu\log a_V(i\nu)=\int(V-\rho^2)\,\dd\tau$. Using $H(z_1)=-\tfrac14\int u\,\dd\tau$ gives
+\[
+ 2S=H(z_2)-H(z_1)=\|u\|_2^2-\tfrac12\|\rho\|_2^2,\qquad
+ \|\rho-4K_\nu u\|_2\le\frac{2\|u\|_2^2+\|\rho\|_2^2}{\sqrt6}.
+\]
+Indeed $\|K_\nu\|_{1\to2}\le1/\sqrt6$. Both squared norms are $O(S)$ since $P(S)=O(S)$ in \eqref{eq:displacement}, so the error in replacing $\rho$ by $4K_\nu u$ is $O(S)$ in $L^2$, even for large derivatives of $u$. Since $K_\nu^*K_\nu=(-\partial_\tau^2+9)^{-1}$,
+\begin{equation}
+ 2S=\langle u,\mathcal A u\rangle+O(S^{3/2}),\qquad
+ \widehat{\mathcal A u}(\xi)=\frac{\xi^2+1}{\xi^2+9}\,\widehat u(\xi).
+ \label{eq:dipole-form}
+\end{equation}
+For a finite upper bound, $\|\rho\|_2\le2\sqrt{P-S}$ and $E=\rho-4K_\nu u$ satisfies $\|E\|_2\le(8P-4S)/\sqrt6$. Therefore
+\[
+ \langle u,\mathcal A u\rangle
+ =2S+\langle\rho,E\rangle-\tfrac12\|E\|_2^2
+ \le 2S+\tfrac8{\sqrt6}(2P-S)\sqrt{P-S}.
+\]
+
+\subsubsection*{Two consequences of the inverse operator}
+The inverse $\mathcal A^{-1}=1+8(-\partial_\tau^2+1)^{-1}$ adds convolution with $4\e^{-|\tau|}$ to the identity. For a unit vector $b$ supported on an interval $J$, $\langle b,\mathcal A^{-1}b\rangle\le1+4\|b\|_1^2\le1+4|J|$. By Cauchy--Schwarz in the quadratic form and duality,
+\begin{equation}
+ \int_J u^2\,\dd\tau\le(1+4|J|)\big[2S+O(S^{3/2})\big].         \label{eq:local-mass}
+\end{equation}
+Also $p_{\tau\tau}=p-6p^2$, so $b_0=\mathcal A^{-1}p^2=p^2+4p/3$ and $c_0=\langle p^2,b_0\rangle=1/140+4/90=13/252$. Thus $\langle p^2,u\rangle^2\le c_0\langle u,\mathcal A u\rangle$, proving \eqref{eq:cost} by \eqref{eq:cost-rem}.
+
+\subsubsection*{Attaining the leading coefficient}
+Take an even smooth unit-mass bump $j$ on $1<|\tau|<2$. For $t\downarrow0$ set
+\[
+ u=t b_0-\tfrac32t^2 j(t\tau),\qquad
+ \chi(\tau)=\int_{-\infty}^\tau u(a)\,\dd a,\qquad y=\tau+\chi .
+\]
+Since $\int b_0=3/2$, both shifts vanish. Use \eqref{eq:displacement} with $I=1$, consistent since $\int v^{-2}\dd y=\int p\,\dd\tau=1$. For small $t$, $g>0$. The tails of $u,\chi$ and their derivatives are $O_t(\e^{-|\tau|})$, giving the required flat ends. We have $u/t\to b_0$ in $L^2$ and $\|u\|_{C^1}=O(t)$, hence $|f_y+Tf/2|\le Ct f$. The two remainders in \eqref{eq:cost-rem} are $O(t^2)$. Thus $K=1/3-c_0t+o(t)$ and $2S=c_0t^2+o(t^2)$ by \eqref{eq:dipole-form}, since $S\le H'(z_1)=\|u\|_2^2/2$.
+
+\subsection{A two-sided interval from local clock rates}\label{sec:rigidity25}
+\label{sec:clocks}
+An exterior mass alone did not control the upper radius. Suppose instead
+that the static lapse obeys independent bounds $0<w_-\le w\le w_+<\infty$
+with $w_-\le1\le w_+$. Use the variables of Section~\ref{sec:cost-sharp} and set
+\[
+ m=\sqrt I\, r_{\min}/M,\qquad
+ L_I=\min(\sqrt I\,w_+,1/(\sqrt I\,w_-))\ge1,\qquad C=1+\cosh(\log L_I).
+\]
+The inequality follows from $I=\int_0^1 w^{-2}\dd s$. For any $Y\ge0$ define
+\begin{equation}
+ A_0=\tfrac12\log[L_I^2+(L_I^2-1)\e^{-Y}],\qquad
+ B_0=A_0+\tfrac P4+\sqrt{\tfrac P2(Y+A_0)+P^2/16}.            \label{eq:cap-shift}
+\end{equation}
+
+\subsubsection*{Finite upper bound}
+Let $B(t)=\cosh(t+\sqrt{Pt/2})+\cosh(B_0+\sqrt{Pt/2})$ for $t\ge0$. In this section $B(t)$ denotes an envelope, distinct from the optical potential. Then
+\begin{equation}
+ \displaystyle\int_0^\infty
+  \left[\frac{m^2}{4B(t)^2}-1\right]_+^2\,\dd t\ \le P.       \label{eq:clock}
+\end{equation}
+The left side increases strictly for $m>2B(0)$. No bound on $K$ is needed here.
+
+\subsubsection*{Proof by centering the displacement}
+Because $y(\tau)$ is increasing and onto, there is a unique crossing $y=-\tau=b$. Reflect both coordinates if necessary so $b\ge0$. Here $\chi(-b)=2b$. As functions of $s=(1+\e^{-y})^{-1}$, $\Pi=(1+\e^{-\tau})^{-1}$ and $\Pi_s=w^{-2}/I$. Integrating from each endpoint gives
+\[
+ \Pi\ge s/(Iw_+^2),\qquad 1-\Pi\le (1-s)/(Iw_-^2).
+\]
+For $\e^\chi=s(1-\Pi)/[(1-s)\Pi]$ the respective upper bounds are
+\[
+ Iw_+^2+(Iw_+^2-1)\e^y,\qquad (Iw_-^2)^{-1}+\big[(Iw_-^2)^{-1}-1\big]\e^{-\tau}.
+\]
+Use the smaller scale, evaluating at $y=-Y$ for the first or $\tau=Y$ for the second. There $\chi\le2A_0$. If $\chi<2b$, the distance in $\tau$ to $-b$ is at most $Y+b$ in either case. Cauchy--Schwarz and \eqref{eq:displacement} give $b\le A_0+\sqrt{P(Y+b)/2}$, hence $b\le B_0$.
+
+For $t=|\tau+b|$, $|\chi/2-b|\le\sqrt{Pt/2}$. By \eqref{eq:displacement},
+\[
+ m\le 2\sqrt g\,[\cosh(\tau+\chi/2)+\cosh(\chi/2)]\le 2\sqrt g\,B(t).
+\]
+Thus $u_+\ge[m^2/(4B(t)^2)-1]_+$ on both sides of the crossing. Integrate the square and use $\int u^2\le2P$. This proves \eqref{eq:clock}.
+
+\subsubsection*{One-sided assumptions}
+Either lapse bound can be used alone. Keep only its contribution to $L_I$ and use the corresponding endpoint. An upper radius can therefore follow even from a positive lower lapse bound with no upper lapse bound.
+
+\subsection{Upper edge of the radius interval}\label{sec:rigidity26}
+\label{sec:large-sharp}
+Fix the clock bounds in Section~\ref{sec:clocks} and take $S\downarrow0$.
+\begin{equation}
+ \displaystyle m\ \le\ 2C+
+ \left(\frac{15 C^2}{8}\right)^{2/5} S^{2/5}+o(S^{2/5}).      \label{eq:upper-edge}
+\end{equation}
+The exponent and coefficient are optimal at $I=1$ for $w_-<1<w_+$. The dependence of $C$ on $I$ is retained when the monopole varies.
+
+\subsubsection*{Localizing the excess}
+Take $Y=\log(1/S)$ in \eqref{eq:cap-shift}. Since $P=O(S)$, $B_0=\log L_I+O(\sqrt{S\log(1/S)})$. For $|x|=|\tau+b|\le A S^{1/5}$ with any fixed $A$, uniformly
+\[
+ B(|x|)=C+x^2/2+o(S^{2/5}).
+\]
+Taking $A=1$ in \eqref{eq:clock} shows $E=(m-2C)_+=O(S^{2/5})$.
+Indeed, if $E$ exceeds a sufficiently large multiple of $S^{2/5}$, the
+integrand is at least a constant times $E^2$ throughout this interval.
+Now on $|x|\le\sqrt E$ we have
+$u_+\ge(E-x^2)/C+o(S^{2/5})$ when $E>0$. Use \eqref{eq:local-mass} there to obtain
+\[
+ \frac{16 E^{5/2}}{15 C^2}
+ =\int_{-\sqrt E}^{\sqrt E}\frac{(E-x^2)^2}{C^2}\,\dd x
+ \le 2S+o(S),
+\]
+which proves the claim.
+
+\subsubsection*{Related mathematical results}
+ This local cost is the quadratic case of the minimum-value modulus in Cai, Chen and Zhu~\cite[Eq.~(2.7) and Example 2.1]{CCZ}. The spectral reduction and the existence of admissible geometries require separate arguments.
+
+\subsubsection*{A perturbation that attains the coefficient}
+Set $I=1$, $\lambda=\log L_1>0$. Take an even nonnegative smooth compactly supported $\phi$ approximating $(1-x^2)_+/C$ uniformly and in $L^2$, and $G(x)=\int_0^x\phi$. Let $h$ be the cutoff in Section~\ref{sec:large}. For $\eta\downarrow0$ put
+\[
+ N=\eta^{-3},\quad \lambda_\eta=\lambda-c\eta^{3/2},\qquad
+ \chi=h(\tau/N)\big[2\lambda_\eta+\eta^{3/2}G((\tau+\lambda_\eta)/\sqrt\eta)\big],
+\]
+where $2c>\|G\|_\infty$. Then $y=\tau+\chi$ is increasing and $\int u=0$.
+Outside the bump, $g=1+O(\eta^3)$ and $|\chi|\le2\lambda-(2c-\|G\|_\infty)\eta^{3/2}$. Since $|(\log q)'|\le1/2$, both lapse bounds hold. Inside, $w\to1$ uniformly. Also $K\to1/3$ by \eqref{eq:cost-rem} since $\|u\|_{C^1}\to0$.
+For bounded $x=(\tau+\lambda_\eta)/\sqrt\eta$, the normalized radius is
+\[
+ 2C+\eta[x^2+C\phi(x)]+O(\eta^{3/2}).
+\]
+Larger $|x|$ cannot lower this minimum, by the growing $\cosh(\tau+\chi/2)$ outside the bump and the small change of $\chi$ before the remote cutoff. Here $S\to0$ follows already from
+$0\le 2S\le\|u\|_2^2$. Equation~\eqref{eq:dipole-form} gives $2S\sim\eta^{5/2}\int\phi^2$: the convolution term on the bump is $O(\|u_{\rm bump}\|_1^2)=O(\eta^3)$ and the cutoff contributes $O(\eta^3)$ to the squared norm. Passing to the indicated profile gives $\min(x^2+C\phi)\to1$ and $\int\phi^2\to16/(15C^2)$. Mollify the limiting profile and multiply by $1-\epsilon$. This gives $\phi''\ge-2(1-\epsilon)/C$. For fixed $\epsilon>0$, the expansion holds in $C^2$ on bounded $x$ sets, so the minimum is unique there. Outside, the derivative sign follows from $g=1$ before the cutoff, then $g-1,g_\tau=O(1/N)$.
+
+\subsection{Lower edge of the radius interval}\label{sec:rigidity27}
+\label{sec:small-sharp}
+Keep exact ERN optics and equal distant clocks, but drop both bounds on the lapse.
+Assume $K/I\le1/3+\theta$ with $\theta\ge0$ fixed. Put $c_0=13/252$ as in Section~\ref{sec:cost-dipole}, $b_*=\sqrt{2c_0/3}$ and $m=\sqrt I\,r_{\min}/M$.
+
+\subsubsection*{Sharp lower edges}
+As $S\downarrow0$,
+\begin{equation}
+ \begin{aligned}
+ m&\ge 4-4(2\theta)^{1/4}S^{1/4}-o(S^{1/4})&&(\theta>0),\\
+ m&\ge 4-4(4b_*/3)^{1/4}S^{3/8}-o(S^{3/8})&&(\theta=0).
+ \end{aligned}                                                  \label{eq:lower-edge}
+\end{equation}
+A fixed cap strictly below $1/3$ precludes the limit by \eqref{eq:cost}. The two leading constants are attained in the sense of sequences with $I=1$.
+
+\subsubsection*{Centering the normalized profile}
+Write $h_0=1/q$, $Y(\tau)=y(\tau)-y(0)$ and $f_c(Y)=f(Y+y(0))$. We have
+\[
+ |Y(\tau)-\tau|\le\sqrt{2P|\tau|},\qquad
+ \|f_c-h_0\|_2^2=\intx|h_0(\tau)-\sqrt g\,h_0(Y(\tau))|^2\dd\tau=O(S).
+\]
+Indeed $\|\sqrt g-1\|_2\le\|u\|_2$ and $|h_0(Y)-h_0(\tau)|\le C_1\sqrt{S|\tau|}\e^{-|\tau|/4}$ by exponential decay. Bounded derivative norm therefore gives uniform convergence on the line, using $\|a\|_\infty^2\le\|a\|_2\|a'\|_2$ (integrate $(a^2)'$ from both ends). On the set $F=(f-1/2)_+>0$, both $Y$ and $\tau$ must tend uniformly to zero, and $g=(h_0(\tau)/f)^2\to1$ there.
+
+\subsubsection*{Allocating the measured error}
+Put $\Lambda=\langle p^2,u\rangle$. The component $(\Lambda/c_0)b_0$ has squared $\mathcal A$-norm $\Lambda^2/c_0$, and squared $L^2$ norm $o(S)$ on any shrinking interval $J$ containing the positive set in $\tau$. Indeed $\Lambda=O(\sqrt S)$ and $b_0$ is bounded.
+Apply the localized duality argument of \eqref{eq:local-mass} to the orthogonal remainder in the $\mathcal A$ inner product. Since $F\sqrt g\le(1-\sqrt g)_+/2$, we get
+\[
+ \|F\|_2^2\le(1/16+o(1))\int_J u^2\,\dd\tau
+ \le \tfrac1{16}(2S-\Lambda^2/c_0)+o(S).
+\]
+Here the norm of $F$ is in $\dd y$. On its positive set the cross term in the last square of \eqref{eq:cost-rem} integrates to $-\int(f^2-1/4)_+p\,\dd\tau=o(\sqrt S)$ by Cauchy--Schwarz and $|J|\to0$. Thus
+$\|F_y\|_2^2\le\theta+\Lambda+o(\sqrt S)$.
+Since $m\ge2/\max f$, $4-m\le8\|F\|_\infty$. Combining the estimates proves the first line. When $\theta=0$, \eqref{eq:cost-rem} gives $\Lambda\ge0$. Maximize $(2S-\Lambda^2/c_0)_+\Lambda$ at $\Lambda=b_*\sqrt S$ to obtain the second.
+
+\subsubsection*{Classical sharp constant}
+The exponential optimizer for the pointwise $H^1$ inequality corresponds to the peakon identity in El Dika and Molinet~\cite[Lemma 3.1, Eq.~(18)]{EM}, after rescaling. Section~\ref{sec:edge-profiles} uses that profile with a different width at the critical energy cap.
+
+\subsection{Profiles that reach the lower edges}\label{sec:rigidity28}
+\label{sec:edge-profiles}
+In both constructions take a nonnegative even smooth compactly supported $\phi$,
+decreasing where positive for positive argument and normalized by $\phi(0)=1$.
+Write $J_0=\int\phi^2$, $J_1=\int(\phi')^2$. Use smooth approximations to
+$\exp(-|x|)$ converging in $H^1$, so that $J_0,J_1\to1$. First keep one
+approximation fixed. For each perturbation $u_0$ below set
+\[
+ u=u_0-\left(\intx u_0\right)t j(t\tau),\qquad
+ \chi(\tau)=\int_{-\infty}^\tau u(a)\,\dd a,
+\]
+with $j$ from Section~\ref{sec:cost-dipole}. All profiles are even in $g=1+u$ and odd in $y=\tau+\chi$. They give $g>0$ for small $t$, $\chi(\pm\infty)=0$, $I=1$ and $w\to1$ uniformly. They satisfy the tail assumptions for each $t>0$.
+
+\subsubsection*{A cap above the limiting cost}
+For $\theta>0$ take $u_0=-t\phi(\tau/(a t^2))$ with $a>J_1/(16\theta)$. Then
+\[
+ 2S=aJ_0t^4+o(t^4),\qquad K=1/3+J_1/(16a)+o(1),
+ \qquad m=4\sqrt{1-t}.
+\]
+For the first equality use \eqref{eq:dipole-form}: the smoothing part of $\mathcal A$ has bounded kernel and contributes $O(\|u\|_1^2)=O(t^6)$. The minimum occurs at $\tau=0$ by monotonicity of the three factors $q(y)q(\tau)\sqrt g$ before the remote correction, where the radius is already large. To compute the cost use
+\[
+ \intx(f_y+Tf/2)^2\,\dd y
+   =\tfrac14\intx p(\tau)\big[T(1-1/g)-g_\tau/g^2\big]^2\,\dd\tau.
+\]
+The narrow profile contributes $\int(u_0')^2/16$ to leading order since $p(0)=1/4$ and $g\to1$ uniformly. All other terms in \eqref{eq:cost-rem} beyond $1/3$ are $o(1)$. Let $a$ decrease to its threshold and $J_i\to1$. This gives the first constant of \eqref{eq:lower-edge}.
+
+\subsubsection*{A cap exactly at the limiting cost}
+Now let $u_0=t b_* b_0/c_0-a t^{3/4}\phi(\tau/(l\sqrt t))$. Choose
+$a^2 l J_0=4/3$ and $a^2 J_1/(16l)<b_*$. The smooth part contributes $2t^2/3$ to the quadratic form. The narrow part contributes $4t^2/3+o(t^2)$, with cross term $O(t^{9/4})$ by its $L^1$ norm. The remote compensation has $H^1$ norm $O(t^{3/2})$. Thus $S=t^2+o(t^2)$. The same square gives
+\[
+ K=1/3+t[-b_*+a^2J_1/(16l)]+o(t),\qquad
+ m=4-2a t^{3/4}+o(t^{3/4}).
+\]
+For the radius use the value at zero and $q(y)q(\tau)\ge4$, $g\ge1-a t^{3/4}-O(t)$ everywhere. Let the strict inequality approach equality and $J_i\to1$. Then $a^4\to64b_*/3$, giving the second constant.
+
+\subsection{From tolerances to a radius interval}\label{sec:rigidity29}
+\label{sec:interval}
+Return to the original units and impose the two lapse bounds. If $\mathcal R_0,\mathcal R_1\to1$ and $K$ stays bounded, the set of possible limiting throat radii over such sequences is
+\begin{equation}
+ \displaystyle
+ \left\{\lim_{j\to\infty}\frac{r_{\min,j}}{M}\right\}=
+ [4,\,2+L+1/L],\qquad L=\min(w_+,1/w_-).                       \label{eq:closed-range}
+\end{equation}
+Indeed $I\to1$ and $S\to0$. The bounds follow from \eqref{eq:upper-edge} and \eqref{eq:lower-edge}. For $0<d<2\log L$, take \eqref{eq:shifted} with this fixed $d$ and $N\to\infty$. The proof at threshold works unchanged also for $0<d<1$ fixed. The lapse lies between $\e^{-d/2}(1-O_d(1/N))$ and $\e^{d/2}(1+O_d(1/N))$, so all interior values are realized. Take a diagonal sequence for the upper endpoint. The equal-clock exact metric gives the lower endpoint. These sequences have $K\to1/3$ and work for any fixed cap strictly above $1/3$. Both exterior masses may also be fixed by Section~\ref{sec:caps} when $w_-<1<w_+$.
+Figure~\ref{fig:rigidity5} shows how the radius interval depends on the data errors and the clock limits.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/lapse.pdf}
+\caption{Panel A shows outward bounds with $1/2\le w\le2$, $K\le1$ and $|\mathcal R_i-1|\le\delta$ for $i=0,1$. The shaded range is the set of limiting values. Panel B varies the clock restriction. Finite-error bounds are guaranteed enclosures and need not be attained. Lines connect the tested tolerances and clock limits.}\label{fig:rigidity5}
+\end{figure}
+
+\subsubsection*{Example with a numerical certificate}
+For $\delta=0.001$, take $S\le[\log(1+\delta)-3\log(1-\delta)]/8$, $I\in[(1+\delta)^{-1/2},(1-\delta)^{-1/2}]$ and $L_I\le2$. With the assumptions of panel A,
+\[
+ K>0.325267119,\qquad 3.020426237<r_{\min}/M<5.020386259 .
+\]
+The code \texttt{lapse\_bounds.py} checks \eqref{eq:cost}, \eqref{eq:throat-log} and \eqref{eq:clock} by 50-digit interval arithmetic at the displayed endpoints. The last test takes $Y=3.4509859356$, uses the lower endpoint of $I$ in $m$, and sums the decreasing integrand at the right ends of 2,000 cells on $[0,2]$. That lower sum already exceeds the maximum $P$. An independent quadrature gives the slightly tighter estimate $5.02009117$. The interval calculation assumes the analytical inequalities.
+
+\subsubsection*{Related work}
+ Pradhan et al.~\cite{Pradhan} combine radial averaged null energy with scalar transmission for a specified geometry. The quadratic response in \eqref{eq:dipole-form} is related to the perturbation determinant in Killip, Vișan and Zhang~\cite[Proposition 2.1]{KVZ}. The estimates here use two transmitted powers and exact optics to bound a geometric observable over a class of metrics.
+
+\subsection{The next term in the energy bound}\label{sec:rigidity30}
+\label{sec:second-cost}
+The quadratic form and the nonnegative remainders in \eqref{eq:cost-rem} give one further term under the hypotheses of Section~\ref{sec:cost-sharp}. Recall $p=q^{-2}$, $T=\tanh(\tau/2)$, $b_0=p^2+4p/3$, $c_0=13/252$.
+\begin{equation}
+ \displaystyle
+ \frac{K}{I}\ge\frac13-\sqrt{\frac{13 S}{126}}+
+       \frac{1055}{1287} S+o(S),\qquad S\downarrow0 .          \label{eq:second-cost}
+\end{equation}
+This is a lower asymptotic bound with optimal coefficients. Use \eqref{eq:cost} for a finite numerical guarantee.
+
+\subsubsection*{The direction selected by near equality}
+Set $t=\sqrt{2S/c_0}$. To prove the lower limit it suffices to consider sequences with $K/I\le1/3-c_0t+O(t^2)$. Then $\langle p^2,u\rangle\ge c_0t-O(t^2)$, while $\langle u,\mathcal A u\rangle=c_0 t^2+O(t^3)$. Expanding the squared $\mathcal A$-norm of $u/t-b_0$ shows $u/t\to b_0$ in $L^2$, since $\mathcal A\ge1/9$. The exact equation for $\rho$ in Section~\ref{sec:cost-dipole} gives
+\[
+ \rho/t\to r_0=4K_\nu b_0=\tfrac23 p(3-T),\qquad
+ (\rho-4K_\nu u)/t^2\to K_\nu(2b_0^2-r_0^2)
+ \quad\text{in }L^2.
+\]
+For the second convergence use $L^1$ convergence of the squares and $K_\nu:L^1\to L^2$. Since $K_\nu^*r_0=2p/3$,
+\[
+ S=\tfrac12\langle u,\mathcal A u\rangle+s_3 t^3+o(t^3),\qquad
+ s_3=-\tfrac13\intx p(2b_0^2-r_0^2)\,\dd\tau=-23/2835 .
+\]
+Thus $\langle p^2,u\rangle\le c_0t-s_3 t^2+o(t^2)$ by dual Cauchy--Schwarz.
+
+\subsubsection*{Passing the positive terms to the limit}
+Both positive remainders in \eqref{eq:cost-rem} are $O(t^2)$. Write $z=u/g$.
+Since $u-z=u^2/g$, the first remainder implies $z/t\to b_0$ in $L^1_{\rm loc}$. The second is $\tfrac14\int p(Tz-z')^2\dd\tau$. Weak lower semicontinuity on compact intervals and Fatou's lemma for the first remainder along a subsequence give a joint lower limit after division by $t^2$ of
+\[
+ k_2=\intx [p^2 b_0^2+\tfrac14 p(Tb_0-b_0')^2]\,\dd\tau=811/27720 .
+\]
+The integrals use $\dd T=2p\,\dd\tau$. Now $2(k_2+s_3)/c_0=1055/1287$.
+
+\subsubsection*{Sharpness}
+In the construction of Section~\ref{sec:cost-dipole} use $u=t b_0-\tfrac32t^3j(t^2\tau)$, with $t$ now the input parameter. The compensation has squared norm $O(t^4)$ and exponentially small pairing with $p^2$. Thus $S=c_0t^2/2+s_3t^3+o(t^3)$ and $K=1/3-c_0t+k_2t^2+o(t^2)$ by dominated convergence in the two remainders. Eliminating $t$ gives equality to this order. In \texttt{cost\_constant.py}, $(K-1/3+\sqrt{2c_0S})/S$ falls from $0.9444$ to $0.8249$ as $t$ decreases from $0.05$ to $0.002$, compared with $0.8197$ in the limit.
+
+\FloatBarrier
+\section{Discussion}
+\subsection{Relation to earlier work}
+Barcel\'o and Visser gave the geometry~\cite{BV}. Vidal identified the scalar equivalence~\cite{Vidal}. Maxwell follows from the common $B$. Kov\'a\v{c}ik~\cite{Kov} derived the two-tail threshold formula for extremal regular black holes.
+
+Semiclassical work relates two invariants to level lengths and slopes~\cite{GW,DHV,DH}. Datchev and Hezari treat resonances with superexponential tails. We use the $L^1$ representation~\cite{HM} for inverse-square tails. Black hole studies use potential widths and trace moments~\cite{Volkel,LS}.
+
+The companion studies of \href{https://github.com/Lagrangian-Labs/wormholes-and-white-holes/blob/cab0375b28ac6f58fbe6d3d330073db28c39582f/papers/Six-coefficients.pdf}{six-coefficient stability}, \href{https://github.com/Lagrangian-Labs/wormholes-and-white-holes/blob/cab0375b28ac6f58fbe6d3d330073db28c39582f/papers/Mass-and-transmission.pdf}{mass and transmission}, and \href{https://github.com/Lagrangian-Labs/wormholes-and-white-holes/blob/cab0375b28ac6f58fbe6d3d330073db28c39582f/papers/Transmission-and-flux.pdf}{transmission with prescribed flux} in the same
+working-paper collection use related scattering identities. We count
+the threshold classification and the constructions here once. The
+separate shared-exterior problem for the scalar monopole includes a
+fixed matching radius and integrated spectral data.
+
+\subsection{Observational and mathematical limitations}
+The uniform bounds are for the complex wave amplitudes in a common
+phase convention. They do not control their frequency derivatives, time
+delays, measurements made in the interior, or the coupled dynamics of the
+matter and the metric. In particular a fixed mass and an independently
+measured exterior down to a specified finite radius are different data.
+The zero-error family in \eqref{eq:BV} has a mass mismatch. The capped
+sequence removes it by allowing the matching radius to grow. At each
+fixed member of that sequence exact agreement of all the data is impossible.
+
+We treated the metric as a fixed background. We did not specify matter
+support or establish observational access to the limiting coefficients.
+
+\subsection{Conclusions}
+The five-coefficient classification and the four-coefficient
+counterexamples identify the minimum number of individual threshold
+data for this inverse problem. Equation~\eqref{eq:allchannels} shows
+that even uniform convergence of the wave data can leave the throat
+radius unbounded under the mass constraints in Section~\ref{sec:caps}.
+The additional clock and energy bounds quantify the information needed
+for a finite radius interval under exact ERN optics.
+
+\subsection*{Data and code}
+All numerical examples are synthetic. The accompanying
+\texttt{proofs/code/} directory contains the calculation scripts,
+including \texttt{optical\_identities.py} for the trace recursion,
+the shape constant and the coefficients in \eqref{eq:second-cost}.
+The agreement of two numerical integrations does not certify a root.
+
+\notestatus
+
+\appendix
+\section{Optical recovery with four Maxwell modes}
+\label{sec:four}
+The main theorem uses low frequencies. Here we give an independent optical reconstruction using moments over the whole frequency axis, without fixing the inverse-square tails in advance. This alternative requires more derivatives. Let $B>0$ be $C^9$ with $B^{(j)}\in L^1\cap L^\infty$ for $0\le j\le9$, tending to zero at both ends. For $V=g B$, $g=\ell(\ell+1)$, define
+\[
+ I_m(V)=\frac{2^{2m-1}}{\pi}\int_0^\infty k^{2m-2}[-\log\Gamma_V(k)]\,\dd k.
+\]
+If $I_5$ agrees with ERN at four distinct Maxwell multipoles and $I_4$ agrees at three of them, then $B=B_*$ up to translation. These seven moments may therefore replace the three Maxwell coefficients in the main theorem when two scalar threshold matches are available.
+
+\subsection*{Recovering two spatial integrals}
+The higher trace identities are related to the Korteweg--de Vries invariants used in black hole scattering~\cite{LS}. To fix all signs and regularity assumptions, set $q=2\kappa$ and expand the equation for $N$ in Section~\ref{sec:imag} as
+\begin{equation}
+ N=\sum_{j=1}^9 q^{-j}N_j+O(q^{-10}),\quad
+ N_1=V,\qquad N_{j+1}=\partial_x N_j-\sum_{a=1}^{j-1}N_aN_{j-a}. \label{eq:rec}
+\end{equation}
+Indeed $qN-N'=V-N^2$. Substituting the sum leaves a residual $O(q^{-9})$ in $L^1\cap L^\infty$. Applying $K_\kappa$ improves the power by one, and the contraction estimate controls the error. Reflection of $V$ about the origin preserves $a_V$ and changes the sign of the even-index coefficients upon integration, so their integrals vanish.
+
+Expand $1/(1+k^2/\kappa^2)$ in \eqref{eq:poisson} with an exact geometric remainder. After subtracting the first $m-1$ powers and removing the alternating sign, monotone convergence gives $I_m=(-1)^{m-1}\int N_{2m-1}$ inductively for $m\le5$. Integration by parts in \eqref{eq:rec} gives
+\begin{align}
+ I_4(V)&=\intx\left[(V'')^2+10V(V')^2+5V^4\right]\dd x,\\
+ I_5(V)&=\intx\left[(V''')^2+14 V(V'')^2+70V^2(V')^2+14V^5\right]\dd x .
+\end{align}
+For example, the $N_9$ terms cubic in $V$ are $70V^2V^{(4)}+392VV'V'''+266V(V'')^2+442(V')^2V''$. Their integral reduces to $(140-392+266)\int V(V'')^2$.
+
+Since $I_4(gB)/g^2$ is quadratic in $g$ and $I_5(gB)/g^2$ is cubic, the seven moments fix
+\begin{equation}
+ A_4=\intx[(B'')^2+38B(B')^2+92B^4]\,\dd x,\qquad A_5=\intx B^5\,\dd x.
+ \label{eq:AA}
+\end{equation}
+For $B_*$, substituting $\dd x=M\,\dd s/p^2$ gives $A_4=8/(935 M^7)$ and $A_5=1/(218790 M^9)$.
+
+\section{A sharp inequality for the optical shape}
+Let $m=(4\sqrt{\max B})^{-1}$, which is finite and positive. On $0\le t\le \max B$ define
+\begin{align*}
+ P(t)&=4t^3-16mt^{7/2},&
+ G(t)&=\tfrac12 P'(t)=6t^2-28mt^{5/2},\\
+ J(t)&=14t+140mt^{3/2}.&&
+\end{align*}
+These functions satisfy $P,J\ge0$ and
+\[
+ 2G'+J=38t,\qquad G^2+JP=92t^4-1456m^2 t^5.
+\]
+Consequently integration by parts gives the exact decomposition
+\begin{align}
+ A_4-1456m^2 A_5
+ &=\intx\!\left[(B''-G(B))^2+J(B)\big((B')^2+P(B)\big)\right]\dd x \nonumber\\
+ &\ge 2\intx J(B)\sqrt{P(B)}\,|B'|\,\dd x \nonumber\\
+ &\ge4\int_0^{\max B} J(t)\sqrt{P(t)}\,\dd t
+  =\frac{16}{8415\,m^7}.                                       \label{eq:ineq}
+\end{align}
+The second inequality splits the line at any maximum. Each side covers every value between zero and the maximum at least once. The last integral follows by $z=4m\sqrt t$ and the beta integral. This argument allows arbitrary additional local extrema.
+
+\subsection*{Equality and scale}
+For the ERN potential, $m=M$, $(B_*')^2=P(B_*)$ and $B_*''=G(B_*)$, with one maximum. Thus \eqref{eq:ineq} is sharp. If the two numbers in \eqref{eq:AA} equal their ERN values, set $\eta=m/M$. Rearranging \eqref{eq:ineq} gives
+\[
+ \frac8{935}-\frac{1456}{218790}\eta^2-\frac{16}{8415}\eta^{-7}\ge0,
+ \quad\text{equivalently}\quad 9-7\eta^2-2\eta^{-7}\ge0 .
+\]
+The final expression is strictly concave on $\eta>0$ and its maximum is zero at $\eta=1$. Thus $m=M$ and equality holds throughout \eqref{eq:ineq}. In particular $B''=G(B)$ everywhere by continuity. At a maximum $B=1/(16M^2)$ and $B'=0$. The same initial data and locally Lipschitz right side give the same solution as ERN, up to a translation.
+
+\subsubsection*{Optical shape}
+Minimizing the right side of $A_4\ge 1456m^2 A_5+16/(8415m^7)$ over $m>0$ eliminates the unknown maximum. The result is
+\[
+ A_4\ \ge\ \frac8{935}\,(218790 A_5)^{7/9}.
+\]
+Equality characterizes the entire ERN optical family, including its arbitrary mass scale. Recovering $B$ alone leaves the positive conformal factor undetermined.
+
+High powers of $k$ make the moments sensitive to small errors at large frequency. This alternative relies on ideal spectral integrals.
+
+\section{An exact change of variable at large \texorpdfstring{$\ell$}{angular order}}
+Here and in the next two appendices, assume only $B,B',B'',Q\in L^1\cap L^\infty$ in place of the differentiated tail bounds in Section~\ref{sec:geometry}. Suppose the full powers agree with ERN on unbounded angular sequences for each field. We derive the same classification. The symbols $y,W_U$ below are local to this alternative proof. For $\tau>0$ fixed evaluate the mode at $i n\tau$ and set
+\begin{align}
+ P(x)&=\sqrt{\tau^2+B(x)},&
+ L(\tau)&=\intx(P-\tau)\,\dd x,                                 \label{eq:L}\\
+ y(x)&=\tau x+\int_{-\infty}^x(P(t)-\tau)\,\dd t,&
+ \psi(x)&=\sqrt{\tau/P(x)}\,v(y(x)).                            \label{eq:liou}
+\end{align}
+Here $\tau$ has dimensions of inverse length. Since $0\le P-\tau\le B/(2\tau)$, the shift is finite and $y$ is a global increasing coordinate. Substitution in \eqref{eq:radial} yields
+\begin{equation}
+ v_{yy}=(n^2+W_U)v,\qquad
+ W_U(y(x))=\frac{U}{P^2}+\frac{P''}{2P^3}-\frac{3(P')^2}{4P^4}. \label{eq:WU}
+\end{equation}
+Primes still denote $x$ derivatives. For fixed $\tau$, $P$ is bounded above and away from zero. The assumptions on $B$ and $Q$ put $W_U$ in $L^1(\dd y)\cap L^\infty(\dd y)$.
+
+The coordinate shift vanishes on the left and tends to $L$ on the right. If $v$ is right normalized as $\e^{-ny}$, restoring the original normalization multiplies the solution by $\e^{nL}$. The coefficient on the left therefore satisfies the exact identity
+\begin{equation}
+ a_{n^2B+U}(i n\tau)=\e^{nL(\tau)}a_{W_U}(i n).               \label{eq:exactshift}
+\end{equation}
+No positivity assumption on $W_U$ is needed for the expansion at large $n$. By \eqref{eq:expansion},
+\begin{align}
+ \log a_{n^2B+U}(i n\tau)&=nL(\tau)+\frac{J_U(\tau)}{2n}
+                         +O_\tau(n^{-3}),                     \label{eq:large}\\
+ J_U(\tau)&=\intx\left[
+ \frac{U}{\sqrt{\tau^2+B}}+
+ \frac{(B')^2}{16(\tau^2+B)^{5/2}}\right]\dd x .              \label{eq:J}
+\end{align}
+Indeed, $J_U=\int W_U\,\dd y$. Integration by parts of $P''/(2P^2)$ in $x$ gives $(P')^2/P^3$ under the integral. The endpoint term vanishes since $B'$ tends to zero. Subtracting $3(P')^2/(4P^3)$ leaves the second term in \eqref{eq:J}.
+
+\subsubsection*{Information content}
+For either field, \eqref{eq:poisson} and \eqref{eq:large} recover $L$ by dividing by $n$ and taking a limit. Subtracting $nL$ and multiplying by $2n$ then gives $J_U$. Both limits hold along any unbounded angular sequence. In particular,
+\[
+ S(\tau)=J_Q(\tau)-J_0(\tau)=\intx \frac{Q(x)}{\sqrt{\tau^2+B(x)}}\,\dd x .
+\]
+This comparison uses limits taken separately for each field.
+
+All limits in $n$ are taken at fixed $\tau$. A bound uniform down to $\tau=0$ is unnecessary.
+
+\section{Determining the optical potential}
+For ERN, \eqref{eq:ref} implies $Q_*=2MB_*^{3/2}$. With $x=0$ at $s=1/2$, the reference $B_*$ is even and strictly decreasing on $x>0$. Both flat ends of a wormhole still give $B\sim 1/x^2$ under the weaker assumptions stated in the preceding appendix.
+
+\subsection*{Lengths of superlevel sets}
+For $\tau^2>\|B\|_\infty$, expanding \eqref{eq:L} in $1/\tau$ recovers all the moments $L_j=\int B^j\,\dd x$, $j\ge1$. The integrated series is justified by $B\in L^1\cap L^\infty$, since it starts at first order in $B$. The moments are the polynomial tests of the finite measure obtained by pushing $B(x)\,\dd x$ forward under $x\mapsto B(x)$. On a compact interval containing both ranges, polynomials are dense in the continuous functions. Hence equality of $L$ with the reference fixes this measure. Integrating $1/y$ over $y>t>0$ against it gives
+\[
+  \mu(t)=|\{x:B(x)>t\}|=\mu_*(t).
+\]
+In particular the common maximum is $t_*=1/(16 M^2)$. The Maxwell coefficient $J_0$ gives one more invariant, $16\lim_{\tau\to\infty}\tau^5J_0(\tau)=\int (B')^2\,\dd x$.
+
+\subsection*{Why the center cannot drift}
+We adapt a coarea argument from semiclassical inverse theory~\cite{GW,DHV}, especially Datchev and Hezari~\cite[Eqs.~(2.5)--(2.11)]{DH}, whose argument includes dimension one. Almost every $t\in(0,t_*)$ is a regular value. Its level set is compact and finite, with $m(t)\ge2$ points. On regular levels,
+\[
+ -\mu'(t)=\sum_{B=t}\frac{1}{|B'|},\qquad
+ \intx(B')^2\,\dd x
+ =\int_0^{t_*}\sum_{B=t}|B'|\,\dd t
+ \ \ge\ \int_0^{t_*}\frac{4}{-\mu'(t)}\,\dd t .
+\]
+Cauchy--Schwarz bounds the product of the two slope sums below by $m(t)^2\ge4$. The reference attains equality because the two slopes have equal magnitude. Both sides are fixed by the data. Thus almost every level has exactly two points and equal slope magnitudes.
+
+At such levels $\{B>t\}$ is an interval. For every other $0<t<t_*$ take a decreasing sequence of good levels tending to $t$. Their nested union is again an interval. Write its endpoints as $a(t),b(t)$. They are monotone in opposite directions and $b-a=\mu_*$. Each endpoint increment is bounded in magnitude by the corresponding decrease in $\mu_*$, so both endpoints are locally absolutely continuous. The equal slopes give $(a+b)'=0$ almost everywhere. The center is constant, proving $B=B_*$ up to translation.
+
+\subsubsection*{Simple horizons}
+Either field alone distinguishes a different case. A wormhole has $B\sim1/x^2$ at both ends, so $\sqrt{t}\,\mu(t)\to2$ as $t\downarrow0$. With a single flat end and a simple horizon, the horizon tail decays exponentially in $x$. Its superlevel length grows only logarithmically, giving limit $1$. The leading coefficient $L$ already separates these cases.
+
+\section{Recovering the scalar potential}
+Align the translation so that $B=B_*$. The scalar and Maxwell limits give $S=S_*$ by \eqref{eq:J}. For $\tau^2>\|B\|_\infty$,
+\begin{equation}
+ S(\tau)=\sum_{j=0}^\infty\binom{-1/2}{j}
+ \frac{S_j}{\tau^{2j+1}},\qquad S_j=\intx B^j Q\,\dd x.        \label{eq:Sq}
+\end{equation}
+Every coefficient is determined because $Q$ is integrable and $B$ bounded. Thus
+\[
+  \intx (Q-Q_*) F(B)\,\dd x=0
+\]
+for every continuous $F$ on $[0,t_*]$, first for polynomials, then by uniform approximation. Choosing $F(y)=2My^{3/2}$ uses the special ERN relation \eqref{eq:ref} and gives $\int Q Q_*=\int Q_*^2$.
+
+For a single scalar multipole in the specified set, the second formula in \eqref{eq:trace} gives
+\begin{equation}
+ I_2(n)=\intx (n^2 B+Q)^2\,\dd x=n^4 L_2+2n^2S_1+\intx Q^2\,\dd x .  \label{eq:I2}
+\end{equation}
+The other terms match ERN, so $\int Q^2=\int Q_*^2$ and $\int(Q-Q_*)^2=0$. Continuity gives $Q=Q_*$ everywhere, completing the classification by \eqref{eq:w}. The square norm detects changes on opposite branches of a $B$ level that cancel in \eqref{eq:Sq}.
+
+\subsection*{A residual for inexact agreement}
+For a general candidate in the stated class, define
+\[
+ Z=\int_0^\infty\left[\tau^3 S(\tau)-\tau^2 S_0+\frac{S_1}{2}\right]\dd\tau .
+\]
+At any $y\ge0$ the integral of
+$\tau^3/\sqrt{\tau^2+y}-\tau^2+y/2$ over $\tau>0$ is $2y^{3/2}/3$. This follows by evaluating its primitive
+$(\tau^2+y)^{3/2}/3-y\sqrt{\tau^2+y}-\tau^3/3+y\tau/2$.
+The integrand is nonnegative by convexity of $(1+v)^{-1/2}$ in $v\ge0$. Applying this calculation to $|Q|$ justifies exchanging integrals by absolute convergence. Thus $Z=\frac23\int Q B^{3/2}$ and
+\begin{equation}
+ \displaystyle
+ \intx (Q-2M B^{3/2})^2\,\dd x
+ = I_2(n)-n^4 L_2-2n^2 S_1-6M Z+4M^2 L_3 .                 \label{eq:res}
+\end{equation}
+
+For ERN, substituting $\dd x=M\,\dd s/p^2$ and integrating powers of $s(1-s)$ gives
+\[
+ L_2=\frac{1}{30 M^3},\qquad S_1=\frac{1}{70 M^3},\qquad
+ I_2(n)=\frac{1}{M^3}\left(\frac{n^4}{30}+\frac{n^2}{35}+\frac{2}{315}\right).
+\]
+With $L_3=1/(630 M^5)$ and $Z=4ML_3/3$, the residual in \eqref{eq:res} vanishes. At fixed $M$, the ideal powers test one relation between the potentials. Optical shape requires a separate check. Cancellation can amplify measurement errors.
+
+\begin{thebibliography}{22}
+\bibitem{BV}
+C. Barceló and M. Visser. Traversable wormholes from massless conformally coupled scalar fields. Physics Letters B 466 (1999), 127--134. Sec.~3. \href{https://arxiv.org/abs/gr-qc/9908029v1}{arXiv:gr-qc/9908029v1}.
+
+\bibitem{Vidal}
+P. Vidal. Traversable wormholes supported by conformally coupled scalar fields in $D\ge4$: Geometry, geodesics, and quasinormal modes. Preprint (2026). Eq.~(1.4) and Sec.~4. \href{https://arxiv.org/abs/2609.38217v1}{arXiv:2609.38217v1}.
+
+\bibitem{DGN}
+T. Daudé, D. Gobin and F. Nicoleau. Local inverse scattering at fixed energy in spherically symmetric asymptotically hyperbolic manifolds. \href{https://arxiv.org/abs/1310.0733}{arXiv:1310.0733}.
+
+\bibitem{KZ}
+R. A. Konoplya and A. Zhidenko. Passage of radiation through wormholes of arbitrary shape. Physical Review D 81 (2010), 124036. Eqs.~(7)--(9). \href{https://arxiv.org/abs/1004.1284v5}{arXiv:1004.1284v5}.
+
+\bibitem{HM}
+R. Hryniv and Y. Mykytyuk. On the first trace formula for Schrödinger operators. Journal of Spectral Theory 11 (2021), 489--507. Eqs.~(4.3), (4.7) and the proof that $\gamma=0$. \href{https://arxiv.org/abs/2006.12206v1}{arXiv:2006.12206v1}.
+
+\bibitem{Darboux}
+K. Glampedakis, A. D. Johnson and D. Kennefick. The Darboux transformation in black hole perturbation theory. Physical Review D 96 (2017), 024036. \href{https://arxiv.org/abs/1702.06459v3}{arXiv:1702.06459v3}.
+
+\bibitem{Kov}
+S. Kováčik. Greybody factors for extremal regular black holes. Preprint (2 December 2026). \href{https://arxiv.org/abs/2612.04577v1}{arXiv:2612.04577v1}.
+
+\bibitem{CSST}
+O. Costin, W. Schlag, W. Staubach and S. Tanveer. Semiclassical analysis of low and zero energy scattering for one-dimensional Schrödinger operators with inverse square potentials. Journal of Functional Analysis 255 (2008), 2321--2362. \href{https://arxiv.org/abs/0804.2282v2}{arXiv:0804.2282v2}.
+
+\bibitem{mondal}
+R. Mondal and A. Sadhukhan. Echoes of the Maldacena--Milekhin--Popov traversable wormhole. Revised manuscript (2026). \href{https://arxiv.org/abs/2511.22671v3}{arXiv:2511.22671v3}.
+
+\bibitem{ALM}
+B. Azad, F. Loran and A. Mostafazadeh. Transmission of low-energy scalar waves through a traversable wormhole. European Physical Journal C 80 (2020), 1097. \href{https://arxiv.org/abs/2010.15023v3}{arXiv:2010.15023v3}.
+
+\bibitem{KV}
+R. Killip and M. Vișan. KdV is well-posed in $H^{-1}$. Annals of Mathematics 190 (2019), 249--305. \href{https://arxiv.org/abs/1802.04851v2}{arXiv:1802.04851v2}.
+
+\bibitem{BKST}
+A. Boutet de Monvel, A. Kostenko, D. Shepelsky and G. Teschl. Long-time asymptotics for the Camassa--Holm equation. SIAM Journal on Mathematical Analysis 41 (2009), 1559--1588. \href{https://arxiv.org/abs/0902.0391v2}{arXiv:0902.0391v2}.
+
+\bibitem{CGI}
+A. Constantin, V. S. Gerdjikov and R. I. Ivanov. Generalized Fourier transform for the Camassa--Holm hierarchy. Inverse Problems 23 (2007), 1565--1597. \href{https://arxiv.org/abs/0707.2048v1}{arXiv:0707.2048v1}.
+
+\bibitem{DELL}
+J. Dolbeault, M. J. Esteban, A. Laptev and M. Loss. One-dimensional Gagliardo--Nirenberg--Sobolev inequalities: Remarks on duality and flows. Preprint (2013). \href{https://arxiv.org/abs/1309.0987}{arXiv:1309.0987}.
+
+\bibitem{CCZ}
+T. T. Cai, R. Chen and Y. Zhu. Estimation and inference for minimizer and minimum of convex functions: Optimality, adaptivity and uncertainty principles. Annals of Statistics 52 (2024), 392--411. \href{https://doi.org/10.1214/24-AOS2355}{doi:10.1214/24-AOS2355}.
+
+\bibitem{EM}
+K. El Dika and L. Molinet. Stability of multipeakons. Annales de l'Institut Henri Poincaré, Analyse non linéaire 26 (2009), 1517--1532. \href{https://www.numdam.org/article/AIHPC_2009__26_4_1517_0.pdf}{Numdam}.
+
+\bibitem{Pradhan}
+A. Pradhan et al. Finite mass two throat wormholes: Global light rings, branch resolved strong lensing, and scalar transmission. European Physical Journal C 86 (2026), 1276. \href{https://doi.org/10.1140/epjc/s10052-026-16549-4}{doi:10.1140/epjc/s10052-026-16549-4}.
+
+\bibitem{KVZ}
+R. Killip, M. Vișan and X. Zhang. Low regularity conservation laws for integrable PDE. Preprint (2017). \href{https://arxiv.org/abs/1708.05362}{arXiv:1708.05362}.
+
+\bibitem{GW}
+V. Guillemin and Z. Wang. Semiclassical spectral invariants for Schrödinger operators. Journal of Differential Geometry 91 (2012), 103--128. \href{https://doi.org/10.4310/jdg/1343133702}{doi:10.4310/jdg/1343133702}.
+
+\bibitem{DHV}
+K. Datchev, H. Hezari and I. Ventura. Spectral uniqueness of radial semiclassical Schrödinger operators. Mathematical Research Letters 18 (2011), 521--529. Sec.~3. \href{https://arxiv.org/abs/1010.4835}{arXiv:1010.4835}.
+
+\bibitem{DH}
+K. Datchev and H. Hezari. Resonant uniqueness of radial semiclassical Schrödinger operators. Applied Mathematics Research eXpress 2012 (2012), 105--113. \href{https://arxiv.org/abs/1107.0960v2}{arXiv:1107.0960v2}.
+
+\bibitem{Volkel}
+S. H. Völkel, R. Konoplya and K. D. Kokkotas. Inverse problem for Hawking radiation. Physical Review D 99 (2019), 104025. \href{https://arxiv.org/abs/1902.07611v1}{arXiv:1902.07611v1}.
+
+\bibitem{LS}
+M. Lenzi and C. F. Sopuerta. Black hole greybody factors from Korteweg--de Vries integrals: Theory. Physical Review D 107 (2023), 044010. \href{https://arxiv.org/abs/2212.03732v1}{arXiv:2212.03732v1}.
+
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,14 @@
+exterior 1 9.017492771148682
+{'nu': 1, 'level': 0, 'nodes': 6952, 'first_target': np.float64(0.5), 'second_target': np.float64(0.03333333333333333), 'first_W': np.float64(0.5000000003096977), 'second_W': np.float64(0.03333333334643298), 'first_B': np.float64(0.4999999999999798), 'second_B': np.float64(0.03333333333332865), 'max_error_W': np.float64(3.096977119199096e-10), 'max_error_B': np.float64(2.020605904817785e-14), 'max_flux_W': np.float64(4.318767565791859e-14), 'correction_first': 2.0912893912748537e-06} 10.406434297561646
+{'nu': 1, 'level': 1, 'nodes': 9663, 'first_target': np.float64(0.5), 'second_target': np.float64(0.03333333333333333), 'first_W': np.float64(0.49999999999989797), 'second_W': np.float64(0.0333333333330003), 'first_B': np.float64(0.49999999999998), 'second_B': np.float64(0.033333333333328705), 'max_error_W': np.float64(3.3303221291802743e-13), 'max_error_B': np.float64(1.9984014443252818e-14), 'max_flux_W': np.float64(9.769962616701378e-14), 'correction_first': 2.0912893912748537e-06} 15.550731658935547
+pointwise comparison 1 4.840875992270565e-12 1.3340543531122383e-13 9.12824103927289e-15
+exterior 2 31.4773371219635
+{'nu': 2, 'level': 0, 'nodes': 18020, 'first_target': np.float64(0.3333333333333333), 'second_target': np.float64(0.006349206349206349), 'first_W': np.float64(0.3333333333161755), 'second_W': np.float64(0.006349206347712891), 'first_B': np.float64(0.33333333333337256), 'second_B': np.float64(0.00634920634920091), 'max_error_W': np.float64(1.715783071176702e-11), 'max_error_B': np.float64(3.9246383920499284e-14), 'max_flux_W': np.float64(1.4344081478157023e-13), 'correction_first': 2.0912893912748537e-06} 42.062195777893066
+{'nu': 2, 'level': 1, 'nodes': 25197, 'first_target': np.float64(0.3333333333333333), 'second_target': np.float64(0.006349206349206349), 'first_W': np.float64(0.3333333333332787), 'second_W': np.float64(0.0063492063491633515), 'first_B': np.float64(0.3333333333333815), 'second_B': np.float64(0.0063492063492016325), 'max_error_W': np.float64(5.46229728115577e-14), 'max_error_B': np.float64(4.8183679268731794e-14), 'max_flux_W': np.float64(3.1441516057384433e-13), 'correction_first': 2.0912893912748537e-06} 73.27026438713074
+pointwise comparison 2 1.0002853456705118e-11 3.8943078930825457e-13 1.1565021228867702e-14
+scalar_spectrum 7487
+scalar_moments 4
+scalar_quadrature 172
+scalar_cross_checks 32
+scalar_tail_checks 16
+elapsed 75.3574469089508
