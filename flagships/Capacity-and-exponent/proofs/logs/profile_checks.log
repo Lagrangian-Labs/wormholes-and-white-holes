@@ -1,0 +1,14 @@
+Exact: concavity transformation, smooth profiles, jump sign and tangent constants.
+A = 0.05 quadratic bound 0.068367986502542 sharp infimum 0.068371056838169
+  eta 0.2 slope magnitude 0.078234780901332 radial difference quotient 0.078234780894037
+  eta 0.01 slope magnitude 0.069024120576759 radial difference quotient 0.069024120570466
+  eta 0.0001 slope magnitude 0.068377797410877 radial difference quotient 0.068377797404646
+A = 1.0 quadratic bound 1.1083343897657 sharp infimum 1.1169083873426
+  eta 0.2 slope magnitude 1.2563593519425 radial difference quotient 1.2563593517654
+  eta 0.01 slope magnitude 1.1259024063819 radial difference quotient 1.1259024062292
+  eta 0.0001 slope magnitude 1.1170007593087 radial difference quotient 1.1170007591576
+A = 10.0 quadratic bound 5.0885622554466 sharp infimum 5.4099616302724
+  eta 0.2 slope magnitude 5.8809571944336 radial difference quotient 5.8809571927826
+  eta 0.01 slope magnitude 5.4388510531622 radial difference quotient 5.4388510516929
+  eta 0.0001 slope magnitude 5.410255918639 radial difference quotient 5.4102559171814
+All profile diagnostics passed.

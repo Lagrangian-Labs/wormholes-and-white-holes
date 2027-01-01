@@ -1,0 +1,21 @@
+Exact: Bochner and cutoff signs, both coefficient errors, harmonic saddle.
+Exact: adjoint weight, ground derivative, radial defect.
+Exact: angular P = 5*b**2/54 ; primal and dual D coefficients = -b**2/36 -b**2/36
+Exact: angular log(d_p) coefficient = b**2/36
+Angular check, b = 1.0 target 0.027777777777777776
+a=0.1   direct trial log(d_p)/a^2   0.0226488048  0.0249142459
+a=0.02   direct trial log(d_p)/a^2   0.0266388558  0.0267331808
+a=0.004   direct trial log(d_p)/a^2   0.0275445833  0.0275483999
+a=0.0008   direct trial log(d_p)/a^2   0.0277309140  0.0277310671
+a=0.00016   direct trial log(d_p)/a^2   0.0277683960  0.0277684021
+Angular check, b = -1.5 target 0.0625
+a=0.1   direct trial log(d_p)/a^2   0.0509113989  0.0561045306
+a=0.02   direct trial log(d_p)/a^2   0.0599355371  0.0601505176
+a=0.004   direct trial log(d_p)/a^2   0.0619752373  0.0619839260
+a=0.0008   direct trial log(d_p)/a^2   0.0623945535  0.0623949019
+a=0.00016   direct trial log(d_p)/a^2   0.0624788908  0.0624789047
+Smooth radial case, slope magnitude 0.1201132534795504
+Full line integral, bulk, atom, residual 0.9677615092751 0.09763554662613 0.870125962649 7.254405896489e-44
+Half-line integral, bulk, atom, residual 0.9396987033117 0.1017640178297 0.8379346854819 7.254405897533e-44
+Nonminimal Euclidean ground, positive slope 0.82246703342392
+All exact identities and numerical diagnostics passed.

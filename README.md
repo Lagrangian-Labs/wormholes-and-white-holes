@@ -1,7 +1,7 @@
 # Wormholes and white holes
 
 **Dhruvik Patel · Lagrangian Labs**
-December 2026 · 51 working papers and two research overviews
+51 working papers and two research overviews · Updated 1 January 2027 (UTC)
 
 What could an observer infer about a hidden region of spacetime from the light and waves that return? These papers study that question through models of gravitational lensing, wave propagation, null energy and the geometry of spatial bridges.
 
@@ -22,6 +22,8 @@ The six revised papers below include standalone LaTeX sources and computational 
 | [Escape and recapture of outgoing light in a Vaidya exterior](papers/Pulse-recapture.pdf) | [Source](flagships/Pulse-recapture/source) | [Supplement](flagships/Pulse-recapture/proofs) |
 | [Five image directions can exclude a black-bounce horizon](papers/Five-image-directions.pdf) | [Source](flagships/Five-image-directions/source) | [Supplement](flagships/Five-image-directions/proofs) |
 | [When can a wormhole match a black hole's scalar transmission?](papers/Scalar-transmission.pdf) | [Source](flagships/Scalar-transmission/source) | [Supplement](flagships/Scalar-transmission/proofs) |
+
+The [revised capacity paper](papers/Capacity-and-exponent.pdf) gives the exact range of normalized $p$-energy in the jump regions of weak inverse mean curvature flow. For a fixed exponent and positive deficit, the upper endpoint requires an initial jump. See [Proposition 16 in §11.2](flagships/Capacity-and-exponent/source/manuscript.tex#L3116), the [reproducible examples](flagships/Capacity-and-exponent/proofs) and the [earlier version](https://github.com/Lagrangian-Labs/wormholes-and-white-holes/blob/020cceb02019a2f0bf7d1aa4a4aeac332f9b2d76/papers/Capacity-and-exponent.pdf).
 
 The revised [five-image paper](papers/Five-image-directions.pdf) incorporates the [earlier resolution study](papers/Five-image-resolution.pdf) as Appendix A. The original remains available for citations.
 
@@ -103,7 +105,7 @@ Each title opens a standalone PDF. The six studies from *Technical notes* and th
 | [Proper energy and the areas of harmonic levels](papers/Area-and-energy.pdf) | 22 |
 | [Unbounded harmonic level areas outside a unique apparent horizon](papers/Horizon-exteriors.pdf) | 32 |
 | [Mean radius, charge and conformal capacity between two ends](papers/Mean-radius.pdf) | 27 |
-| [A monotone family of capacities between area and conformal modulus](papers/Capacity-and-exponent.pdf) | 37 |
+| [A monotone family of capacities between area and conformal modulus](papers/Capacity-and-exponent.pdf) | 44 |
 
 ## Radiation, vacuum data and spectral estimates
 

@@ -18,7 +18,7 @@
 \fancyhf{}
 \fancyfoot[C]{\fontsize{9bp}{11bp}\selectfont\thepage}
 \renewcommand{\headrulewidth}{0pt}
-\providecommand{\paperdate}{20 December 2026}
+\providecommand{\paperdate}{1 January 2027 (UTC)}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{6bp plus .4bp minus .6bp}
 \setlength{\emergencystretch}{3em}\tolerance=1600
@@ -36,7 +36,7 @@
 \renewcommand{\floatpagefraction}{.74}
 \setlist{leftmargin=1.65em,itemsep=2bp,topsep=3bp,parsep=1bp}
 \titleformat{\section}{\bfseries\fontsize{14bp}{18bp}\selectfont}{\thesection}{.65em}{}
-\titleformat{\subsection}{\bfseries\fontsize{11.5bp}{15bp}\selectfont}{}{0pt}{}
+\titleformat{\subsection}{\bfseries\fontsize{11.5bp}{15bp}\selectfont}{\thesubsection}{.65em}{}
 \titleformat{\subsubsection}{\bfseries\fontsize{11bp}{14bp}\selectfont}{}{0pt}{}
 \titlespacing*{\section}{0pt}{11bp plus 2bp}{4bp}
 \titlespacing*{\subsection}{0pt}{7bp plus 1bp}{2bp}
@@ -65,24 +65,23 @@
 {\fontsize{20bp}{24bp}\selectfont\bfseries #2\par}
 \ifstrempty{#3}{}{\vspace{5bp}{\fontsize{13bp}{17bp}\selectfont #3\par}}
 \vspace{9bp}Dhruvik Patel\par Lagrangian Labs\par
-{\fontsize{10bp}{13bp}\selectfont Revised working paper\enspace\textperiodcentered\enspace 31 December 2026\par}\endgroup\vspace{3bp}}
+{\fontsize{10bp}{13bp}\selectfont Revised working paper\enspace\textperiodcentered\enspace \paperdate\par}\endgroup\vspace{3bp}}
 \DeclareCaptionFont{paperfont}{\fontsize{9.4bp}{12bp}\selectfont}
 \captionsetup{font=paperfont,labelfont=bf,labelsep=period,justification=justified,singlelinecheck=false,skip=5bp}
-\captionsetup[table]{position=above}
 \AtBeginEnvironment{tabular}{\fontsize{9bp}{11.5bp}\selectfont}
 \newcommand{\figtext}[2]{\par{\raggedright\fontsize{9.4bp}{12bp}\selectfont\textbf{Figure #1.} #2\par}}
-\newcommand{\notestatus}{\par\noindent\textit{AI use.} AI tools assisted with the derivations, drafting and verification. The results have not undergone independent peer review.\par}
 \makeatletter
 \renewenvironment{thebibliography}[1]
  {\FloatBarrier\section*{\refname}\pdfbookmark[1]{References}{llrefs}
   \fontsize{10bp}{12.5bp}\selectfont
   \list{\@biblabel{\@arabic\c@enumiv}}{\leftmargin=18bp\labelwidth=16bp\labelsep=2bp\itemsep=5bp\parsep=0pt\topsep=1bp\usecounter{enumiv}\let\p@enumiv\@empty\renewcommand\theenumiv{\@arabic\c@enumiv}}
-  \sloppy\clubpenalty=10000\widowpenalty=10000\interlinepenalty=10000\sfcode`.=\@m}
+  \sloppy\raggedright\clubpenalty=10000\widowpenalty=10000\interlinepenalty=10000\sfcode`.=\@m}
  {\endlist}
 \makeatother
 \pretocmd{\appendix}{\clearpage}{}{}
-\setcounter{tocdepth}{2}\setcounter{secnumdepth}{1}
+\setcounter{tocdepth}{2}\setcounter{secnumdepth}{2}
 \raggedbottom
 \widowpenalty=10000 \clubpenalty=10000\displaywidowpenalty=10000
 \allowdisplaybreaks[2]
 \AtBeginDocument{\normalsize\color{ink}}
+\hypersetup{pdfkeywords={p-capacity, scalar curvature, rigidity, conformal modulus, inverse mean curvature flow}}
